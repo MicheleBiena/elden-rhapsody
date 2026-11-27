@@ -815,17 +815,18 @@ const conceptArchive: LoreConcept[] = [
   {
     id: 'medaglione-dectus',
     name: 'Medaglione di Dectus',
-    eyebrow: 'Metà sinistra del sigillo',
+    eyebrow: 'Il sigillo ricomposto',
     category: 'Indizio',
     state: 'osservato',
     liveReadStatus: 'da-leggere',
     summary: 'Due metà raffiguranti l’Albero Madre attivano il Grande Montacarichi di Dectus, collegando Liurnia all’Altopiano di Altus.',
-    body: 'Il Medaglione raffigura l’Albero Madre ed è diviso in due metà. Riunite, attivano il Grande Montacarichi che collega Liurnia all’Altopiano di Altus. La metà destra è indicata a Forte Faroth, nell’Estremo Dracotumulo; per il recupero delle parti vedi il Questbook.',
+    body: 'Il Medaglione raffigura l’Albero Madre ed è diviso in due metà. Riunite, attivano il Grande Montacarichi che collega Liurnia all’Altopiano di Altus. Red ha trovato la metà destra a Forte Faroth, nell’Estremo Dracotumulo: il medaglione è completo. Il montacarichi resta da attivare.',
+    bodyHighlights: ['Red ha trovato la metà destra a Forte Faroth, nell’Estremo Dracotumulo: il medaglione è completo. Il montacarichi resta da attivare.'],
     imageUrl: './concepts/medaglione-dectus.png',
     imageAlt: 'La metà sinistra del Medaglione di Dectus con l’Albero Madre inciso',
     evidence: [
       'Il medaglione completo attiva il Grande Montacarichi di Dectus.',
-      'La metà destra sarebbe a Forte Faroth, nell’Estremo Dracotumulo.',
+      'La metà destra è stata trovata a Forte Faroth, nell’Estremo Dracotumulo.',
       'Il montacarichi collega Liurnia all’Altopiano di Altus.',
     ],
     questions: ['Chi divise il medaglione?', 'Perché le due metà furono custodite in forti tanto distanti?'],
@@ -2354,6 +2355,10 @@ const conceptArchive: LoreConcept[] = [
     summary: 'Principessa cariana ed Empirea ribelle. Vive in una bambola modellata sulla sua mentore, la strega delle nevi.',
     body: 'Ranni, figlia di Rennala e Radagon e sorella di Radahn e Rykard, usò il nome Renna quando si presentò a Red. La strega delle nevi le insegnò la magia del freddo e a temere la Luna Nera. Il corpo originario, dai capelli rossi, giace sulla Torre Divina di Liurnia con il Marchio della Morte. Renna è il nome della mentore segreta di Ranni, la strega delle nevi sulle cui sembianze fu modellata la bambola. Nel racconto di Ranni, un Empireo è un candidato scelto dalle proprie Due Dita per succedere a Marika come dio della nuova era. Fra i semidei, solo lei, Miquella e Malenia avevano questo titolo. Blaidd le fu assegnato come vassallo. Per sottrarsi al controllo delle Due Dita rubò la Runa della Morte e uccise la propria carne empirea. Chiama le Ombre funeste assassini delle Due Dita. Ranni vuole uccidere le Due Dita, tradire ciò che la lega al passato e liberarsi dell’ordine precedente. La Chiave del palazzo scartata, abbandonata insieme alla sua carne, apre lo scrigno delle principesse cariane accanto a Rennala. L’Anello della Luna Nera suggella un giuramento gelido: chi lo riceve da Ranni come consorte ha diritto al titolo di lord. L’iscrizione chiede di lasciare l’anello dov’è: Ranni vuole affrontare da sola la solitudine oltre la notte. All’Altare della Luna, Ranni accetta Red come suo lord. Parte verso il cielo notturno per cercare il proprio ordine e chiede a Red di percorrere il cammino del lord fino al momento in cui si rivedranno.',
     bodyHighlights: ['Ranni vuole uccidere le Due Dita, tradire ciò che la lega al passato e liberarsi dell’ordine precedente. La Chiave del palazzo scartata, abbandonata insieme alla sua carne, apre lo scrigno delle principesse cariane accanto a Rennala. L’Anello della Luna Nera suggella un giuramento gelido: chi lo riceve da Ranni come consorte ha diritto al titolo di lord. L’iscrizione chiede di lasciare l’anello dov’è: Ranni vuole affrontare da sola la solitudine oltre la notte.', 'All’Altare della Luna, Ranni accetta Red come suo lord. Parte verso il cielo notturno per cercare il proprio ordine e chiede a Red di percorrere il cammino del lord fino al momento in cui si rivedranno.'],
+    textSections: [
+      { title: 'Il dialogo alla guglia', text: "I take it thou'st noticed?\n\nI shouldn't be surprised.\nI thought I might expound a little further...\nUpon the order I envision.\n\nMine will be an order not of gold,\nbut the stars and moon of the chill night.\n\nI would keep them far\nfrom the earth beneath our feet.\nAs it is now, life,\nand souls,\nand order\nare bound tightly together,\nbut I would have them at great remove.\n\nAnd have the certainties of\nsight, emotion, faith, and touch...\nAll become impossibilities.\n\nWhich is why I would abandon this soil,\nwith mine order.\n\nWouldst thou come to me,\neven now,\nmy one and only lord?", highlighted: true },
+      { title: 'L’Era delle Stelle: possibilità e dubbi', text: 'Ranni immagina un ordine lontano dalla terra, anziché strettamente legato a vita e anime. Potrebbe significare meno ingerenza divina e più libertà per gli abitanti; la distanza potrebbe però lasciare il mondo senza una guida o una protezione riconoscibile. La perdita delle certezze di vista, emozione, fede e tatto potrebbe riferirsi al rapporto con l’ordine, ma le sue parole sono ambigue: non sappiamo se descrivano anche la vita quotidiana. Libertà e solitudine, autonomia e incertezza sono quindi possibili conseguenze da discutere, non esiti confermati.', highlighted: true },
+    ],
     evidence: ['Ranni si era presentata con il nome della sua mentore, Renna.', 'Ha abbandonato il proprio corpo fisico e vive in una bambola.', 'La strega delle nevi le insegnò il freddo e il timore della Luna Nera.', 'Ha ricevuto la lama di Nokron ed è partita sul proprio sentiero oscuro.', 'Il corpo sulla Torre Divina ha capelli rossi e porta il Marchio della Morte.'],
     questions: ['Dove conduce il sentiero oscuro di Ranni?', 'Quali altri aspetti definiscono un Empireo?', 'Perché la strega delle nevi le insegnò a temere la Luna Nera?', 'Qual era il suo movente nella congiura?'],
     imageUrl: './concepts/strega-sconosciuta.webp',
@@ -2445,8 +2450,8 @@ const conceptArchive: LoreConcept[] = [
     state: 'osservato',
     liveReadStatus: 'da-leggere',
     summary: 'Altopiano dove si rifugiarono e nidificarono i draghi scampati alla marcescenza scarlatta.',
-    body: 'La mappa descrive il Dracotumulo come l’altopiano a nord di Caelid scelto dai draghi che riuscirono a sfuggire alla marcescenza scarlatta. Il nome nasce dai loro nidi e dalla paura che tiene lontani i viaggiatori. La stessa mappa completa inoltre il profilo circolare dell’Interregno attorno al suo mare interno; per la disposizione delle torri vedi Torri Divine.',
-    bodyHighlights: ['I draghi scampati alla marcescenza scarlatta fecero dell’altopiano il proprio nido, dando origine al nome Dracotumulo.'],
+    body: 'La mappa descrive il Dracotumulo come l’altopiano a nord di Caelid scelto dai draghi che riuscirono a sfuggire alla marcescenza scarlatta. Il nome nasce dai loro nidi e dalla paura che tiene lontani i viaggiatori. La stessa mappa completa inoltre il profilo circolare dell’Interregno attorno al suo mare interno; per la disposizione delle torri vedi Torri Divine. Red ha ucciso il drago gigante, immobile a terra e afflitto dalla marcescenza scarlatta; i suoi figli hanno tentato di difenderla mentre soffriva.',
+    bodyHighlights: ['Red ha ucciso il drago gigante, immobile a terra e afflitto dalla marcescenza scarlatta; i suoi figli hanno tentato di difenderla mentre soffriva.'],
     imageUrl: './concepts/dracotumulo.webp',
     imageAlt: 'Il Dracotumulo sotto un cielo scarlatto, osservato da una rupe sopra i nidi dei draghi',
     imagePosition: '50% 46%',
@@ -2705,10 +2710,10 @@ const conceptArchive: LoreConcept[] = [
 ]
 
 const currentEpisodeConceptIds = new Set<string>([
-  'mezzolupo', 'ranni-principessa-lunare', 'bestia-meteoritica',
+  'mezzolupo', 'ranni-principessa-lunare', 'bestia-meteoritica', 'medaglione-dectus', 'dracotumulo',
 ])
 const currentEpisodeUpdatedConceptIds = new Set<string>([
-  'mezzolupo', 'ranni-principessa-lunare', 'bestia-meteoritica',
+  'mezzolupo', 'ranni-principessa-lunare', 'bestia-meteoritica', 'medaglione-dectus', 'dracotumulo',
 ])
 
 export const concepts: LoreConcept[] = conceptArchive.map((concept) => ({

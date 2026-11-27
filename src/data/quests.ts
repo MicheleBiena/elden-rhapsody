@@ -9,8 +9,9 @@ export const quests: QuestEntry[] = [
     npc: "Melina",
     region: "Sepolcride, Liurnia e Altopiano di Altus",
     status: "in-corso",
+    updateKind: "aggiornata",
     summary:
-      "Melina ci ha incontrati al Grande Montacarichi di Dectus e ha trasmesso nuove parole di Marika. La strada verso Leyndell passa ora dal completamento del medaglione.",
+      "Melina ci ha incontrati al Grande Montacarichi di Dectus e ha trasmesso nuove parole di Marika. Il Medaglione di Dectus è completo; resta da attivare il montacarichi verso Leyndell.",
 
     lastSeen: {
       location: "Grande Montacarichi di Dectus",
@@ -51,13 +52,16 @@ export const quests: QuestEntry[] = [
         title: "L’eco al Grande Montacarichi",
         text: "Melina ci incontra al Grande Montacarichi di Dectus e riferisce le parole di Marika: l’Albero Madre controlla ogni cosa e impone di scegliere fra l’Ordine e una vita senza potere ai suoi margini.",
       },
+      {
+        title: "Il medaglione completo",
+        text: "Troviamo la metà destra del Medaglione di Dectus a Forte Faroth, nel Dracotumulo, e completiamo il sigillo.",
+      },
     ],
 
     nextStep: {
-      text: "Recuperare a Forte Faroth, nel Dracotumulo, la metà mancante del Medaglione di Dectus; quindi attivare il montacarichi e proseguire verso Leyndell.",
+      text: "Attivare il Grande Montacarichi con il Medaglione di Dectus completo e proseguire verso Leyndell.",
       hypothetical: false,
     },
-    trainerAdvice: "Forte Faroth è vicino al più grande dei draghi di Dracotumulo.",
 
     portrait: {
       imageUrl: "./concepts/melina.png",
@@ -503,6 +507,10 @@ export const quests: QuestEntry[] = [
       {
         title: "L’ultimo scontro con Blaidd",
         text: "Alla guglia di Ranni troviamo Blaidd fuori di sé, circondato dai corpi delle Assassine dei Neri Coltelli che hanno tentato di fermarlo. Continua a ripetere che non potrebbe mai tradirla, poi ci attacca. Lo sconfiggiamo e raccogliamo lo Spadone reale, l’armatura e i guanti di Blaidd.",
+      },
+      {
+        title: "L’ordine di Ranni",
+        text: "Alla sua guglia Ranni approfondisce la propria visione: un ordine di stelle e luna, lontano dalla terra e dal legame fra vita e anime. Chiede a Red se la seguirà ancora.",
       },
     ],
     portrait: {
@@ -1210,6 +1218,7 @@ export const quests: QuestEntry[] = [
   },
   {
     id: "rya",
+    updateKind: "aggiornata",
     title: "Family’s complicated",
     npc: "Rya l’esploratrice",
     region: "Liurnia Lacustre",
@@ -1247,7 +1256,7 @@ export const quests: QuestEntry[] = [
       },
     ],
     nextStep: {
-      text: "Raggiungere l’Altopiano di Altus attraverso il tunnel a nord di Liurnia oppure completando il Medaglione di Dectus, quindi cercare Rya e Villa Vulcano.",
+      text: "Raggiungere l’Altopiano di Altus attraverso il tunnel a nord di Liurnia oppure usando il Medaglione di Dectus ora completo al montacarichi, quindi cercare Rya e Villa Vulcano.",
       hypothetical: false,
     },
     portrait: {
