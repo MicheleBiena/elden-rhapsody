@@ -2040,7 +2040,7 @@ const conceptArchive: LoreConcept[] = [
     category: 'Personaggio', state: 'osservato', liveReadStatus: 'da-leggere',
     summary: 'Guerriero solitario che dà la caccia alle Dita Sanguinanti e ammonisce a non esitare contro di loro.',
     body: 'Yura indossa un grande cappello di ferro e impugna una lama insolitamente lunga. Si definisce cacciatore di Dita Sanguinanti: Senzaluce soggiogati da un sangue corrotto, fanatici che perseguitano i propri simili. Secondo lui la loro follia ha cancellato ogni possibile fratellanza, perciò invita a non lasciare che l’emozione trattenga la lama. Yura considera Eleonora, il Dito Sanguinante Viola, la più letale dei suoi avversari. Anche nella sua devozione al sangue, la riconosce come una fiera cavaliera.',
-    textSections: [{ title: 'Eleonora', text: 'Ferito mortalmente alla Seconda Chiesa di Marika, Yura supplica Eleonora di non cedere più al sangue corrotto. La sua spada gemella, forgiata nella Terra delle Canne, conserva la fama di una maestria simile a un turbine, ora macchiata dal sangue maledetto. La Lacrima di cristallo purificante contrasta il rito del sangue di Mohg.', highlighted: true }],
+    textSections: [{ title: 'Eleonora', text: 'Ferito mortalmente alla Seconda Chiesa di Marika, Yura supplica Eleonora di non cedere più al sangue corrotto. La sua spada gemella, forgiata nella Terra dei Giunchi, conserva la fama di una maestria simile a un turbine, ora macchiata dal sangue maledetto. La Lacrima di cristallo purificante contrasta il rito del sangue di Mohg.', highlighted: true }],
     imageUrl: './concepts/yura.jpg', imageAlt: 'Yura con il grande cappello di ferro e una lunga lama', imagePosition: '22% 50%',
     externalLinks: [{ label: 'Scheda wiki di Yura', url: 'https://eldenring.wiki.fextralife.com/Bloody_Finger_Hunter_Yura' }],
     evidence: ['Si presenta come cacciatore di Dita Sanguinanti.', 'Interviene nello scontro contro Nerijus.', 'Descrive le Dita Sanguinanti come Senzaluce corrotti che cacciano i propri simili.'],
@@ -2711,18 +2711,21 @@ const conceptArchive: LoreConcept[] = [
     id: 'dominula', name: 'Dominula, villaggio dei mulini', eyebrow: 'Festa e terrore', category: 'Luogo', state: 'osservato', liveReadStatus: 'da-leggere',
     summary: 'Un villaggio in festa nasconde indizi inquietanti nei costumi e negli strumenti delle danzatrici.',
     body: 'Un fantasma terrorizzato supplica di non essere scuoiato mentre sente una melodia festosa. I cappucci delle danzatrici accompagnano la festa; quello blu è riservato alle giovani che vi hanno un ruolo centrale. Le armi cerimoniali ornate di fiori e stoffe concedono piccole quantità di rune colpendo: mannaia, falcetto e rastrello sono fatti di ossa umane, mentre la mazza porta un teschio troppo grande per essere umano.',
+    imageUrl: './concepts/dominula.webp', imageAlt: 'Le celebranti danzano nel villaggio dei mulini di Dominula',
+    textSections: [{ title: 'Una festa per il Sacriderma?', text: 'Le celebranti pregano rivolte verso il Sacriderma e sacrificano e scuoiano nobili della capitale. Ballano e ridono anche attorno ai crocifissi, simboli della regina Marika ricoperti di fiori, quasi a schernirla. Questi indizi fanno pensare che la festa sia un rito macabro in onore del Sacriderma; il suo significato resta da verificare.' }],
     evidence: ['Un fantasma teme di essere scuoiato.', 'Le armi cerimoniali ricavano rune dai colpi.', 'Tre strumenti sono fatti di ossa umane.'], questions: ['Qual è il significato della festa?', 'A chi appartiene il grande teschio?'], tags: ['Dominula', 'festa', 'danzatrici', 'ossa', 'rune'], position: { x: 30, y: 93 },
   },
   {
     id: 'apostolo-sacriderma', name: 'Apostolo Sacriderma', eyebrow: 'Fiamma nera', category: 'Personaggio', state: 'osservato', liveReadStatus: 'da-leggere',
     summary: 'Un Apostolo Sacriderma affrontato a Dominula impugna una lama gemella dalla forma inquietante.',
-    body: 'Il Godskin Peeler combina una falce con una punta spiraliforme pensata per perforare la carne. La Fiamma nera purificante racconta che la fiamma nera poteva un tempo uccidere gli dèi, ma perse il suo vero potere quando Maliketh sigillò la Morte Destinata.',
+    body: 'L’Apostolo indossa una veste floscia, dall’aspetto fatto di lembi di pelle. Il nome Sacriderma fa pensare a pelle umana o divina, ma la sua provenienza non è confermata. Il Godskin Peeler combina una falce con una punta spiraliforme pensata per perforare la carne. La Fiamma nera purificante racconta che la fiamma nera poteva un tempo uccidere gli dèi, ma perse il suo vero potere quando Maliketh sigillò la Morte Fatidica.',
     imageUrl: 'https://static.wikia.nocookie.net/eldenring/images/b/b5/ER_Godskin_Apostle_Dominula.jpeg/revision/latest?cb=20230319221945', imageAlt: 'Apostolo Sacriderma nel villaggio di Dominula',
-    evidence: ['La sua lama gemella ha una falce e una punta a spirale.', 'La fiamma nera perse il vero potere dopo il sigillo della Morte Destinata.'], questions: ['Chi sono gli Apostoli Sacriderma?', 'Quale rapporto hanno con gli dèi?'], tags: ['Sacriderma', 'Dominula', 'fiamma nera', 'Maliketh', 'Morte Destinata'], position: { x: 70, y: 93 },
+    evidence: ['Indossa una veste floscia simile a lembi di pelle.', 'La sua lama gemella ha una falce e una punta a spirale.', 'La fiamma nera perse il vero potere dopo il sigillo della Morte Fatidica.'], questions: ['Chi sono gli Apostoli Sacriderma?', 'Di chi è la pelle della veste?', 'Quale rapporto hanno con gli dèi?'], tags: ['Sacriderma', 'Dominula', 'fiamma nera', 'Maliketh', 'Morte Fatidica'], position: { x: 70, y: 93 },
   },
   {
     id: 'altus-indizi-aurei', name: 'Altus: oro e presagi', eyebrow: 'Ai piedi dell’Albero Madre', category: 'Indizio', state: 'da-verificare', liveReadStatus: 'da-leggere',
     summary: 'Un presagio sul ponte e due oggetti raccontano la protezione dell’Albero Madre e i conflitti del passato.',
+    imageUrl: './concepts/altus-panorama.webp', imageAlt: 'Panorama dorato dell’Altopiano di Altus',
     body: 'La leggidita sul ponte crollato parla di rovine d’oro a est e del sacrilegio del serpente a ovest, attribuendo il dolore che attende a una maledizione di Marika. A est si trova la capitale, a ovest il Monte Gelmir: il nesso è una pista da verificare. La Spada aurea del troll fu data ai giganti minori che combatterono per l’Albero Madre nella guerra contro i Giganti; ora essi hanno perso la ragione e le lame hanno perso la doratura. Il Talismano Granscudo racconta che i cavalieri di Leyndell imitavano le Sentinelle dell’Albero e ponevano lo scudo prima della spada per proteggere ciò che lo merita.',
     evidence: ['La leggidita nomina rovine d’oro, un serpente e la maledizione di Marika.', 'Giganti minori combatterono per l’Albero Madre.', 'I cavalieri di Leyndell prendevano a modello le Sentinelle.'], questions: ['Il serpente indica qualcosa sul Monte Gelmir?', 'Che cosa significa la maledizione?'], tags: ['Altus', 'leggidita', 'Leyndell', 'Gelmir', 'serpente', 'giganti', 'Sentinelle'], position: { x: 10, y: 93 },
   },
@@ -2746,8 +2749,8 @@ export const concepts: LoreConcept[] = conceptArchive.map((concept) => ({
 }))
 
 export const connections: LoreConnection[] = [
-  { id: 'dominula-apostolo', from: 'dominula', to: 'apostolo-sacriderma', label: 'incontro al villaggio', note: 'Un Apostolo Sacriderma compare a Dominula.', kind: 'traccia' },
-  { id: 'apostolo-maliketh', from: 'apostolo-sacriderma', to: 'maliketh-lama-nera', label: 'fiamma e morte', note: 'La fiamma nera perse il vero potere quando Maliketh sigillò la Morte Destinata.', kind: 'traccia' },
+  { id: 'dominula-apostolo', from: 'dominula', to: 'apostolo-sacriderma', label: 'rito in suo onore?', note: 'Le celebranti pregano verso l’Apostolo: la festa potrebbe essere un rito in suo onore.', kind: 'ipotesi' },
+  { id: 'apostolo-maliketh', from: 'apostolo-sacriderma', to: 'maliketh-lama-nera', label: 'fiamma e morte', note: 'La fiamma nera perse il vero potere quando Maliketh sigillò la Morte Fatidica.', kind: 'traccia' },
   { id: 'altus-leyndell', from: 'altus-indizi-aurei', to: 'leyndell', label: 'verso est', note: 'La leggidita indica rovine d’oro a est; la capitale si trova in quella direzione.', kind: 'ipotesi' },
   {
     id: 'astel-citta-eterna', from: 'bestia-meteoritica', to: 'citta-eterna', label: 'il cielo sottratto',

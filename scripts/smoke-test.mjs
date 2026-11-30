@@ -230,8 +230,8 @@ await assertBoardZonesSpanCanvas(page)
 assert.equal(await page.locator('.thread-layer g').count(), 253)
 assert.equal(await page.locator('.thread-layer line').count(), 506)
 assert.equal(await page.locator('.relation-list button').count(), 253)
-assert.equal(await page.locator('.concept-image:not(.concept-image--placeholder)').count(), 126)
-assert.equal(await page.locator('.concept-image--placeholder').count(), 7)
+assert.equal(await page.locator('.concept-image:not(.concept-image--placeholder)').count(), 128)
+assert.equal(await page.locator('.concept-image--placeholder').count(), 5)
 assert.deepEqual(
   await page.locator('.concept-card:has(.concept-image--placeholder) h2').allTextContents(),
   [
@@ -240,8 +240,6 @@ assert.deepEqual(
     'Profezia della Leggidita',
     'Principesse cariane',
     'Signore della Morte',
-    'Altus: oro e presagi',
-    'Dominula, villaggio dei mulini',
   ],
 )
 await page.locator('.concept-card img').evaluateAll((images) => {

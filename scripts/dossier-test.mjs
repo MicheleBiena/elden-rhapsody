@@ -49,6 +49,15 @@ try {
   }
   assert.equal(allIds.size, 133)
 
+  await groupButtons.nth(13).click()
+  await page.getByRole('button', { name: 'Apri Dominula, villaggio dei mulini', exact: true }).click()
+  assert.match(await page.locator('.dossier-detail').textContent(), /pregano.*Sacriderma.*scuoiano.*nobili.*Marika.*rito macabro/is)
+  await page.locator('.dossier-detail-scroll > .dossier-image-open img').evaluate(image => image.decode())
+  await page.getByRole('button', { name: 'Apri Apostolo Sacriderma', exact: true }).click()
+  assert.match(await page.locator('.dossier-detail').textContent(), /veste floscia.*pelle umana o divina.*non è confermata.*Morte Fatidica/is)
+  await page.getByRole('button', { name: 'Apri Altus: oro e presagi', exact: true }).click()
+  await page.locator('.dossier-detail-scroll > .dossier-image-open img').evaluate(image => image.decode())
+
   await groupButtons.nth(0).click()
   await page.getByRole('button', { name: 'Apri Radahn', exact: true }).click()
   assert.match(await page.locator('.dossier-detail').textContent(), /Signore d’Alabastro.*destriero.*marcescenza.*stelle/is)
