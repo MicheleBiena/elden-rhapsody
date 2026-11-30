@@ -11,10 +11,10 @@ try {
   await page.evaluate(() => document.fonts.ready)
   assert.equal(await page.locator('#dossier-page-title').textContent(), 'Sepolcride')
   assert.equal(await page.locator('.dossier-note').count(), 9)
-  assert.equal(await page.locator('.dossier-note.is-unread').count(), 1)
+  assert.equal(await page.locator('.dossier-note.is-unread').count(), 4)
   assert.equal(await page.locator('#dossier-detail-title').textContent(), 'Kalé')
   const groupButtons = page.locator('.dossier-rail button')
-  assert.equal(await groupButtons.count(), 14)
+  assert.equal(await groupButtons.count(), 15)
   await groupButtons.nth(3).click()
   assert.equal(await page.locator('#dossier-page-title').textContent(), 'Stregoneria')
   await page.getByRole('button', { name: 'Apri Iji', exact: true }).click()
@@ -35,7 +35,7 @@ try {
   assert.match(await page.locator('.dossier-text-section').nth(1).textContent(), /quella terra, un tempo benedetta/i)
   assert.equal(await page.locator('.dossier-external-links a').getAttribute('href'), 'https://www.youtube.com/watch?v=GnnvyQn9EPo')
   const allIds = new Set()
-  for (let index = 0; index < 14; index++) {
+  for (let index = 0; index < 15; index++) {
     await groupButtons.nth(index).click()
     await page.waitForFunction(index => document.querySelectorAll('.dossier-rail button')[index]?.getAttribute('aria-current') === 'true', index)
     const cards = await page.locator('.dossier-note').evaluateAll(elements => elements.map(element => {
@@ -47,7 +47,7 @@ try {
       assert.equal(cards[a].x < cards[b].right && cards[a].right > cards[b].x && cards[a].y < cards[b].bottom && cards[a].bottom > cards[b].y, false, `Cards overlap: ${cards[a].id}, ${cards[b].id}`)
     }
   }
-  assert.equal(allIds.size, 130)
+  assert.equal(allIds.size, 133)
 
   await groupButtons.nth(0).click()
   await page.getByRole('button', { name: 'Apri Radahn', exact: true }).click()
@@ -66,7 +66,7 @@ try {
 
   await groupButtons.nth(2).click()
   assert.equal(await page.locator('.dossier-note').count(), 9)
-  assert.equal(await page.locator('.dossier-note.is-unread').count(), 1)
+  assert.equal(await page.locator('.dossier-note.is-unread').count(), 4)
   await page.getByRole('button', { name: 'Apri Patches', exact: true }).click()
   assert.doesNotMatch(await page.locator('.dossier-detail-meta').textContent(), /Nuova|Aggiornata/)
   assert.match(await page.locator('.dossier-detail').textContent(), /mercante.*ingann/is)
@@ -83,7 +83,7 @@ try {
 
   await groupButtons.nth(3).click()
   assert.equal(await page.locator('.dossier-note').count(), 19)
-  assert.equal(await page.locator('.dossier-note.is-unread').count(), 1)
+  assert.equal(await page.locator('.dossier-note.is-unread').count(), 2)
   await page.getByRole('button', { name: 'Apri Accademia di Raya Lucaria', exact: true }).click()
   assert.match(await page.locator('.dossier-detail').textContent(), /neutralità.*sigilli.*Chiave di scintipietra/is)
   assert.equal(await page.locator('.live-update-highlight').count(), 0)
@@ -118,7 +118,7 @@ try {
   assert.equal(await page.locator('.dossier-text-section.is-highlighted').count(), 0)
   await page.getByRole('button', { name: 'Apri Radagon', exact: true }).click()
   assert.equal(await page.locator('.live-update-highlight').count(), 0)
-  assert.equal(await page.locator('.dossier-text-section.is-highlighted').count(), 0)
+  assert.equal(await page.locator('.dossier-text-section.is-highlighted').count(), 1)
   await page.getByRole('button', { name: 'Apri Cavalieri cariani', exact: true }).click()
   assert.match(await page.locator('.dossier-detail').textContent(), /scudo.*goccia.*magia.*sacro/is)
   await page.getByRole('button', { name: 'Apri Soldati Marionetta', exact: true }).click()
@@ -172,7 +172,7 @@ try {
 
   await groupButtons.nth(7).click()
   assert.equal(await page.locator('.dossier-note').count(), 12)
-  assert.equal(await page.locator('.dossier-note.is-unread').count(), 0)
+  assert.equal(await page.locator('.dossier-note.is-unread').count(), 2)
   await page.getByRole('button', { name: 'Apri Festival di Radahn', exact: true }).click()
   assert.match(await page.locator('.dossier-detail').textContent(), /Jerren.*nove campioni.*Dune Gementi.*Nokron/is)
   assert.equal(await page.locator('.dossier-gallery').count(), 1)
@@ -295,11 +295,13 @@ try {
   assert.equal(await page.locator('#dossier-detail-title').textContent(), 'Progenie')
 
   const liveNotes = [
-    ['mezzolupo', 'Aggiornata'],
-    ['ranni-principessa-lunare', 'Aggiornata'],
-    ['bestia-meteoritica', 'Aggiornata'],
+    ['melina', 'Aggiornata'], ['goldmask', 'Aggiornata'],
+    ['yura', 'Aggiornata'], ['medaglione-dectus', 'Aggiornata'], ['mezzolupo', 'Aggiornata'], ['roderika', 'Aggiornata'],
+    ['ranni-principessa-lunare', 'Aggiornata'], ['radagon', 'Aggiornata'],
+    ['dracotumulo', 'Aggiornata'], ['millicent', 'Aggiornata'], ['bestia-meteoritica', 'Aggiornata'],
+    ['altus-indizi-aurei', 'Nuova'], ['dominula', 'Nuova'], ['apostolo-sacriderma', 'Nuova'],
   ]
-  await page.getByRole('button', { name: '3 da leggere', exact: true }).click()
+  await page.getByRole('button', { name: '14 da leggere', exact: true }).click()
   for (let index = 0; index < liveNotes.length; index++) {
     const [id, kind] = liveNotes[index]
     await page.waitForURL(new RegExp(`#/board/${id}$`))
@@ -332,7 +334,7 @@ try {
   assert.match(await page.locator('.dossier-detail').textContent(), /seconda Sellen/i)
   assert.equal(await page.locator('.live-update-highlight').count(), 0)
   await page.getByRole('button', { name: 'Solo da leggere', exact: true }).click()
-  assert.equal(await page.locator('.dossier-note').count(), 1)
+  assert.equal(await page.locator('.dossier-note').count(), 2)
   assert.match((await page.locator('.dossier-note').allTextContents()).join(' '), /Ranni, Principessa Lunare/)
   await page.getByRole('button', { name: 'Solo da leggere', exact: true }).click()
   assert.equal(await page.locator('.dossier-note').count(), 19)
@@ -366,7 +368,7 @@ try {
   await page.evaluate(() => localStorage.setItem('elden-rhapsody:dossier-theme', JSON.stringify('warm')))
   await page.reload({ waitUntil: 'domcontentloaded' })
   assert.equal(await page.getByRole('button', { name: /Sughero/i }).count(), 0)
-  assert.equal(await page.locator('.dossier-page').evaluate(element => getComputedStyle(element).getPropertyValue('--dossier-board').trim()), '#292d27')
+  assert.equal(await page.locator('.dossier-page').evaluate(element => getComputedStyle(element).getPropertyValue('--dossier-board').trim()), '#3b2e1b')
   await groupButtons.nth(5).click()
 
   for (const [width, height] of [[375, 812], [812, 375], [1024, 768], [1280, 720]]) {
@@ -401,9 +403,9 @@ try {
   await page.evaluate(() => localStorage.removeItem('elden-rhapsody:board-positions-v8'))
   await page.evaluate(() => localStorage.removeItem('elden-rhapsody:board-positions-v7'))
   await page.getByRole('button', { name: 'Lavagna completa', exact: true }).click()
-  assert.equal(await page.locator('.concept-card').count(), 130)
+  assert.equal(await page.locator('.concept-card').count(), 133)
   assert.equal(await page.evaluate(() => localStorage.getItem('elden-rhapsody:board-positions-v6')), oldPositions)
-  await page.waitForFunction(() => Object.keys(JSON.parse(localStorage.getItem('elden-rhapsody:board-positions-v21') || '{}')).length === 130)
+  await page.waitForFunction(() => Object.keys(JSON.parse(localStorage.getItem('elden-rhapsody:board-positions-v21') || '{}')).length === 133)
   const v10Positions = '{"elden-ring":{"x":22,"y":4.8},"godrick-innestato":{"x":40,"y":18}}'
   await page.evaluate(value => {
     localStorage.setItem('elden-rhapsody:board-positions-v10', value)
@@ -452,7 +454,7 @@ try {
   await page.getByRole('button', { name: 'Torna al fascicolo', exact: true }).click()
   await page.waitForURL(/#\/board$/)
   assert.deepEqual(errors, [])
-  console.log('Dossiers passed: 130 cards, 3 unread, overlap repair, dragging, keyboard, zoom, links, history, search, mobile and legacy migration.')
+  console.log('Dossiers passed: 133 cards, 14 unread, overlap repair, dragging, keyboard, zoom, links, history, search, mobile and legacy migration.')
 } finally {
   await browser.close()
 }

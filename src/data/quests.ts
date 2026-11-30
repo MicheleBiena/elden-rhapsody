@@ -10,13 +10,9 @@ export const quests: QuestEntry[] = [
     region: "Sepolcride, Liurnia e Altopiano di Altus",
     status: "in-corso",
     updateKind: "aggiornata",
-    summary:
-      "Melina ci ha incontrati al Grande Montacarichi di Dectus e ha trasmesso nuove parole di Marika. Il Medaglione di Dectus è completo; resta da attivare il montacarichi verso Leyndell.",
+    summary: "Ad Altus Melina ricorda la propria nascita ai piedi dell’Albero Madre e vuole scoprire il proprio scopo.",
 
-    lastSeen: {
-      location: "Grande Montacarichi di Dectus",
-      note: "Melina è apparsa al montacarichi e ha riferito un’eco delle parole di Marika sull’Ordine.",
-    },
+    lastSeen: { location: "Altopiano di Altus", note: "Melina ci parla presso una Grazia fuori da Leyndell." },
 
     destination: {
       location: "Leyndell, ai piedi dell’Albero Madre",
@@ -56,10 +52,11 @@ export const quests: QuestEntry[] = [
         title: "Il medaglione completo",
         text: "Troviamo la metà destra del Medaglione di Dectus a Forte Faroth, nel Dracotumulo, e completiamo il sigillo.",
       },
+      { title: "L’Albero Madre è vicino", text: "A una Grazia di Altus Melina ricorda di essere nata ai piedi dell’Albero Madre, dove sua madre le diede uno scopo. Vuole scoprire da sé perché vive, bruciata e priva di corpo." },
     ],
 
     nextStep: {
-      text: "Attivare il Grande Montacarichi con il Medaglione di Dectus completo e proseguire verso Leyndell.",
+      text: "Proseguire verso Leyndell e accompagnare Melina ai piedi dell’Albero Madre.",
       hypothetical: false,
     },
 
@@ -833,6 +830,7 @@ export const quests: QuestEntry[] = [
     npc: "Gurranq, bestia ecclesiastica",
     region: "Dracotumulo",
     status: "in-corso",
+    updateKind: "aggiornata",
     summary:
       "Le radici mortali comparvero dopo la Notte dei Neri Coltelli e precedettero i non morti. Gurranq vuole consumarle; Red ipotizza che consegnargliele tutte possa fermare la piaga.",
     lastSeen: {
@@ -857,7 +855,7 @@ export const quests: QuestEntry[] = [
       },
     ],
     nextStep: {
-      text: "Cercare radici mortali con l’aiuto dell’occhio e portarle a Gurranq.",
+      text: "Portare a Gurranq le nuove radici mortali trovate.",
       hypothetical: false,
     },
     portrait: {
@@ -1071,14 +1069,11 @@ export const quests: QuestEntry[] = [
     id: "yura",
     title: "Il cacciatore solitario",
     npc: "Yura, cacciatore di Dita Sanguinanti",
-    region: "Sepolcride e Liurnia",
-    status: "in-corso",
-    summary:
-      "Aiutiamo Yura contro l’Assassino di Montecorvo. Il cacciatore è sulle tracce di Eleonora, il Dito Sanguinante Viola.",
-    lastSeen: {
-      location: "Ingresso dell’Accademia di Raya Lucaria",
-      note: "Parliamo con Yura dopo aver risposto al suo segno di evocazione.",
-    },
+    region: "Sepolcride, Liurnia e Altus",
+    status: "conclusa",
+    updateKind: "aggiornata",
+    summary: "Yura muore alla Seconda Chiesa di Marika dopo essere stato ferito da Eleonora, che sconfiggiamo.",
+    lastSeen: { location: "Seconda Chiesa di Marika, Altus", note: "Yura, ferito da Eleonora, la supplica di abbandonare il sangue corrotto." },
     steps: [
       {
         title: "Un incontro non registrato",
@@ -1096,9 +1091,8 @@ export const quests: QuestEntry[] = [
         title: "Il segno ai cancelli di Raya Lucaria",
         text: "Rispondiamo al segno di Yura e lo aiutiamo a sconfiggere il Dito Sanguinante Assassino di Montecorvo. Yura ci ringrazia e ci mette in guardia da Eleonora: la considera la più letale delle Dita Sanguinanti, ma ancora una fiera cavaliera. Se la incontriamo, ci consiglia di fuggire.",
       },
+      { title: "La Seconda Chiesa di Marika", text: "Troviamo Yura ferito mortalmente da Eleonora. Prima di morire la implora di non cedere al sangue corrotto. Sconfiggiamo Eleonora e otteniamo la sua spada gemella e la Lacrima di cristallo purificante." },
     ],
-    nextStep: { text: "Seguire la pista di Yura ed Eleonora.", hypothetical: true },
-    trainerAdvice: "Seconda Chiesa di Marika (Altus).",
     portrait: {
       imageUrl: "./concepts/yura.jpg",
       imageAlt: "Yura con il grande cappello di ferro dopo lo scontro con Nerijus",
@@ -1256,7 +1250,7 @@ export const quests: QuestEntry[] = [
       },
     ],
     nextStep: {
-      text: "Raggiungere l’Altopiano di Altus attraverso il tunnel a nord di Liurnia oppure usando il Medaglione di Dectus ora completo al montacarichi, quindi cercare Rya e Villa Vulcano.",
+      text: "Cercare Rya e Villa Vulcano sull’Altopiano di Altus.",
       hypothetical: false,
     },
     portrait: {
@@ -1327,16 +1321,10 @@ export const quests: QuestEntry[] = [
     npc: "Gowry e Millicent",
     region: "Caelid e Altopiano di Altus",
     status: "in-corso",
-    summary:
-      "Millicent è ricomparsa al confine con l’Altopiano di Altus e ha combattuto al nostro fianco come evocazione. La pista prosegue probabilmente sull’altopiano.",
-    lastSeen: {
-      location: "Confine con l’Altopiano di Altus",
-      note: "Abbiamo evocato Millicent durante uno scontro con un boss al confine dell’altopiano.",
-    },
-    destination: {
-      location: "Altopiano di Altus",
-      note: "La sua apparizione al confine rende l’altopiano la pista più probabile, ma non conosciamo ancora una posizione precisa.",
-    },
+    updateKind: "aggiornata",
+    summary: "A nord delle Rovine di Lux, Millicent racconta di seguire le tracce di Malenia, che pensa si trovi oltre l’Albero Madre.",
+    lastSeen: { location: "Collina prospiciente l’Albero Madre, a nord delle Rovine di Lux", note: "Millicent dice che la marcescenza si è quietata e vorrebbe incontrare Malenia." },
+    destination: { location: "A nord, oltre l’Albero Madre", note: "Millicent pensa che Malenia si trovi nelle terre oltre l’albero." },
     steps: [
       {
         title: "La capanna di Gowry",
@@ -1370,11 +1358,10 @@ export const quests: QuestEntry[] = [
         title: "Millicent al confine di Altus",
         text: "Durante uno scontro con un boss al confine dell’Altopiano di Altus evochiamo Millicent, che combatte al nostro fianco. La sua presenza conferma che il viaggio l’ha portata verso questa regione.",
       },
+      { title: "Sulle tracce di Malenia", text: "A nord delle Rovine di Lux ritroviamo Millicent. La marcescenza è quieta; segue il percorso di Malenia dopo lo scontro con Radahn e vorrebbe incontrarla. Pensa che sia a nord, oltre l’Albero Madre." },
     ],
-    nextStep: {
-      text: "Cercare Millicent sull’Altopiano di Altus. La regione è probabile, ma la posizione esatta resta sconosciuta.",
-      hypothetical: true,
-    },
+    nextStep: { text: "Cercare nuovi indizi su dove sia andata Malenia.", hypothetical: true },
+    trainerAdvice: "Castello nella palude.",
     portrait: {
       imageUrl: "./quests/millicent.png",
       imageAlt: "Millicent accasciata nella chiesa, debilitata dalla marcescenza scarlatta",
@@ -1426,5 +1413,15 @@ export const quests: QuestEntry[] = [
       { imageUrl: "./concepts/medaglione-albero-sacro.png", imageAlt: "Metà destra del medaglione segreto dell’Albero Sacro", caption: "La metà destra affidata da Albus" },
     ],
     linkedConceptIds: ["albinauri", "profezia-leggidita", "gideon-ofnir", "miquella"],
+  },
+  {
+    id: "cogito-ergo-sum", title: "Cogito ergo sum", npc: "Maschera d’Oro", region: "Altopiano di Altus", status: "in-corso", updateKind: "nuova",
+    summary: "Incontriamo il nobile Maschera d’Oro sul ponte crollato: indica verso la capitale.",
+    lastSeen: { location: "Ponte crollato, Altopiano di Altus", note: "Maschera d’Oro indica verso la capitale senza parlare." },
+    steps: [{ title: "Il nobile sul ponte", text: "Incontriamo Maschera d’Oro sul ponte crollato di Altus. Indica in direzione della capitale." }],
+    nextStep: { text: "Provare a seguire la direzione indicata verso la capitale.", hypothetical: true },
+    trainerAdvice: "Parla con Corhyn.",
+    portrait: { imageUrl: "https://static.wikia.nocookie.net/eldenring/images/0/07/ER_NPC_Closeup_Goldmask.png/revision/latest?cb=20230712224626", imageAlt: "Il nobile Maschera d’Oro" },
+    linkedConceptIds: ["goldmask", "corhyn", "leyndell"],
   },
 ];

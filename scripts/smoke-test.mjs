@@ -40,7 +40,7 @@ await page.getByRole('button', { name: 'Lavagna completa', exact: true }).click(
 
 assert.equal(new URL(page.url()).hash, '#/board')
 assert.equal(await page.locator('h1').textContent(), 'Lavagna completa')
-assert.equal(await page.locator('.concept-card').count(), 130)
+assert.equal(await page.locator('.concept-card').count(), 133)
 assert.deepEqual(
   await page.locator('.concept-card h2').allTextContents(),
   [
@@ -174,6 +174,9 @@ assert.deepEqual(
     'Lacrime d’argento',
     'Compagnia del Falco Caduto',
     'Tesoro di Nokron',
+    'Altus: oro e presagi',
+    'Dominula, villaggio dei mulini',
+    'Apostolo Sacriderma',
   ],
 )
 assert.match(await page.locator('.board-origin-note').textContent(), /Da qui inizia il gioco/)
@@ -224,11 +227,11 @@ assert.deepEqual(await page.locator('.board-zone__heading small').allTextContent
   '22',
 ])
 await assertBoardZonesSpanCanvas(page)
-assert.equal(await page.locator('.thread-layer g').count(), 250)
-assert.equal(await page.locator('.thread-layer line').count(), 500)
-assert.equal(await page.locator('.relation-list button').count(), 250)
-assert.equal(await page.locator('.concept-image:not(.concept-image--placeholder)').count(), 125)
-assert.equal(await page.locator('.concept-image--placeholder').count(), 5)
+assert.equal(await page.locator('.thread-layer g').count(), 253)
+assert.equal(await page.locator('.thread-layer line').count(), 506)
+assert.equal(await page.locator('.relation-list button').count(), 253)
+assert.equal(await page.locator('.concept-image:not(.concept-image--placeholder)').count(), 126)
+assert.equal(await page.locator('.concept-image--placeholder').count(), 7)
 assert.deepEqual(
   await page.locator('.concept-card:has(.concept-image--placeholder) h2').allTextContents(),
   [
@@ -237,6 +240,8 @@ assert.deepEqual(
     'Profezia della Leggidita',
     'Principesse cariane',
     'Signore della Morte',
+    'Altus: oro e presagi',
+    'Dominula, villaggio dei mulini',
   ],
 )
 await page.locator('.concept-card img').evaluateAll((images) => {
@@ -260,10 +265,10 @@ assert.deepEqual(
 )
 assert.match(await page.locator('.board-legend').textContent(), /Evento\s*4/)
 assert.match(await page.locator('.board-legend').textContent(), /Tema\s*32/)
-assert.match(await page.locator('.board-legend').textContent(), /Personaggio\s*63/)
-assert.match(await page.locator('.board-legend').textContent(), /Luogo\s*18/)
-assert.equal(await page.locator('.concept-card.is-read').count(), 127)
-assert.equal(await page.locator('.concept-card.is-unread').count(), 3)
+assert.match(await page.locator('.board-legend').textContent(), /Personaggio\s*64/)
+assert.match(await page.locator('.board-legend').textContent(), /Luogo\s*19/)
+assert.equal(await page.locator('.concept-card.is-read').count(), 119)
+assert.equal(await page.locator('.concept-card.is-unread').count(), 14)
 assert.equal(
   await page
     .locator('.concept-card.is-read')
@@ -334,7 +339,7 @@ assert.match(
   /tornado.*draghi/is,
 )
 assert.match(
-  (await page.locator('.concept-card.is-read').filter({ has: page.getByRole('heading', { name: 'Dracotumulo', exact: true }) }).textContent()) || '',
+  (await page.locator('.concept-card.is-unread').filter({ has: page.getByRole('heading', { name: 'Dracotumulo', exact: true }) }).textContent()) || '',
   /draghi.*marcescenza/is,
 )
 assert.equal(await page.locator('.concept-card.is-read').filter({ has: page.getByRole('heading', { name: 'Marcescenza', exact: true }) }).count(), 1)
@@ -342,12 +347,12 @@ assert.match(
   (await page.locator('.concept-card.is-read').filter({ has: page.getByRole('heading', { name: 'Drago di Magma', exact: true }) }).textContent()) || '',
   /eroi.*comunione draconica/is,
 )
-assert.match(await page.locator('.board-live-note').textContent(), /3 novità.*130 appunti.*250 fili/is)
-assert.match(await page.locator('.board-legend').textContent(), /Da leggere\s*3/)
+assert.match(await page.locator('.board-live-note').textContent(), /14 novità.*133 appunti.*253 fili/is)
+assert.match(await page.locator('.board-legend').textContent(), /Da leggere\s*14/)
 
 await page.getByRole('button', { name: 'Apri la prima novità' }).click()
 await page.locator('.concept-dialog[open]').waitFor()
-assert.equal(await page.locator('#concept-dialog-title').textContent(), 'Blaidd il Mezzolupo')
+assert.equal(await page.locator('#concept-dialog-title').textContent(), 'Dracotumulo')
 assert.ok(await page.locator('.live-update-highlight').count() > 0)
 assert.equal(await page.locator('.concept-text-section.is-highlighted').count(), 0)
 await page.locator('.dialog-close').click()
@@ -628,7 +633,7 @@ assert.equal(
   await migratedBoard.evaluate(() =>
     Object.keys(JSON.parse(localStorage.getItem('elden-rhapsody:board-positions-v21') || '{}')).length,
   ),
-  130,
+  133,
 )
 await migratedBoard.close()
 

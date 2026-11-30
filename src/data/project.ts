@@ -578,7 +578,7 @@ const conceptArchive: LoreConcept[] = [
     summary:
       'Figura spettrale diretta all’Albero Madre; lungo il viaggio trasmette le parole di Marika sul dominio dell’Ordine e sulla scelta di restarne fuori.',
     body: 'Melina appare e scompare come uno spettro. Portava con sé il destriero Torrente e ce lo affida; inoltre si offre di trasformare le rune in forza come farebbe una Vergine delle Dita, a patto che la accompagniamo alla base dell’Albero Madre. Al Grande Montacarichi di Dectus riferisce un’eco di Marika: l’Albero Madre controlla ogni cosa e impone una scelta, unirsi all’Ordine oppure restarne fuori, senza potere e relegati ai margini.',
-    bodyHighlights: ['Al Grande Montacarichi di Dectus riferisce un’eco di Marika: l’Albero Madre controlla ogni cosa e impone una scelta, unirsi all’Ordine oppure restarne fuori, senza potere e relegati ai margini.'],
+    textSections: [{ title: 'Alle porte dell’Albero Madre', text: 'Melina racconta di essere nata ai piedi dell’Albero Madre, dove sua madre le diede uno scopo. Vuole scoprire da sé la ragione della sua vita, bruciata e priva di corpo.', highlighted: true }],
     imageUrl: './concepts/melina.png',
     imageAlt: 'Melina con un occhio chiuso e un simbolo scuro sul volto',
     evidence: [
@@ -616,10 +616,12 @@ const conceptArchive: LoreConcept[] = [
     category: 'Personaggio',
     state: 'da-verificare',
     liveReadStatus: 'da-leggere',
-    summary: 'Misterioso Senzaluce nominato nell’introduzione, richiamato quando la Grazia dorata si accende accanto a lui.',
-    body: 'Per ora conosciamo soltanto il suo nome, Goldmask, e la sua appartenenza ai Senzaluce richiamati nell’introduzione. La Grazia compare vicino al suo corpo.',
+    summary: 'Senzaluce incontrato sul ponte crollato di Altus mentre indica verso la capitale.',
+    body: 'Goldmask compare fra i Senzaluce richiamati dalla Grazia nell’introduzione. Ad Altus lo abbiamo incontrato sul ponte crollato.',
+    textSections: [{ title: 'Sul ponte di Altus', text: 'Abbiamo incontrato il nobile Maschera d’Oro sul ponte crollato: non parla e indica verso la capitale.', highlighted: true }],
     imageUrl: './concepts/goldmask.jpg',
     imageAlt: 'Goldmask disteso accanto alla sua maschera dorata e a una luce di Grazia',
+    gallery: [{ imageUrl: 'https://static.wikia.nocookie.net/eldenring/images/0/07/ER_NPC_Closeup_Goldmask.png/revision/latest?cb=20230712224626', imageAlt: 'Maschera d’Oro incontrato ad Altus', caption: 'Maschera d’Oro sul ponte di Altus' }],
     evidence: ['È uno dei Senzaluce nominati nell’introduzione.', 'La Grazia si accende vicino a lui.'],
     questions: ['Chi è Goldmask?', 'Che significato ha la sua maschera?'],
     tags: ['Goldmask', 'Senzaluce', 'Grazia'],
@@ -892,7 +894,7 @@ const conceptArchive: LoreConcept[] = [
     summary:
       'Nobildonna sopravvissuta ai propri compagni, ora consapevole del suo potenziale come Spirit Tuner sotto la guida di Hewg.',
     body: 'Roderika è stata lasciata indietro dalle proprie guardie sulla via di Grantempesta. Dopo aver scoperto il terribile destino dei suoi compagni destinati agli innesti, riconosce il proprio potenziale come Spirit Tuner. Sotto la guida di Hewg trova così un nuovo scopo nella vita.',
-    bodyHighlights: ['Dopo aver scoperto il terribile destino dei suoi compagni destinati agli innesti, riconosce il proprio potenziale come Spirit Tuner. Sotto la guida di Hewg trova così un nuovo scopo nella vita.'],
+    textSections: [{ title: 'L’arte della sintonia', text: 'La sintonia spiritica non si limita a infondere forza: è un’arte fra accordare uno strumento e intrattenere una conversazione, che arricchisce entrambe le parti.', highlighted: true }],
     imageUrl: './concepts/roderika.jpg',
     imageAlt: 'Roderika in mantello rosso conversa all’interno di una capanna',
     evidence: [
@@ -1440,7 +1442,6 @@ const conceptArchive: LoreConcept[] = [
     liveReadStatus: 'da-leggere',
     summary: 'Giovane nata nella marcescenza, trovata neonata da Gowry nella palude; l’ago d’oro le ha restituito salute, memoria e un destino da seguire.',
     body: 'Gowry dice di aver trovato Millicent ancora in fasce nella Palude di Aeonia e la chiama una delle sue care figlie. La marcescenza le aveva divorato i ricordi, tormentandola con incubi e lasciandole un solo braccio; con l’ago d’oro nel corpo il morbo si è quietato e frammenti di memoria sono tornati. Prima di partire ha visitato la capanna di Gowry, avvertendola come familiare senza ricordare chi cercasse. Gowry sostiene che, come sua madre, possiede la stoffa di una grande guerriera. Il cappuccio del set da saggio è identico a quello di Gowry. La descrizione lo associa ai saggi giudicati eretici e cacciati dalla città, di cui non conosciamo il nome.',
-    bodyHighlights: ['Il cappuccio del set da saggio è identico a quello di Gowry. La descrizione lo associa ai saggi giudicati eretici e cacciati dalla città, di cui non conosciamo il nome.'],
     imageUrl: './quests/millicent.png',
     imageAlt: 'Millicent debilitata dalla marcescenza nella chiesa sopra Sellia',
     imagePosition: '50% 34%',
@@ -1449,7 +1450,7 @@ const conceptArchive: LoreConcept[] = [
       { imageUrl: './concepts/cimelio-portatrice-protesi.png', imageAlt: 'Il Cimelio della portatrice di protesi, inciso con una scena eroica', caption: 'Cimelio della portatrice di protesi · dono di Millicent' },
       { imageUrl: './concepts/guerriera-protesi-trailer.webp', imageAlt: 'Una guerriera dai capelli rossi sistema la propria protesi nel trailer', caption: 'Trailer · una guerriera dai capelli rossi sistema la protesi' },
     ],
-    textSections: [{
+    textSections: [{ title: 'Sulle tracce di Malenia', text: 'Millicent racconta di seguire il cammino di Malenia dopo la battaglia con Radahn e la fioritura della marcescenza a Caelid. Vorrebbe incontrarla e pensa che si trovi a nord, oltre l’Albero Madre.', highlighted: true }, {
       title: 'Cimelio della portatrice di protesi',
       text: 'La giovane dell’eroico racconto nacque nella marcescenza maledetta. Dopo l’incontro con un mentore e la sua lama fluente ottenne ali di forza incomparabile. Red suppone che il racconto riguardi Millicent, ma l’identità non è ancora confermata.',
     }],
@@ -2039,7 +2040,7 @@ const conceptArchive: LoreConcept[] = [
     category: 'Personaggio', state: 'osservato', liveReadStatus: 'da-leggere',
     summary: 'Guerriero solitario che dà la caccia alle Dita Sanguinanti e ammonisce a non esitare contro di loro.',
     body: 'Yura indossa un grande cappello di ferro e impugna una lama insolitamente lunga. Si definisce cacciatore di Dita Sanguinanti: Senzaluce soggiogati da un sangue corrotto, fanatici che perseguitano i propri simili. Secondo lui la loro follia ha cancellato ogni possibile fratellanza, perciò invita a non lasciare che l’emozione trattenga la lama. Yura considera Eleonora, il Dito Sanguinante Viola, la più letale dei suoi avversari. Anche nella sua devozione al sangue, la riconosce come una fiera cavaliera.',
-    bodyHighlights: ['Yura considera Eleonora, il Dito Sanguinante Viola, la più letale dei suoi avversari. Anche nella sua devozione al sangue, la riconosce come una fiera cavaliera.'],
+    textSections: [{ title: 'Eleonora', text: 'Ferito mortalmente alla Seconda Chiesa di Marika, Yura supplica Eleonora di non cedere più al sangue corrotto. La sua spada gemella, forgiata nella Terra delle Canne, conserva la fama di una maestria simile a un turbine, ora macchiata dal sangue maledetto. La Lacrima di cristallo purificante contrasta il rito del sangue di Mohg.', highlighted: true }],
     imageUrl: './concepts/yura.jpg', imageAlt: 'Yura con il grande cappello di ferro e una lunga lama', imagePosition: '22% 50%',
     externalLinks: [{ label: 'Scheda wiki di Yura', url: 'https://eldenring.wiki.fextralife.com/Bloody_Finger_Hunter_Yura' }],
     evidence: ['Si presenta come cacciatore di Dita Sanguinanti.', 'Interviene nello scontro contro Nerijus.', 'Descrive le Dita Sanguinanti come Senzaluce corrotti che cacciano i propri simili.'],
@@ -2332,7 +2333,7 @@ const conceptArchive: LoreConcept[] = [
     category: 'Personaggio', state: 'osservato', liveReadStatus: 'da-leggere',
     summary: 'Campione dai capelli rossi, padre di Ranni, Radahn e Rykard con Rennala; in seguito divenne secondo marito di Marika e secondo Elden Lord.',
     body: 'Campione dai capelli rossi, combatté Rennala e poi la sposò; da loro nacquero Ranni, Radahn e Rykard. Al matrimonio ordinò ai precettori magici cariani di coprirsi la bocca con una maschera cucita da filo d’oro, imponendo segretezza assoluta sui loro affari. Dopo l’esilio di Godfrey lasciò Caria, divenne consorte di Marika e secondo Elden Lord. L’Icona di Radagon conferma il volto e soprattutto i capelli rossi; racconta inoltre la sua aspirazione alla completezza, perseguita studiando stregonerie con Rennala e incantesimi con Marika. Il Sigillo di Radagon conserva invece il reticolo già confrontato con la statua maschile osservata in chiesa.',
-    bodyHighlights: ['Al matrimonio ordinò ai precettori magici cariani di coprirsi la bocca con una maschera cucita da filo d’oro, imponendo segretezza assoluta sui loro affari.'],
+    textSections: [{ title: 'Combattimenti rituali', text: 'Il Talismano della spada rituale racconta che i combattimenti in onore dell’Albero Madre erano già scomparsi all’epoca del re consorte Radagon; le arene sopravvivono in ogni terra.', highlighted: true }],
     imageUrl: './concepts/statua-chiesa-maschile.webp',
     imageAlt: 'Statua maschile osservata in una chiesa e attribuita forse a Radagon o Godfrey',
     gallery: [
@@ -2706,12 +2707,33 @@ const conceptArchive: LoreConcept[] = [
     tags: ['Seluvis', 'fantocci', 'Therolina', 'Sellen', 'uomo-vaso', 'evocazioni spiritiche'],
     position: { x: 90, y: 97 },
   },
+  {
+    id: 'dominula', name: 'Dominula, villaggio dei mulini', eyebrow: 'Festa e terrore', category: 'Luogo', state: 'osservato', liveReadStatus: 'da-leggere',
+    summary: 'Un villaggio in festa nasconde indizi inquietanti nei costumi e negli strumenti delle danzatrici.',
+    body: 'Un fantasma terrorizzato supplica di non essere scuoiato mentre sente una melodia festosa. I cappucci delle danzatrici accompagnano la festa; quello blu è riservato alle giovani che vi hanno un ruolo centrale. Le armi cerimoniali ornate di fiori e stoffe concedono piccole quantità di rune colpendo: mannaia, falcetto e rastrello sono fatti di ossa umane, mentre la mazza porta un teschio troppo grande per essere umano.',
+    evidence: ['Un fantasma teme di essere scuoiato.', 'Le armi cerimoniali ricavano rune dai colpi.', 'Tre strumenti sono fatti di ossa umane.'], questions: ['Qual è il significato della festa?', 'A chi appartiene il grande teschio?'], tags: ['Dominula', 'festa', 'danzatrici', 'ossa', 'rune'], position: { x: 30, y: 93 },
+  },
+  {
+    id: 'apostolo-sacriderma', name: 'Apostolo Sacriderma', eyebrow: 'Fiamma nera', category: 'Personaggio', state: 'osservato', liveReadStatus: 'da-leggere',
+    summary: 'Un Apostolo Sacriderma affrontato a Dominula impugna una lama gemella dalla forma inquietante.',
+    body: 'Il Godskin Peeler combina una falce con una punta spiraliforme pensata per perforare la carne. La Fiamma nera purificante racconta che la fiamma nera poteva un tempo uccidere gli dèi, ma perse il suo vero potere quando Maliketh sigillò la Morte Destinata.',
+    imageUrl: 'https://static.wikia.nocookie.net/eldenring/images/b/b5/ER_Godskin_Apostle_Dominula.jpeg/revision/latest?cb=20230319221945', imageAlt: 'Apostolo Sacriderma nel villaggio di Dominula',
+    evidence: ['La sua lama gemella ha una falce e una punta a spirale.', 'La fiamma nera perse il vero potere dopo il sigillo della Morte Destinata.'], questions: ['Chi sono gli Apostoli Sacriderma?', 'Quale rapporto hanno con gli dèi?'], tags: ['Sacriderma', 'Dominula', 'fiamma nera', 'Maliketh', 'Morte Destinata'], position: { x: 70, y: 93 },
+  },
+  {
+    id: 'altus-indizi-aurei', name: 'Altus: oro e presagi', eyebrow: 'Ai piedi dell’Albero Madre', category: 'Indizio', state: 'da-verificare', liveReadStatus: 'da-leggere',
+    summary: 'Un presagio sul ponte e due oggetti raccontano la protezione dell’Albero Madre e i conflitti del passato.',
+    body: 'La leggidita sul ponte crollato parla di rovine d’oro a est e del sacrilegio del serpente a ovest, attribuendo il dolore che attende a una maledizione di Marika. A est si trova la capitale, a ovest il Monte Gelmir: il nesso è una pista da verificare. La Spada aurea del troll fu data ai giganti minori che combatterono per l’Albero Madre nella guerra contro i Giganti; ora essi hanno perso la ragione e le lame hanno perso la doratura. Il Talismano Granscudo racconta che i cavalieri di Leyndell imitavano le Sentinelle dell’Albero e ponevano lo scudo prima della spada per proteggere ciò che lo merita.',
+    evidence: ['La leggidita nomina rovine d’oro, un serpente e la maledizione di Marika.', 'Giganti minori combatterono per l’Albero Madre.', 'I cavalieri di Leyndell prendevano a modello le Sentinelle.'], questions: ['Il serpente indica qualcosa sul Monte Gelmir?', 'Che cosa significa la maledizione?'], tags: ['Altus', 'leggidita', 'Leyndell', 'Gelmir', 'serpente', 'giganti', 'Sentinelle'], position: { x: 10, y: 93 },
+  },
 ]
 
 const currentEpisodeConceptIds = new Set<string>([
   'mezzolupo', 'ranni-principessa-lunare', 'bestia-meteoritica', 'medaglione-dectus', 'dracotumulo',
+  'melina', 'goldmask', 'roderika', 'millicent', 'yura', 'radagon', 'dominula', 'apostolo-sacriderma', 'altus-indizi-aurei',
 ])
 const currentEpisodeUpdatedConceptIds = new Set<string>([
+  'melina', 'goldmask', 'roderika', 'millicent', 'yura', 'radagon',
   'mezzolupo', 'ranni-principessa-lunare', 'bestia-meteoritica', 'medaglione-dectus', 'dracotumulo',
 ])
 
@@ -2724,6 +2746,9 @@ export const concepts: LoreConcept[] = conceptArchive.map((concept) => ({
 }))
 
 export const connections: LoreConnection[] = [
+  { id: 'dominula-apostolo', from: 'dominula', to: 'apostolo-sacriderma', label: 'incontro al villaggio', note: 'Un Apostolo Sacriderma compare a Dominula.', kind: 'traccia' },
+  { id: 'apostolo-maliketh', from: 'apostolo-sacriderma', to: 'maliketh-lama-nera', label: 'fiamma e morte', note: 'La fiamma nera perse il vero potere quando Maliketh sigillò la Morte Destinata.', kind: 'traccia' },
+  { id: 'altus-leyndell', from: 'altus-indizi-aurei', to: 'leyndell', label: 'verso est', note: 'La leggidita indica rovine d’oro a est; la capitale si trova in quella direzione.', kind: 'ipotesi' },
   {
     id: 'astel-citta-eterna', from: 'bestia-meteoritica', to: 'citta-eterna', label: 'il cielo sottratto',
     note: 'Il Ricordo di Astel gli attribuisce la distruzione di una Città Eterna e la perdita del suo cielo. La città non è nominata.', kind: 'traccia',

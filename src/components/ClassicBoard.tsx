@@ -47,6 +47,7 @@ const currentBoardCanvasHeight = 25000
 const previousLiveBoardCanvasHeight = 27000
 const boardHeight = 29000
 const latestLiveLayoutConceptIds = new Set([
+  'altus-indizi-aurei', 'dominula', 'apostolo-sacriderma',
   'albinauri',
   'festival-radahn',
   'jerren',
@@ -607,6 +608,9 @@ const boardConceptOrder = [
   'lacrime-argento',
   'compagnia-falco-caduto',
   'tesoro-di-nokron',
+  'altus-indizi-aurei',
+  'dominula',
+  'apostolo-sacriderma',
 ] as const
 
 const orderedConcepts = boardConceptOrder

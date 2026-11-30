@@ -2,21 +2,21 @@
   color-scheme: dark;
   font-family: 'Roboto', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   color: #ece8dc;
-  background: #141510;
+  background: #1b160d;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
-  --color-ink: #171813;
-  --color-ink-soft: #25261f;
-  --color-ink-raised: #303128;
+  --color-ink: #21190e;
+  --color-ink-soft: #302514;
+  --color-ink-raised: #40301b;
   --color-paper: #eee4cd;
   --color-paper-deep: #dfd0ad;
   --color-paper-ink: #242219;
   --color-muted: #aaa99d;
-  --color-gold: #c7aa70;
-  --color-gold-light: #e0ca91;
+  --color-gold: #d0a94f;
+  --color-gold-light: #f0d997;
   --color-red: #922f2c;
   --color-red-light: #c9554f;
-  --color-cork: #945f39;
+  --color-cork: #9a743c;
   --color-line: rgba(213, 201, 173, 0.17);
   --focus-ring: #f3d98a;
   --radius-sm: 4px;
@@ -34,7 +34,7 @@
 
 html {
   min-width: 320px;
-  background: #141510;
+  background: #1b160d;
   scroll-behavior: smooth;
 }
 
@@ -47,7 +47,7 @@ body {
   background:
     linear-gradient(rgba(255, 255, 255, 0.014) 1px, transparent 1px),
     linear-gradient(90deg, rgba(255, 255, 255, 0.014) 1px, transparent 1px),
-    #141510;
+    #1b160d;
   background-size: 32px 32px;
 }
 
@@ -1507,7 +1507,7 @@ main:focus-visible {
   overflow: hidden;
   border: 0;
   color: #fff8e7;
-  background: #171813;
+  background: #21190e;
   cursor: zoom-in;
 }
 
