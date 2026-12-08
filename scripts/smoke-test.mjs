@@ -38,6 +38,7 @@ await page.evaluate(() => localStorage.clear())
 await page.reload({ waitUntil: 'domcontentloaded' })
 await page.getByRole('button', { name: 'Lavagna completa', exact: true }).click()
 
+assert.match(await page.locator('.urgent-reminder').textContent(), /urgente.*Gurranq.*radici mortali/i)
 assert.equal(new URL(page.url()).hash, '#/board')
 assert.equal(await page.locator('h1').textContent(), 'Lavagna completa')
 assert.equal(await page.locator('.concept-card').count(), 133)
@@ -265,8 +266,8 @@ assert.match(await page.locator('.board-legend').textContent(), /Evento\s*4/)
 assert.match(await page.locator('.board-legend').textContent(), /Tema\s*32/)
 assert.match(await page.locator('.board-legend').textContent(), /Personaggio\s*64/)
 assert.match(await page.locator('.board-legend').textContent(), /Luogo\s*19/)
-assert.equal(await page.locator('.concept-card.is-read').count(), 127)
-assert.equal(await page.locator('.concept-card.is-unread').count(), 6)
+assert.equal(await page.locator('.concept-card.is-read').count(), 124)
+assert.equal(await page.locator('.concept-card.is-unread').count(), 9)
 assert.equal(
   await page
     .locator('.concept-card.is-read')
@@ -346,7 +347,7 @@ assert.match(
   /eroi.*comunione draconica/is,
 )
 assert.match(await page.locator('.board-live-note').textContent(), /133 appunti.*253 fili/is)
-assert.match(await page.locator('.board-legend').textContent(), /Da leggere\s*6/)
+assert.match(await page.locator('.board-legend').textContent(), /Da leggere\s*9/)
 
 await page.getByRole('button', { name: 'Apri la prima novità' }).click()
 await page.locator('.concept-dialog[open]').waitFor()

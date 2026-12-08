@@ -506,6 +506,7 @@ const conceptArchive: LoreConcept[] = [
     summary:
       'Luce dorata visibile ai Senzaluce: restituisce loro vita e indica il cammino verso l’Elden Ring.',
     body: 'La Grazia è una luce dorata che guida i Senzaluce e nell’introduzione si accende accanto a cinque di loro. Marika afferma di poterla sottrarre, spegnendo l’oro negli occhi e causando l’esilio dall’Interregno. Gli occhi dorati di Kenneth suggeriscono invece che conservi la Grazia e che non sia un Senzaluce.',
+    textSections: [{ title: 'Runa del lord', text: 'La Runa del lord è una grande traccia d’oro, Grazia custodita negli abitanti dell’Interregno, che concede 50.000 rune. Apparteneva a chi era destinato a diventare lord: dopo la frantumazione dell’Elden Ring, di quel destino rimase soltanto un dovere lontano.', highlighted: true }],
     imageUrl: './concepts/grazia.jpg',
     imageAlt: 'Una scia luminosa della Grazia sopra un luogo di riposo nell’Interregno',
     evidence: [
@@ -548,9 +549,9 @@ const conceptArchive: LoreConcept[] = [
     state: 'osservato',
     liveReadStatus: 'da-leggere',
     summary:
-      'Figura spettrale diretta all’Albero Madre; lungo il viaggio trasmette le parole di Marika sul dominio dell’Ordine e sulla scelta di restarne fuori.',
+      'Figura spettrale che ha affidato Torrente a Red e trasmesso echi delle parole di Marika. Giunta a Leyndell, cerca risposte sulle proprie origini.',
     body: 'Melina appare e scompare come uno spettro. Portava con sé il destriero Torrente e ce lo affida; inoltre si offre di trasformare le rune in forza come farebbe una Vergine delle Dita, a patto che la accompagniamo alla base dell’Albero Madre. Al Grande Montacarichi di Dectus riferisce un’eco di Marika: l’Albero Madre controlla ogni cosa e impone una scelta, unirsi all’Ordine oppure restarne fuori, senza potere e relegati ai margini.',
-    textSections: [{ title: 'Alle porte dell’Albero Madre', text: 'Melina racconta di essere nata ai piedi dell’Albero Madre, dove sua madre le diede uno scopo. Vuole scoprire da sé la ragione della sua vita, bruciata e priva di corpo.' }],
+    textSections: [{ title: 'Alle porte dell’Albero Madre', text: 'Melina racconta di essere nata ai piedi dell’Albero Madre, dove sua madre le diede uno scopo. Vuole scoprire da sé la ragione della sua vita, bruciata e priva di corpo.' }, { title: 'La separazione a Leyndell', text: 'Raggiunta la capitale, Melina considera compiuto il loro accordo e si separa da Red. Le lascia la capacità di trasformare le rune in forza e di evocare Torrente. Melina vuole raggiungere l’Albero Madre per capire meglio la propria origine.', highlighted: true }],
     imageUrl: './concepts/melina.png',
     imageAlt: 'Melina con un occhio chiuso e un simbolo scuro sul volto',
     evidence: [
@@ -633,7 +634,7 @@ const conceptArchive: LoreConcept[] = [
     liveReadStatus: 'da-leggere',
     summary: 'Senzaluce detto “vile”, apparso in forma rossa alla Tavola Rotonda e associato a una maledizione temuta dagli spiriti.',
     body: 'Il Mangiasterco viene presentato fra i Senzaluce richiamati dalla Grazia con l’appellativo “vile”. Alla Tavola Rotonda appare in forma rossa, simile a quella di un invasore. Parla di una maledizione che affligge la vita e di una benedizione aborrita; minaccia di uccidere e contaminare chi disturba la sua quiete.',
-    textSections: [{ title: 'Il lamento degli spiriti', text: 'Dall’altro lato della Tavola, Roderika sente un coro incessante di spiriti che urlano e gemono temendo una maledizione. Avverte anche la maledizione stessa e immagina la sofferenza inflitta a molte anime; ci invita a mantenere le distanze dal Mangiasterco.', highlighted: true }],
+    textSections: [{ title: 'Il lamento degli spiriti', text: 'Dall’altro lato della Tavola, Roderika sente un coro incessante di spiriti che urlano e gemono temendo una maledizione. Avverte anche la maledizione stessa e immagina la sofferenza inflitta a molte anime; ci invita a mantenere le distanze dal Mangiasterco.', highlighted: true }, { title: 'La maledizione del semenzaio', text: 'A Leyndell troviamo la maledizione su un cadavere seduto, legato a una sedia in una stanza isolata, con sangue nella zona dell’inguine. La descrizione parla di una piaga tenera con corna del Presagio, coltivata dal Mangiasterco sui corpi che ha ucciso e contaminato: impedisce alle anime di tornare all’Albero Madre, lasciandole maledette per sempre. La scena suggerisce ciò che può aver subito la vittima. Possibile riferimento al mito del kappa e dello shirikodama: Red, chiedi a Gibbo; il collegamento è da verificare.', highlighted: true }],
     imageUrl: './concepts/mangiasterco.png',
     imageAlt: 'Il Mangiasterco incatenato mentre una luce dorata si accende sul suo petto',
     gallery: [{ imageUrl: './quests/mangiasterco.png', imageAlt: 'Il Mangiasterco in forma rossa alla Tavola Rotonda', caption: 'Il Mangiasterco alla Tavola Rotonda' }],
@@ -1325,6 +1326,7 @@ const conceptArchive: LoreConcept[] = [
     liveReadStatus: 'da-leggere',
     summary: 'Città in rovina accanto ad Aeonia, invasa da fiori della marcescenza e apparizioni di combattenti magici.',
     body: 'Sellia sembra completamente deserta. Fra le rovine e i fiori scarlatti compaiono soltanto fantasmi o apparizioni di maghi e guerrieri magici. Le vicine miniere contengono scintipietra e nascondono trappole per i viaggiatori.',
+    textSections: [{ title: 'L’arte di nascondersi', text: 'Le stregonerie di Sellia trovate da Red occultano il corpo e l’arma. Gli assassini della città appaiono così maestri nel celarsi, muoversi nella notte e sfruttare l’invisibilità.', highlighted: true }],
     imageUrl: './concepts/sellia.png',
     imageAlt: 'Le torri e le rovine di Sellia illuminate da bagliori magici',
     evidence: ['È chiamata città della stregoneria.', 'È invasa dai fiori della marcescenza.', 'È abitata da apparizioni di maghi e guerrieri.', 'Nelle miniere vicine si raccoglie scintipietra.'],
@@ -2049,7 +2051,7 @@ const conceptArchive: LoreConcept[] = [
     category: 'Tema', state: 'osservato', liveReadStatus: 'da-leggere',
     summary: 'I draghi moderni discendono da antichi progenitori corazzati di pietra e possono essere permeati da elementi come la scintipietra.',
     body: 'I draghi moderni discendono da progenitori corazzati di scaglie di pietra, divenute ora capaci di ferirli mortalmente. Il drago a quattro ali di Leyndell potrebbe appartenere alla stirpe antica. Smarag, drago moderno ricoperto di scintipietra e capace di soffiare fiamme magiche, dimostra che la stirpe può essere permeata da elementi differenti.',
-    textSections: [{ title: 'Godwyn, Fortissax e Kristoff', text: 'Un cimitero di spade ad Altus ricorda la mattanza dei draghi antichi: Godwyn l’Aureo lottò fino all’ultimo e la sua impresa gli valse l’amicizia del temuto Fortissax. Le ceneri di Kristoff descrivono il cavaliere di Leyndell come devoto agli antichi draghi, capaci di colpire con i fulmini. Dopo la Prima Difesa di Leyndell, la cattura di Godefroy l’Innestato gli valse l’onore della sepoltura nell’Albero Madre. L’amicizia potrebbe essere legata alla nascita del culto dei draghi, ma la lapide non lo conferma.', highlighted: true }],
+    textSections: [{ title: 'Godwyn, Fortissax e Kristoff', text: 'Un cimitero di spade ad Altus ricorda la mattanza dei draghi antichi: Godwyn l’Aureo lottò fino all’ultimo e la sua impresa gli valse l’amicizia del temuto Fortissax. Le ceneri di Kristoff descrivono il cavaliere di Leyndell come devoto agli antichi draghi, capaci di colpire con i fulmini. Dopo la Prima Difesa di Leyndell, la cattura di Godefroy l’Innestato gli valse l’onore della sepoltura nell’Albero Madre. L’amicizia potrebbe essere legata alla nascita del culto dei draghi, ma la lapide non lo conferma.', highlighted: true }, { title: 'Le sentinelle draconiche', text: 'Le armi delle sentinelle draconiche sono composte di scaglie, ossa e denti dei draghi antichi. La loro descrizione conferma che il fulmine dei draghi antichi è particolarmente efficace contro i draghi moderni.', highlighted: true }],
     imageUrl: './concepts/drago-smarag.png', imageAlt: 'Smarag, drago a due ali ricoperto di scintipietra, soffia una fiamma magica azzurra', imagePosition: '50% 40%',
     gallery: [{ imageUrl: './concepts/grasso-antidrago.png', imageAlt: 'Grasso solidificato preparato con una miscela di pietra ghiaiosa', caption: 'Grasso antidrago · le scaglie perdute feriscono i discendenti' }],
     evidence: ['I draghi moderni discendono dai draghi antichi.', 'Nel passaggio fra le stirpi hanno perduto le scaglie di pietra.', 'Smarag è un drago moderno infuso di scintipietra.', 'Smarag soffia fiamme magiche.'],
@@ -2652,9 +2654,11 @@ const conceptArchive: LoreConcept[] = [
 
 const currentEpisodeConceptIds = new Set<string>([
   'assassine-neri-coltelli', 'albero-madre', 'godrick-innestato', 'mangiasterco', 'draghi-antichi', 'morbo-mortale',
+  'grazia', 'melina', 'sellia',
 ])
 const currentEpisodeUpdatedConceptIds = new Set<string>([
   'assassine-neri-coltelli', 'albero-madre', 'godrick-innestato', 'mangiasterco', 'draghi-antichi', 'morbo-mortale',
+  'grazia', 'melina', 'sellia',
 ])
 
 export const concepts: LoreConcept[] = conceptArchive.map((concept) => ({

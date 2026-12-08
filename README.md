@@ -34,7 +34,7 @@ Gli approfondimenti editoriali esterni alla live sono riconoscibili dal tag
 **Approfondimento di Trainer**. Restano separati dalle osservazioni confermate e
 non anticipano la soluzione del mistero proposto.
 
-Il nuovo giro di lettura raccoglie sei schede aggiornate, la nuova quest del Mangiasterco e un indizio aggiornato per Maschera d’Oro. Le note mantengono una separazione netta:
+Il giro di lettura conserva nove schede aggiornate, la nuova quest del Mangiasterco e gli aggiornamenti di Melina, Gurranq e Maschera d’Oro. Un promemoria urgente ricorda di consegnare a Gurranq le radici mortali. Le note mantengono una separazione netta:
 identità, lore e ipotesi sulla lavagna;
 azioni compiute, posizioni e prossimi passi nel Questbook. Quando un fatto è già
 spiegato altrove, il testo rimanda alla scheda dedicata.

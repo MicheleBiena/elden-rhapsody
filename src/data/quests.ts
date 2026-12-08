@@ -7,15 +7,16 @@ export const quests: QuestEntry[] = [
     id: "melina",
     title: "I offer you an accord",
     npc: "Melina",
-    region: "Sepolcride, Liurnia e Altopiano di Altus",
-    status: "in-corso",
-    summary: "Ad Altus Melina ricorda la propria nascita ai piedi dell’Albero Madre e vuole scoprire il proprio scopo.",
+    region: "Sepolcride, Liurnia, Altus e Leyndell",
+    status: "conclusa",
+    updateKind: "aggiornata",
+    summary: "A Leyndell l’accordo con Melina è compiuto. Lei parte per cercare le proprie origini e ci lascia la capacità di crescere e di evocare Torrente.",
 
-    lastSeen: { location: "Altopiano di Altus", note: "Melina ci parla presso una Grazia fuori da Leyndell." },
+    lastSeen: { location: "Leyndell, capitale reale", note: "Melina si separa da Red dopo l’arrivo nella capitale." },
 
     destination: {
       location: "Leyndell, ai piedi dell’Albero Madre",
-      note: "Dobbiamo raggiungere la capitale e accompagnare Melina ai piedi dell’Albero Madre.",
+      note: "Melina vuole raggiungere l’Albero Madre per capire meglio la propria origine.",
     },
 
     steps: [
@@ -52,12 +53,8 @@ export const quests: QuestEntry[] = [
         text: "Troviamo la metà destra del Medaglione di Dectus a Forte Faroth, nel Dracotumulo, e completiamo il sigillo.",
       },
       { title: "L’Albero Madre è vicino", text: "A una Grazia di Altus Melina ricorda di essere nata ai piedi dell’Albero Madre, dove sua madre le diede uno scopo. Vuole scoprire da sé perché vive, bruciata e priva di corpo." },
+      { title: "L’accordo è compiuto", text: "Raggiungiamo Leyndell e Melina si separa da Red. Le lascia la capacità di trasformare le rune in forza e di evocare Torrente; vuole raggiungere l’Albero Madre per comprendere meglio la propria origine." },
     ],
-
-    nextStep: {
-      text: "Proseguire verso Leyndell e accompagnare Melina ai piedi dell’Albero Madre.",
-      hypothetical: false,
-    },
 
     portrait: {
       imageUrl: "./concepts/melina.png",
@@ -828,6 +825,7 @@ export const quests: QuestEntry[] = [
     npc: "Gurranq, bestia ecclesiastica",
     region: "Dracotumulo",
     status: "in-corso",
+    updateKind: "aggiornata",
     summary:
       "Le radici mortali comparvero dopo la Notte dei Neri Coltelli e precedettero i non morti. Gurranq vuole consumarle; Red ipotizza che consegnargliele tutte possa fermare la piaga.",
     lastSeen: {
@@ -1420,11 +1418,12 @@ export const quests: QuestEntry[] = [
   },
   {
     id: "maledire-il-mondo", title: "Maledire il mondo", npc: "Mangiasterco", region: "Tavola Rotonda", status: "in-corso", updateKind: "nuova",
-    summary: "Il Mangiasterco è apparso in forma rossa alla Tavola Rotonda. Roderika avverte che gli spiriti temono la sua maledizione.",
+    summary: "Alla Tavola Rotonda incontriamo il Mangiasterco; a Leyndell troviamo una maledizione del semenzaio su una sua vittima.",
     lastSeen: { location: "Tavola Rotonda", note: "Il Mangiasterco ci intima di lasciarlo in pace." },
     steps: [
       { title: "Un ospite inquietante", text: "Incontriamo il Mangiasterco alla Tavola Rotonda, in una forma rossa simile a quella di un invasore. Parla di una maledizione e di una benedizione aborrita, poi ci minaccia se disturbiamo la sua quiete." },
       { title: "Il timore degli spiriti", text: "Roderika sente da lontano gli spiriti urlare e gemere di paura per una maledizione. Immagina la sofferenza inflitta a molte anime e ci chiede di stare lontani dal Mangiasterco." },
+      { title: "La maledizione del semenzaio", text: "A Leyndell troviamo una maledizione del semenzaio su un cadavere legato a una sedia. La descrizione la attribuisce a un corpo ucciso e contaminato dal Mangiasterco: la maledizione impedisce all’anima di tornare all’Albero Madre." },
     ],
     portrait: { imageUrl: "./quests/mangiasterco.png", imageAlt: "Il Mangiasterco in forma rossa alla Tavola Rotonda" },
     linkedConceptIds: ["mangiasterco", "roderika", "spiriti", "tavola-rotonda"],

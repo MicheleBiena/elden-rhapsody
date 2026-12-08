@@ -28,6 +28,7 @@ import { ConceptImage } from './ConceptImage'
 import { HighlightedText } from './HighlightedText'
 import { ImageLightbox } from './ImageLightbox'
 import { KeywordText } from './KeywordText'
+import { UrgentReminder } from './UrgentReminder'
 
 const legacyBoardHeight = 3600
 const previousBoardHeight = 4400
@@ -908,6 +909,8 @@ export function ClassicBoard({
           </div>
         </aside>
       </header>
+
+      <UrgentReminder />
 
       <div className="board-toolbar board-toolbar--focused" aria-label="Strumenti della lavagna">
         <div className="board-origin-note">

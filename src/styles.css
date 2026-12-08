@@ -55,6 +55,23 @@ body.modal-open {
   overflow: hidden;
 }
 
+.urgent-reminder {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+  margin: 0 0 18px;
+  padding: 14px 18px;
+  border: 1px solid #cf9a4f;
+  border-left: 4px solid #e6b45e;
+  border-radius: 4px;
+  background: #3a2615;
+  color: #fff1d2;
+  line-height: 1.5;
+}
+.urgent-reminder strong { color: #ffe0a2; }
+.urgent-reminder a { color: #ffe0a2; text-underline-offset: 3px; }
+
 button,
 input,
 textarea {

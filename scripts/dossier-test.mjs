@@ -15,6 +15,8 @@ try {
   assert.equal(await page.locator('.dossier-note').count(), 9)
   assert.equal(await page.locator('.dossier-note.is-unread').count(), 0)
   assert.equal(await page.locator('#dossier-detail-title').textContent(), 'Kalé')
+  assert.match(await page.locator('.urgent-reminder').textContent(), /urgente.*Gurranq.*radici mortali/i)
+  assert.equal(await page.locator('.urgent-reminder a').getAttribute('href'), '#/questbook/gurranq')
   const groupButtons = page.locator('.dossier-rail button')
   assert.equal(await groupButtons.count(), 15)
   await groupButtons.nth(3).click()
@@ -183,7 +185,7 @@ try {
 
   await groupButtons.nth(7).click()
   assert.equal(await page.locator('.dossier-note').count(), 12)
-  assert.equal(await page.locator('.dossier-note.is-unread').count(), 0)
+  assert.equal(await page.locator('.dossier-note.is-unread').count(), 1)
   await page.getByRole('button', { name: 'Apri Festival di Radahn', exact: true }).click()
   assert.match(await page.locator('.dossier-detail').textContent(), /Jerren.*nove campioni.*Dune Gementi.*Nokron/is)
   assert.equal(await page.locator('.dossier-gallery').count(), 1)
@@ -305,12 +307,12 @@ try {
   await page.waitForFunction(() => document.querySelector('#dossier-page-title').textContent === 'Castel Morne')
   assert.equal(await page.locator('#dossier-detail-title').textContent(), 'Progenie')
 
-  const liveNotes = ['assassine-neri-coltelli', 'albero-madre', 'godrick-innestato', 'mangiasterco', 'draghi-antichi', 'morbo-mortale']
-  await page.getByRole('button', { name: '6 da leggere', exact: true }).click()
+  const liveNotes = ['assassine-neri-coltelli', 'albero-madre', 'godrick-innestato', 'grazia', 'melina', 'mangiasterco', 'draghi-antichi', 'sellia', 'morbo-mortale']
+  await page.getByRole('button', { name: '9 da leggere', exact: true }).click()
   for (const [index, id] of liveNotes.entries()) {
     await page.waitForURL(new RegExp(`#/board/${id}$`))
     assert.match(await page.locator('.dossier-detail-meta').textContent(), /Aggiornata/)
-    assert.equal(await page.locator('.dossier-text-section.is-highlighted').count(), 1)
+    assert.equal(await page.locator('.dossier-text-section.is-highlighted').count(), ['mangiasterco', 'draghi-antichi'].includes(id) ? 2 : 1)
     if (index < liveNotes.length - 1) await page.getByRole('button', { name: 'Appunto successivo', exact: true }).click()
   }
   await page.getByRole('button', { name: 'Esci dalla lettura live', exact: true }).click()
@@ -454,7 +456,7 @@ try {
   await page.getByRole('button', { name: 'Torna al fascicolo', exact: true }).click()
   await page.waitForURL(/#\/board$/)
   assert.deepEqual(errors, [])
-  console.log('Dossiers passed: 133 cards, 6 unread, overlap repair, dragging, keyboard, zoom, links, history, search, mobile and legacy migration.')
+  console.log('Dossiers passed: 133 cards, 9 unread, overlap repair, dragging, keyboard, zoom, links, history, search, mobile and legacy migration.')
 } finally {
   await browser.close()
 }
