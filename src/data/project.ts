@@ -79,6 +79,11 @@ const conceptArchive: LoreConcept[] = [
     }],
     textSections: [
       {
+        title: 'Alecto e Tiche',
+        text: 'Le ceneri di Tiche raccontano che fu una delle assassine che intrisero i pugnali della Runa della Morte e uccisero Godwyn l’Aureo. Figlia di Alecto, capo dei Neri Coltelli, Tiche morì proteggendo la madre durante la fuga dalla capitale.',
+        highlighted: true,
+      },
+      {
         title: 'Pugnale ceruleo dell’assassino',
         text: 'Amuleto modellato sulle lame scure della Notte dei Neri Coltelli. I colpi critici ripristinano PA; la descrizione ricorda che quelle lame diedero ai semidei il primo assaggio della morte.',
       },
@@ -283,6 +288,7 @@ const conceptArchive: LoreConcept[] = [
     summary:
       'Albero dorato dominante; gli Alberi Madre Minori producono resine, mentre i Semi d’oro generano piccoli arboscelli.',
     body: 'L’Albero Madre domina l’Interregno ed è legato alla Grazia. Gli Alberi Madre Minori crescono in varie regioni, producono resine usate nelle fiale e possono essere difesi da Avatar. Dopo lo Shattering, i Semi d’oro sparsi dall’Albero Madre hanno generato arboscelli luminosi: sembra quindi che l’albero stia tentando di riprodursi.',
+    textSections: [{ title: 'I semi impossibili', text: 'Il Talismano del seme cremisi racconta che un tempo l’Albero Madre era ritenuto perfetto ed eterno e si credeva impossibile l’esistenza dei suoi semi. La loro comparsa suggerisce che l’albero possa essere ormai in declino o morente: è un’interpretazione, non una conferma della descrizione.', highlighted: true }],
     imageUrl: './concepts/albero-madre.webp',
     imageAlt: 'L’enorme Albero Madre risplende d’oro sopra l’Interregno',
     gallery: [
@@ -374,6 +380,10 @@ const conceptArchive: LoreConcept[] = [
     imageAlt: 'Godrick con una corona e numerose braccia innestate sul corpo',
     imagePosition: '55% 25%',
     textSections: [{
+      title: 'Godefroy e gli innesti',
+      text: 'Le ceneri del cavaliere Kristoff raccontano che catturò Godefroy l’Innestato dopo la Prima Difesa di Leyndell. Il suo appellativo richiama la pratica di Godrick e apre una domanda sulla sua origine e su un possibile legame fra i due: nessuno dei due è confermato dalla descrizione.',
+      highlighted: true,
+    }, {
       title: 'Le sue parole',
       text: 'Pretende che il Senzaluce si inginocchi e considera persino gli altri corpi in termini di materiale per gli innesti. Agli avi chiede di guardarlo; nelle ultime parole immagina un ritorno insieme a una dimora immersa nei raggi d’oro. Non sappiamo a chi si rivolga né quale casa intenda.',
     }],
@@ -385,7 +395,7 @@ const conceptArchive: LoreConcept[] = [
       'Kenneth afferma che fu sconfitto da Malenia e si sottomise.',
       'Viene indicato come sangue di Godfrey e ultimo della stirpe aurea.',
     ],
-    questions: ['Perché rivendica una parentela con il drago?', 'Chi dovrebbe tornare con lui alla dimora dorata?', 'Chi realizza gli innesti sui suoi sottoposti?'],
+    questions: ['Perché rivendica una parentela con il drago?', 'Chi dovrebbe tornare con lui alla dimora dorata?', 'Chi realizza gli innesti sui suoi sottoposti?', 'Che rapporto c’è fra Godefroy e Godrick? Da dove ha origine la pratica degli innesti?'],
     tags: ['Godrick', 'Grantempesta', 'innesto', 'semidio'],
     position: { x: 87, y: 34 },
   },
@@ -621,10 +631,12 @@ const conceptArchive: LoreConcept[] = [
     category: 'Personaggio',
     state: 'osservato',
     liveReadStatus: 'da-leggere',
-    summary: 'Senzaluce nominato nell’introduzione con l’appellativo di “vile”.',
-    body: 'Il Mangiasterco viene presentato fra i Senzaluce richiamati dalla Grazia. Per ora l’unico giudizio esplicito su di lui è l’appellativo “vile”.',
+    summary: 'Senzaluce detto “vile”, apparso in forma rossa alla Tavola Rotonda e associato a una maledizione temuta dagli spiriti.',
+    body: 'Il Mangiasterco viene presentato fra i Senzaluce richiamati dalla Grazia con l’appellativo “vile”. Alla Tavola Rotonda appare in forma rossa, simile a quella di un invasore. Parla di una maledizione che affligge la vita e di una benedizione aborrita; minaccia di uccidere e contaminare chi disturba la sua quiete.',
+    textSections: [{ title: 'Il lamento degli spiriti', text: 'Dall’altro lato della Tavola, Roderika sente un coro incessante di spiriti che urlano e gemono temendo una maledizione. Avverte anche la maledizione stessa e immagina la sofferenza inflitta a molte anime; ci invita a mantenere le distanze dal Mangiasterco.', highlighted: true }],
     imageUrl: './concepts/mangiasterco.png',
     imageAlt: 'Il Mangiasterco incatenato mentre una luce dorata si accende sul suo petto',
+    gallery: [{ imageUrl: './quests/mangiasterco.png', imageAlt: 'Il Mangiasterco in forma rossa alla Tavola Rotonda', caption: 'Il Mangiasterco alla Tavola Rotonda' }],
     evidence: ['È un Senzaluce.', 'Viene definito “vile”.', 'La Grazia si accende vicino a lui.'],
     questions: ['Perché viene definito vile?', 'Chi lo ha imprigionato?'],
     tags: ['Mangiasterco', 'Senzaluce', 'prigioniero'],
@@ -2037,10 +2049,11 @@ const conceptArchive: LoreConcept[] = [
     category: 'Tema', state: 'osservato', liveReadStatus: 'da-leggere',
     summary: 'I draghi moderni discendono da antichi progenitori corazzati di pietra e possono essere permeati da elementi come la scintipietra.',
     body: 'I draghi moderni discendono da progenitori corazzati di scaglie di pietra, divenute ora capaci di ferirli mortalmente. Il drago a quattro ali di Leyndell potrebbe appartenere alla stirpe antica. Smarag, drago moderno ricoperto di scintipietra e capace di soffiare fiamme magiche, dimostra che la stirpe può essere permeata da elementi differenti.',
+    textSections: [{ title: 'Godwyn, Fortissax e Kristoff', text: 'Un cimitero di spade ad Altus ricorda la mattanza dei draghi antichi: Godwyn l’Aureo lottò fino all’ultimo e la sua impresa gli valse l’amicizia del temuto Fortissax. Le ceneri di Kristoff descrivono il cavaliere di Leyndell come devoto agli antichi draghi, capaci di colpire con i fulmini. Dopo la Prima Difesa di Leyndell, la cattura di Godefroy l’Innestato gli valse l’onore della sepoltura nell’Albero Madre. L’amicizia potrebbe essere legata alla nascita del culto dei draghi, ma la lapide non lo conferma.', highlighted: true }],
     imageUrl: './concepts/drago-smarag.png', imageAlt: 'Smarag, drago a due ali ricoperto di scintipietra, soffia una fiamma magica azzurra', imagePosition: '50% 40%',
     gallery: [{ imageUrl: './concepts/grasso-antidrago.png', imageAlt: 'Grasso solidificato preparato con una miscela di pietra ghiaiosa', caption: 'Grasso antidrago · le scaglie perdute feriscono i discendenti' }],
     evidence: ['I draghi moderni discendono dai draghi antichi.', 'Nel passaggio fra le stirpi hanno perduto le scaglie di pietra.', 'Smarag è un drago moderno infuso di scintipietra.', 'Smarag soffia fiamme magiche.'],
-    questions: ['Il drago a quattro ali di Leyndell è un drago antico?', 'Come viene infuso un drago con la scintipietra?', 'Quali altri elementi possono permeare i draghi?'],
+    questions: ['Il drago a quattro ali di Leyndell è un drago antico?', 'Chi è Fortissax?', 'Il culto dei draghi antichi nacque dall’amicizia con Godwyn?', 'Come viene infuso un drago con la scintipietra?', 'Quali altri elementi possono permeare i draghi?'],
     tags: ['draghi', 'draghi antichi', 'scaglie di pietra', 'Smarag', 'scintipietra', 'Leyndell'], position: { x: 50, y: 90 },
   },
   {
@@ -2150,6 +2163,7 @@ const conceptArchive: LoreConcept[] = [
     category: 'Tema', state: 'osservato', liveReadStatus: 'da-leggere',
     summary: 'Corruzione legata agli effetti della Morte: deforma i corpi e ha infine ucciso sia D sia Rogier.',
     body: 'Il morbo contamina Rogier dopo il contatto con il cadavere sotto Grantempesta; la Vitalità governa la resistenza ai suoi effetti. Dopo essersi sentito scivolare in un sonno profondo e senza fondo, Rogier viene ritrovato morto. Anche D muore trafitto dallo stesso morbo. Una pustola di carne viene attribuita al Principe della Morte, un tempo Godwyn: il Primo Morto fra i semidei, sepolto fra le radici dell’Albero Madre sotto la capitale.',
+    textSections: [{ title: 'Il morbo colpisce Red', text: 'Quando Red subisce il morbo mortale, muore all’istante trafitta da rami e spine: l’effetto richiama ciò che avevamo visto accadere a Rogier sotto Grantempesta.', highlighted: true }],
     imageUrl: './concepts/pustola-principe-morte.png', imageAlt: 'Pustola scura e deformata attribuita al Principe della Morte',
     evidence: ['Il cadavere sotto Grantempesta mostra gli effetti del morbo.', 'Rogier è morto dopo essere stato sopraffatto dalla contaminazione.', 'D è stato trovato morto, trafitto dal morbo.', 'La pustola del Principe della Morte aumenta la resistenza agli effetti della Morte.', 'Godwyn viene chiamato Primo Morto e Principe della Morte.'],
     questions: ['Il cadavere sotto Grantempesta appartiene a Godwyn o è soltanto una reliquia della congiura?', 'Come si diffonde il morbo mortale?', 'Perché Godwyn sarebbe sepolto fra le radici dell’Albero Madre?'],
@@ -2636,8 +2650,12 @@ const conceptArchive: LoreConcept[] = [
   },
 ]
 
-const currentEpisodeConceptIds = new Set<string>()
-const currentEpisodeUpdatedConceptIds = new Set<string>()
+const currentEpisodeConceptIds = new Set<string>([
+  'assassine-neri-coltelli', 'albero-madre', 'godrick-innestato', 'mangiasterco', 'draghi-antichi', 'morbo-mortale',
+])
+const currentEpisodeUpdatedConceptIds = new Set<string>([
+  'assassine-neri-coltelli', 'albero-madre', 'godrick-innestato', 'mangiasterco', 'draghi-antichi', 'morbo-mortale',
+])
 
 export const concepts: LoreConcept[] = conceptArchive.map((concept) => ({
   ...concept,

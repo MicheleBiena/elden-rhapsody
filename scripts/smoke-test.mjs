@@ -265,8 +265,8 @@ assert.match(await page.locator('.board-legend').textContent(), /Evento\s*4/)
 assert.match(await page.locator('.board-legend').textContent(), /Tema\s*32/)
 assert.match(await page.locator('.board-legend').textContent(), /Personaggio\s*64/)
 assert.match(await page.locator('.board-legend').textContent(), /Luogo\s*19/)
-assert.equal(await page.locator('.concept-card.is-read').count(), 133)
-assert.equal(await page.locator('.concept-card.is-unread').count(), 0)
+assert.equal(await page.locator('.concept-card.is-read').count(), 127)
+assert.equal(await page.locator('.concept-card.is-unread').count(), 6)
 assert.equal(
   await page
     .locator('.concept-card.is-read')
@@ -346,9 +346,13 @@ assert.match(
   /eroi.*comunione draconica/is,
 )
 assert.match(await page.locator('.board-live-note').textContent(), /133 appunti.*253 fili/is)
-assert.match(await page.locator('.board-legend').textContent(), /Da leggere\s*0/)
+assert.match(await page.locator('.board-legend').textContent(), /Da leggere\s*6/)
 
-assert.equal(await page.getByRole('button', { name: 'Apri la prima novità' }).count(), 0)
+await page.getByRole('button', { name: 'Apri la prima novità' }).click()
+await page.locator('.concept-dialog[open]').waitFor()
+assert.equal(await page.locator('#concept-dialog-title').textContent(), 'Assassine dei Neri Coltelli')
+assert.equal(await page.locator('.concept-text-section.is-highlighted').count(), 1)
+await page.locator('.dialog-close').click()
 await page.locator('.concept-card').filter({ has: page.getByRole('heading', { name: 'Regina Marika l’Eterna', exact: true }) }).locator('.card-action').click()
 await page.locator('.concept-dialog[open]').waitFor()
 assert.equal(await page.locator('#concept-dialog-title').textContent(), 'Regina Marika l’Eterna')

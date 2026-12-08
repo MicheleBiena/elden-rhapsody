@@ -16,12 +16,12 @@ try {
   await page.getByRole('heading', { name: 'I offer you an accord', exact: true }).waitFor()
   assert.deepEqual(await page.locator('.quest-index-link').evaluateAll(links => links.map(link => link.dataset.questId)), [
     'melina', 'big-boys', 'varre', 'boc', 'alexander', 'sellen', 'blaidd', 'rogier', 'fia', 'roderika',
-    'd', 'kenneth', 'gurranq', 'edgar-irina', 'nepheli', 'diallos', 'patches', 'yura', 'hyetta', 'thops', 'rya', 'ehi-cuggi', 'valchiria', 'terra-promessa', 'cogito-ergo-sum',
+    'd', 'kenneth', 'gurranq', 'edgar-irina', 'nepheli', 'diallos', 'patches', 'yura', 'hyetta', 'thops', 'rya', 'ehi-cuggi', 'valchiria', 'terra-promessa', 'cogito-ergo-sum', 'maledire-il-mondo',
   ])
-  assert.equal(await page.locator('.quest-index-link.is-aggiornata').count(), 0)
-  assert.equal(await page.locator('.quest-index-link.is-nuova').count(), 0)
-  assert.equal(await page.locator('.quest-index-update--aggiornata').count(), 0)
-  assert.equal(await page.locator('.quest-index-update--nuova').count(), 0)
+  assert.equal(await page.locator('.quest-index-link.is-aggiornata').count(), 1)
+  assert.equal(await page.locator('.quest-index-link.is-nuova').count(), 1)
+  assert.equal(await page.locator('.quest-index-update--aggiornata').count(), 1)
+  assert.equal(await page.locator('.quest-index-update--nuova').count(), 1)
   assert.deepEqual(await page.locator('.quest-index-update--advice').evaluateAll(badges => badges.map(badge => ({
     id: badge.closest('.quest-index-link')?.dataset.questId,
     label: badge.textContent,
@@ -34,7 +34,7 @@ try {
     { id: 'cogito-ergo-sum', label: 'CONSIGLI' },
   ])
   assert.equal(await page.getByRole('searchbox', { name: 'Cerca una quest' }).isDisabled(), false)
-  assert.match(await page.locator('.questbook-count').textContent(), /19 in corso/)
+  assert.match(await page.locator('.questbook-count').textContent(), /20 in corso/)
   assert.match(await page.locator('.quest-next-step').textContent(), /Leyndell.*Melina.*Albero Madre/is)
   assert.match(await page.locator('.quest-whereabouts').textContent(), /Altopiano di Altus.*Leyndell/is)
   assert.match(await page.locator('.quest-history').textContent(), /Margit scompare in una luce dorata/)
@@ -204,7 +204,12 @@ try {
   assert.match(await page.locator('.quest-history').textContent(), /Maschera.*capitale/i)
   assert.match(await page.locator('.quest-next-step').textContent(), /capitale/i)
   await page.getByRole('button', { name: /Consiglio di Trainer/ }).click()
-  assert.match(await page.locator('.quest-trainer-copy').textContent(), /Corhyn/i)
+  assert.match(await page.locator('.quest-trainer-copy').textContent(), /Corhyn.*mappa di Altus/i)
+  await page.locator('[data-quest-id="maledire-il-mondo"]').click()
+  await page.getByRole('heading', { name: 'Maledire il mondo', exact: true }).waitFor()
+  assert.match(await page.locator('.quest-history').textContent(), /Mangiasterco.*maledizione.*Roderika.*spiriti/is)
+  assert.equal(await page.locator('.quest-next-step').count(), 0)
+  await page.locator('.quest-portrait img').evaluate(image => image.decode())
   await page.getByRole('button', { name: 'Chiuse', exact: true }).click()
   assert.equal(await page.locator('.quest-index-link').count(), 6)
   assert.equal(await page.locator('[data-quest-id="blaidd"]').count(), 1)
@@ -214,7 +219,7 @@ try {
   assert.equal(await page.locator('[data-quest-id="thops"]').count(), 1)
   assert.equal(await page.locator('[data-quest-id="ehi-cuggi"]').count(), 0, 'EHI CUGGI was absolved and reopened')
   await page.getByRole('button', { name: 'In corso', exact: true }).click()
-  assert.equal(await page.locator('.quest-index-link').count(), 19)
+  assert.equal(await page.locator('.quest-index-link').count(), 20)
   assert.equal(await page.locator('[data-quest-id="edgar-irina"]').count(), 0)
   await page.getByRole('button', { name: 'Chiuse', exact: true }).click()
   await page.locator('[data-quest-id="edgar-irina"]').click()
@@ -242,8 +247,8 @@ try {
   await page.setViewportSize({ width: 375, height: 812 })
   await page.goto(`${baseUrl}#/questbook`, { waitUntil: 'networkidle' })
   await page.locator('.quest-index').waitFor()
-  assert.equal(await page.locator('.quest-index-link.is-aggiornata').count(), 0)
-  assert.equal(await page.locator('.quest-index-link.is-nuova').count(), 0)
+  assert.equal(await page.locator('.quest-index-link.is-aggiornata').count(), 1)
+  assert.equal(await page.locator('.quest-index-link.is-nuova').count(), 1)
   assert.equal(await page.locator('.quest-index-update--advice').count(), 6)
   assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth))
   await page.screenshot({ path: 'artifacts/questbook-updates-mobile.png', fullPage: true })
@@ -268,7 +273,7 @@ try {
   await page.locator('a.nav-tab[href="#/build"]').click()
   await page.locator('.build-lab').waitFor()
   await page.locator('a.nav-tab[href="#/board"]').click()
-  assert.equal(await page.getByRole('button', { name: '0 da leggere', exact: true }).isDisabled(), true)
+  assert.equal(await page.getByRole('button', { name: '6 da leggere', exact: true }).isDisabled(), false)
   assert.deepEqual(errors, [])
   await page.close()
 
@@ -363,7 +368,7 @@ try {
   await fixturePage.goto('http://127.0.0.1:4187/#/questbook/non-esiste')
   await fixturePage.getByRole('heading', { name: 'Quest non trovata' }).waitFor()
   assert.deepEqual(errors, [])
-  console.log('Questbook passed: nineteen active quests, six complete, no unread quest updates, six Trainer hints, persistent Big Boys tracker, responsive navigation, filters, deep links, photos, mobile and large text.')
+  console.log('Questbook passed: twenty active quests, six complete, two quest updates, six Trainer hints, persistent Big Boys tracker, responsive navigation, filters, deep links, photos, mobile and large text.')
 } finally {
   await browser.close()
   await fixtureServer?.close()

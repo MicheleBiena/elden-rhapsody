@@ -34,7 +34,7 @@ Gli approfondimenti editoriali esterni alla live sono riconoscibili dal tag
 **Approfondimento di Trainer**. Restano separati dalle osservazioni confermate e
 non anticipano la soluzione del mistero proposto.
 
-Gli indizi raccolti ad Altus sono stati letti: nessuna scheda o quest conserva un badge di aggiornamento. Le note mantengono una separazione netta:
+Il nuovo giro di lettura raccoglie sei schede aggiornate, la nuova quest del Mangiasterco e un indizio aggiornato per Maschera d’Oro. Le note mantengono una separazione netta:
 identità, lore e ipotesi sulla lavagna;
 azioni compiute, posizioni e prossimi passi nel Questbook. Quando un fatto è già
 spiegato altrove, il testo rimanda alla scheda dedicata.

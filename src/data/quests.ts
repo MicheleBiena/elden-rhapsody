@@ -1409,13 +1409,24 @@ export const quests: QuestEntry[] = [
     linkedConceptIds: ["albinauri", "profezia-leggidita", "gideon-ofnir", "miquella"],
   },
   {
-    id: "cogito-ergo-sum", title: "Cogito ergo sum", npc: "Maschera d’Oro", region: "Altopiano di Altus", status: "in-corso",
+    id: "cogito-ergo-sum", title: "Cogito ergo sum", npc: "Maschera d’Oro", region: "Altopiano di Altus", status: "in-corso", updateKind: "aggiornata",
     summary: "Incontriamo il nobile Maschera d’Oro sul ponte crollato: indica verso la capitale.",
     lastSeen: { location: "Ponte crollato, Altopiano di Altus", note: "Maschera d’Oro indica verso la capitale senza parlare." },
     steps: [{ title: "Il nobile sul ponte", text: "Incontriamo Maschera d’Oro sul ponte crollato di Altus. Indica in direzione della capitale." }],
     nextStep: { text: "Provare a seguire la direzione indicata verso la capitale.", hypothetical: true },
-    trainerAdvice: "Parla con Corhyn.",
+    trainerAdvice: "Trovare Corhyn vicino a dove stava la mappa di Altus.",
     portrait: { imageUrl: "https://static.wikia.nocookie.net/eldenring/images/0/07/ER_NPC_Closeup_Goldmask.png/revision/latest?cb=20230712224626", imageAlt: "Il nobile Maschera d’Oro" },
     linkedConceptIds: ["goldmask", "corhyn", "leyndell"],
+  },
+  {
+    id: "maledire-il-mondo", title: "Maledire il mondo", npc: "Mangiasterco", region: "Tavola Rotonda", status: "in-corso", updateKind: "nuova",
+    summary: "Il Mangiasterco è apparso in forma rossa alla Tavola Rotonda. Roderika avverte che gli spiriti temono la sua maledizione.",
+    lastSeen: { location: "Tavola Rotonda", note: "Il Mangiasterco ci intima di lasciarlo in pace." },
+    steps: [
+      { title: "Un ospite inquietante", text: "Incontriamo il Mangiasterco alla Tavola Rotonda, in una forma rossa simile a quella di un invasore. Parla di una maledizione e di una benedizione aborrita, poi ci minaccia se disturbiamo la sua quiete." },
+      { title: "Il timore degli spiriti", text: "Roderika sente da lontano gli spiriti urlare e gemere di paura per una maledizione. Immagina la sofferenza inflitta a molte anime e ci chiede di stare lontani dal Mangiasterco." },
+    ],
+    portrait: { imageUrl: "./quests/mangiasterco.png", imageAlt: "Il Mangiasterco in forma rossa alla Tavola Rotonda" },
+    linkedConceptIds: ["mangiasterco", "roderika", "spiriti", "tavola-rotonda"],
   },
 ];

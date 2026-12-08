@@ -242,7 +242,7 @@ try {
 
   await groupButtons.nth(11).click()
   assert.equal(await page.locator('.dossier-note').count(), 16)
-  assert.equal(await page.locator('.dossier-note.is-unread').count(), 0)
+  assert.equal(await page.locator('.dossier-note.is-unread').count(), 1)
   await page.getByRole('button', { name: 'Apri Divinità esterne', exact: true }).click()
   assert.match(await page.locator('.dossier-detail').textContent(), /Dea della Marcescenza.*Dio Serpente.*Monte Gelmir.*sacrifici/is)
   assert.doesNotMatch(await page.locator('.dossier-detail-meta').textContent(), /Nuova/)
@@ -305,7 +305,15 @@ try {
   await page.waitForFunction(() => document.querySelector('#dossier-page-title').textContent === 'Castel Morne')
   assert.equal(await page.locator('#dossier-detail-title').textContent(), 'Progenie')
 
-  assert.equal(await page.getByRole('button', { name: '0 da leggere', exact: true }).isDisabled(), true)
+  const liveNotes = ['assassine-neri-coltelli', 'albero-madre', 'godrick-innestato', 'mangiasterco', 'draghi-antichi', 'morbo-mortale']
+  await page.getByRole('button', { name: '6 da leggere', exact: true }).click()
+  for (const [index, id] of liveNotes.entries()) {
+    await page.waitForURL(new RegExp(`#/board/${id}$`))
+    assert.match(await page.locator('.dossier-detail-meta').textContent(), /Aggiornata/)
+    assert.equal(await page.locator('.dossier-text-section.is-highlighted').count(), 1)
+    if (index < liveNotes.length - 1) await page.getByRole('button', { name: 'Appunto successivo', exact: true }).click()
+  }
+  await page.getByRole('button', { name: 'Esci dalla lettura live', exact: true }).click()
   await groupButtons.nth(0).click()
   await page.getByRole('button', { name: 'Apri Regina Marika l’Eterna', exact: true }).click()
   await page.waitForURL(/#\/board\/regina-marika$/)
@@ -446,7 +454,7 @@ try {
   await page.getByRole('button', { name: 'Torna al fascicolo', exact: true }).click()
   await page.waitForURL(/#\/board$/)
   assert.deepEqual(errors, [])
-  console.log('Dossiers passed: 133 cards, 0 unread, overlap repair, dragging, keyboard, zoom, links, history, search, mobile and legacy migration.')
+  console.log('Dossiers passed: 133 cards, 6 unread, overlap repair, dragging, keyboard, zoom, links, history, search, mobile and legacy migration.')
 } finally {
   await browser.close()
 }
