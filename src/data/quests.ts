@@ -9,7 +9,6 @@ export const quests: QuestEntry[] = [
     npc: "Melina",
     region: "Sepolcride, Liurnia e Altopiano di Altus",
     status: "in-corso",
-    updateKind: "aggiornata",
     summary: "Ad Altus Melina ricorda la propria nascita ai piedi dell’Albero Madre e vuole scoprire il proprio scopo.",
 
     lastSeen: { location: "Altopiano di Altus", note: "Melina ci parla presso una Grazia fuori da Leyndell." },
@@ -401,7 +400,6 @@ export const quests: QuestEntry[] = [
     npc: "Ranni e i suoi seguaci",
     region: "Liurnia, Caelid, Nokron, Nokstella e Lago marcescente",
     status: "conclusa",
-    updateKind: "aggiornata",
     summary:
       "Ranni riconosce Red come suo lord e parte verso il cielo notturno. La quest è conclusa e il finale Era delle Stelle sarà disponibile dopo il boss finale.",
     lastSeen: {
@@ -830,7 +828,6 @@ export const quests: QuestEntry[] = [
     npc: "Gurranq, bestia ecclesiastica",
     region: "Dracotumulo",
     status: "in-corso",
-    updateKind: "aggiornata",
     summary:
       "Le radici mortali comparvero dopo la Notte dei Neri Coltelli e precedettero i non morti. Gurranq vuole consumarle; Red ipotizza che consegnargliele tutte possa fermare la piaga.",
     lastSeen: {
@@ -1071,7 +1068,6 @@ export const quests: QuestEntry[] = [
     npc: "Yura, cacciatore di Dita Sanguinanti",
     region: "Sepolcride, Liurnia e Altus",
     status: "conclusa",
-    updateKind: "aggiornata",
     summary: "Yura muore alla Seconda Chiesa di Marika dopo essere stato ferito da Eleonora, che sconfiggiamo.",
     lastSeen: { location: "Seconda Chiesa di Marika, Altus", note: "Yura, ferito da Eleonora, la supplica di abbandonare il sangue corrotto." },
     steps: [
@@ -1212,7 +1208,6 @@ export const quests: QuestEntry[] = [
   },
   {
     id: "rya",
-    updateKind: "aggiornata",
     title: "Family’s complicated",
     npc: "Rya l’esploratrice",
     region: "Liurnia Lacustre",
@@ -1321,7 +1316,6 @@ export const quests: QuestEntry[] = [
     npc: "Gowry e Millicent",
     region: "Caelid e Altopiano di Altus",
     status: "in-corso",
-    updateKind: "aggiornata",
     summary: "A nord delle Rovine di Lux, Millicent racconta di seguire le tracce di Malenia, che pensa si trovi oltre l’Albero Madre.",
     lastSeen: { location: "Collina prospiciente l’Albero Madre, a nord delle Rovine di Lux", note: "Millicent dice che la marcescenza si è quietata e vorrebbe incontrare Malenia." },
     destination: { location: "A nord, oltre l’Albero Madre", note: "Millicent pensa che Malenia si trovi nelle terre oltre l’albero." },
@@ -1415,7 +1409,7 @@ export const quests: QuestEntry[] = [
     linkedConceptIds: ["albinauri", "profezia-leggidita", "gideon-ofnir", "miquella"],
   },
   {
-    id: "cogito-ergo-sum", title: "Cogito ergo sum", npc: "Maschera d’Oro", region: "Altopiano di Altus", status: "in-corso", updateKind: "nuova",
+    id: "cogito-ergo-sum", title: "Cogito ergo sum", npc: "Maschera d’Oro", region: "Altopiano di Altus", status: "in-corso",
     summary: "Incontriamo il nobile Maschera d’Oro sul ponte crollato: indica verso la capitale.",
     lastSeen: { location: "Ponte crollato, Altopiano di Altus", note: "Maschera d’Oro indica verso la capitale senza parlare." },
     steps: [{ title: "Il nobile sul ponte", text: "Incontriamo Maschera d’Oro sul ponte crollato di Altus. Indica in direzione della capitale." }],

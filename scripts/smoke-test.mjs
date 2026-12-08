@@ -265,8 +265,8 @@ assert.match(await page.locator('.board-legend').textContent(), /Evento\s*4/)
 assert.match(await page.locator('.board-legend').textContent(), /Tema\s*32/)
 assert.match(await page.locator('.board-legend').textContent(), /Personaggio\s*64/)
 assert.match(await page.locator('.board-legend').textContent(), /Luogo\s*19/)
-assert.equal(await page.locator('.concept-card.is-read').count(), 119)
-assert.equal(await page.locator('.concept-card.is-unread').count(), 14)
+assert.equal(await page.locator('.concept-card.is-read').count(), 133)
+assert.equal(await page.locator('.concept-card.is-unread').count(), 0)
 assert.equal(
   await page
     .locator('.concept-card.is-read')
@@ -308,7 +308,7 @@ assert.match(
 )
 assert.match(
   (await page
-    .locator('.concept-card.is-unread')
+    .locator('.concept-card.is-read')
     .filter({ has: page.getByRole('heading', { name: 'Astel e la bestia meteoritica', exact: true }) })
     .textContent()) || '',
   /cranio umano/i,
@@ -337,7 +337,7 @@ assert.match(
   /tornado.*draghi/is,
 )
 assert.match(
-  (await page.locator('.concept-card.is-unread').filter({ has: page.getByRole('heading', { name: 'Dracotumulo', exact: true }) }).textContent()) || '',
+  (await page.locator('.concept-card.is-read').filter({ has: page.getByRole('heading', { name: 'Dracotumulo', exact: true }) }).textContent()) || '',
   /draghi.*marcescenza/is,
 )
 assert.equal(await page.locator('.concept-card.is-read').filter({ has: page.getByRole('heading', { name: 'Marcescenza', exact: true }) }).count(), 1)
@@ -345,15 +345,10 @@ assert.match(
   (await page.locator('.concept-card.is-read').filter({ has: page.getByRole('heading', { name: 'Drago di Magma', exact: true }) }).textContent()) || '',
   /eroi.*comunione draconica/is,
 )
-assert.match(await page.locator('.board-live-note').textContent(), /14 novità.*133 appunti.*253 fili/is)
-assert.match(await page.locator('.board-legend').textContent(), /Da leggere\s*14/)
+assert.match(await page.locator('.board-live-note').textContent(), /133 appunti.*253 fili/is)
+assert.match(await page.locator('.board-legend').textContent(), /Da leggere\s*0/)
 
-await page.getByRole('button', { name: 'Apri la prima novità' }).click()
-await page.locator('.concept-dialog[open]').waitFor()
-assert.equal(await page.locator('#concept-dialog-title').textContent(), 'Dracotumulo')
-assert.ok(await page.locator('.live-update-highlight').count() > 0)
-assert.equal(await page.locator('.concept-text-section.is-highlighted').count(), 0)
-await page.locator('.dialog-close').click()
+assert.equal(await page.getByRole('button', { name: 'Apri la prima novità' }).count(), 0)
 await page.locator('.concept-card').filter({ has: page.getByRole('heading', { name: 'Regina Marika l’Eterna', exact: true }) }).locator('.card-action').click()
 await page.locator('.concept-dialog[open]').waitFor()
 assert.equal(await page.locator('#concept-dialog-title').textContent(), 'Regina Marika l’Eterna')

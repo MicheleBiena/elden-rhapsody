@@ -54,7 +54,6 @@ const conceptArchive: LoreConcept[] = [
     liveReadStatus: 'gia-letto',
     summary: 'Un suo frammento venne sottratto a Maliketh, la Lama Nera, e impiegato nella congiura che uccise Godwyn.',
     body: 'Qualcuno sottrasse un frammento della Runa della Morte a Maliketh, la Lama Nera. Il Grafopugnale Nero mostra che un rito specifico ne impresse il potere nelle lame delle assassine; Rogier sostiene che l’impronta conservi le tracce di chi officiò il rito.',
-    bodyHighlights: ['Il Grafopugnale Nero mostra che un rito specifico ne impresse il potere nelle lame delle assassine; Rogier sostiene che l’impronta conservi le tracce di chi officiò il rito.'],
     evidence: ['Un frammento venne rubato a Maliketh, la Lama Nera.', 'La congiura lo lega alla prima morte registrata di un semidio.', 'Un rito ne impresse il potere nelle lame delle assassine.'],
     questions: ['Che cos’è esattamente?', 'Chi rubò materialmente il frammento?', 'Perché Maliketh viene chiamato Lama Nera?'],
     imageUrl: './concepts/radice-mortale.png',
@@ -82,12 +81,10 @@ const conceptArchive: LoreConcept[] = [
       {
         title: 'Pugnale ceruleo dell’assassino',
         text: 'Amuleto modellato sulle lame scure della Notte dei Neri Coltelli. I colpi critici ripristinano PA; la descrizione ricorda che quelle lame diedero ai semidei il primo assaggio della morte.',
-        highlighted: true,
       },
       {
         title: 'Grafopugnale Nero',
         text: 'Impronta del rito con cui il frammento sottratto a Maliketh fu legato ai pugnali. Nasconde la verità della congiura, ma conserva tracce di chi officiò il rito.',
-        highlighted: true,
       },
     ],
     evidence: ['Il gruppo era composto interamente da donne.', 'Discendevano dalla Città Eterna.', 'Indossavano armature d’argento e mantelli che confondevano la vista.', 'Le loro lame erano intrise del potere della Runa della Morte.'],
@@ -125,7 +122,6 @@ const conceptArchive: LoreConcept[] = [
     summary:
       'Spada di Miquella e rivale di Radahn: ad Aeonia liberò la marcescenza scarlatta per eguagliarlo.',
     body: 'La battaglia di Aeonia chiuse lo scontro fra Malenia e Radahn verso la fine dello Shattering. Il gesto visto nel trailer era l’inizio della sua fioritura: Malenia sbocciò come un fiore rosso e liberò la marcescenza. Radahn sopravvisse, ma ne fu consumato. Kenneth Haight racconta inoltre che Godrick la insultò, venne sconfitto e si sottomise. L’Insegna della spada alata, onorificenza dei cavalieri che combatterono con Malenia, raffigura una lama prostetica. Le ali celebrano la sua maestria invitta, nonostante la marcescenza con cui nacque.',
-    bodyHighlights: ['L’Insegna della spada alata, onorificenza dei cavalieri che combatterono con Malenia, raffigura una lama prostetica. Le ali celebrano la sua maestria invitta, nonostante la marcescenza con cui nacque.'],
     imageUrl: './concepts/malenia.webp',
     imageAlt: 'Malenia la Recisa con elmo alato e armatura',
     gallery: [{ imageUrl: './concepts/insegna-spada-alata.png', imageAlt: 'Insegna della spada alata', caption: 'Insegna della spada alata' }],
@@ -149,10 +145,6 @@ const conceptArchive: LoreConcept[] = [
     summary:
       'Leone Rosso e conquistatore delle stelle, ridotto dalla marcescenza a una bestia che attendeva una morte da guerriero.',
     body: 'Da giovane Radahn studiò la gravità a Sellia presso un Signore d’Alabastro: voleva continuare a cavalcare il suo amato destriero, troppo esile per sostenerlo. In seguito fermò le costellazioni e il destino cariano. Alla battaglia di Aeonia sopravvisse alla fioritura scarlatta di Malenia, ma la marcescenza gli divorò il senno: vagava nelle Dune Gementi mangiando cadaveri e ululando al cielo. Il Festival gli offrì infine la morte onorevole desiderata; alla sua caduta le stelle ripresero il corso. La sua armatura raffigura il leone d’oro, simbolo di Godfrey e della bestia reggente Serosh: fin da giovanissimo Radahn fu affascinato dal Lord del Campo di Battaglia.',
-    bodyHighlights: [
-      'Da giovane Radahn studiò la gravità a Sellia presso un Signore d’Alabastro: voleva continuare a cavalcare il suo amato destriero, troppo esile per sostenerlo.',
-      'Alla battaglia di Aeonia sopravvisse alla fioritura scarlatta di Malenia, ma la marcescenza gli divorò il senno: vagava nelle Dune Gementi mangiando cadaveri e ululando al cielo. Il Festival gli offrì infine la morte onorevole desiderata; alla sua caduta le stelle ripresero il corso.',
-    ],
     imageUrl: './concepts/radahn.webp',
     imageAlt: 'Il generale Radahn in armatura sotto un cielo rosso',
     evidence: [
@@ -228,7 +220,6 @@ const conceptArchive: LoreConcept[] = [
     summary:
       'Empireo amato da molti, capace di suscitare — o forse imporre — un affetto profondo.',
     body: 'Il Ramo Ammaliante presenta Miquella al maschile e suggerisce che sappia indurre negli altri l’affetto che lo circonda, senza chiarire se si tratti di carisma o potere. Una Leggidita lega inoltre il suo favore a un oggetto ignoto posseduto da un “grande vaso”; per la formulazione completa vedi Profezia della Leggidita.',
-    bodyHighlights: ['Una Leggidita incontrata a Liurnia sostiene che il “favore di Miquella” possa essere ottenuto attraverso un oggetto non identificato, sottratto a un individuo descritto soltanto come un “grande vaso”.'],
     imageUrl: './concepts/miquella.png',
     imageAlt: 'Il Ramo Ammaliante, oggetto associato al potere di Miquella',
     evidence: [
@@ -256,10 +247,6 @@ const conceptArchive: LoreConcept[] = [
     summary:
       'Regina dell’Interregno e madre dei semidei. Tolse la Grazia ai guerrieri di Godfrey, li esiliò e promise di richiamarli dopo la morte.',
     body: 'Marika l’Eterna è la regina dell’Interregno e madre dei semidei. Privò della Grazia Godfrey e i suoi guerrieri, li esiliò a combattere e promise di restituire dopo la morte ciò che aveva tolto, richiamandoli verso l’Elden Ring. La sua sorte dopo Godwyn e lo Shattering resta ignota; per l’identità degli esiliati vedi I Senzaluce.',
-    bodyHighlights: [
-      'Alla Terza Chiesa, Melina riferisce che la regina privò della Grazia il proprio lord e i suoi guerrieri: con gli occhi spenti sarebbero stati esiliati dall’Interregno per combattere, vivere e morire altrove.',
-      'Le due dichiarazioni descrivono un esilio seguito da un richiamo;',
-    ],
     imageUrl: './concepts/regina-marika.webp',
     imageAlt: 'La Regina Marika l’Eterna sospesa davanti a un arco scuro',
     textSections: [
@@ -272,7 +259,6 @@ const conceptArchive: LoreConcept[] = [
         title: 'Terza Chiesa · l’esilio',
         language: 'it',
         text: 'Mio lord, e voi suoi guerrieri.\nPrivo ciascuno di voi della Grazia.\nCon gli occhi spenti, sarete cacciati dall’Interregno.\nCombatterete in una terra lontana, dove vivrete e morirete.',
-        highlighted: true,
       },
     ],
     evidence: [
@@ -297,9 +283,6 @@ const conceptArchive: LoreConcept[] = [
     summary:
       'Albero dorato dominante; gli Alberi Madre Minori producono resine, mentre i Semi d’oro generano piccoli arboscelli.',
     body: 'L’Albero Madre domina l’Interregno ed è legato alla Grazia. Gli Alberi Madre Minori crescono in varie regioni, producono resine usate nelle fiale e possono essere difesi da Avatar. Dopo lo Shattering, i Semi d’oro sparsi dall’Albero Madre hanno generato arboscelli luminosi: sembra quindi che l’albero stia tentando di riprodursi.',
-    bodyHighlights: [
-      'Gli Alberi Madre Minori crescono in varie regioni, producono resine usate nelle fiale e possono essere difesi da Avatar. Dopo lo Shattering, i Semi d’oro sparsi dall’Albero Madre hanno generato arboscelli luminosi: sembra quindi che l’albero stia tentando di riprodursi.',
-    ],
     imageUrl: './concepts/albero-madre.webp',
     imageAlt: 'L’enorme Albero Madre risplende d’oro sopra l’Interregno',
     gallery: [
@@ -337,11 +320,6 @@ const conceptArchive: LoreConcept[] = [
     summary:
       'Primo Lord ancestrale: guidò la Grande Marcia portando un’ascia e fu esiliato con i propri guerrieri.',
     body: 'Primo Lord ancestrale di Marika, Godfrey guidò la Grande Marcia portando un’ascia, imitato dai suoi cavalieri. Fu privato della Grazia ed esiliato con i propri guerrieri, destinati a tornare dopo la morte. Godrick appartiene alla sua stirpe ormai diluita; per la figura leonina associata al lord vedi Serosh.',
-    bodyHighlights: [
-      'Gli echi di Marika descrivono il suo lord e i suoi guerrieri privati della Grazia, esiliati a combattere e destinati a tornare dopo la morte.',
-      'Il Talismano dell’Ascia aggiunge che Godfrey guidò la Grande Marcia portando un’ascia; i suoi cavalieri adottarono la stessa arma per onorarlo. Kenneth definisce inoltre Godrick sangue di Godfrey e ultimo discendente della stirpe aurea.',
-      'Il leone raffigurato sulla sua schiena richiama Serosh, anziano consigliere che guida la stirpe aurea.',
-    ],
     imageUrl: './concepts/godfrey.png',
     imageAlt: 'Il Medaglione d’ambra rossa che conserva energia vitale primordiale',
     evidence: [
@@ -392,18 +370,12 @@ const conceptArchive: LoreConcept[] = [
     summary:
       'Sovrano di Grantempesta e ultimo della stirpe aurea: accumula forza attraverso innesti e si proclama lord di tutto ciò che è oro.',
     body: 'Godrick è un discendente lontano di Godfrey, fuggito dalla capitale, nascosto da Radahn e sconfitto da Malenia. Compensa il sangue divino diluito innestando membra umane, animali e perfino una testa di drago per appropriarsi della forza altrui. Si proclama lord di tutto ciò che è oro e chiama il drago consanguineo, ma questa resta una sua rivendicazione.',
-    bodyHighlights: [
-      'Il “ragno” di cui parla Roderika unisce al proprio corpo membra umane, di troll e di animali: gli innesti servono ad appropriarsi della forza altrui, fino a utilizzare una testa di drago.',
-      'Si proclama lord di tutto ciò che è oro e invoca i propri avi come testimoni della sua potenza. Chiama il drago vero erede e consanguineo: è una sua rivendicazione, non la prova di una parentela.',
-      'Il contrasto fra l’orgoglio della discendenza e il ricorso a corpi altrui resta centrale nel suo identikit.',
-    ],
     imageUrl: './concepts/godrick.png',
     imageAlt: 'Godrick con una corona e numerose braccia innestate sul corpo',
     imagePosition: '55% 25%',
     textSections: [{
       title: 'Le sue parole',
       text: 'Pretende che il Senzaluce si inginocchi e considera persino gli altri corpi in termini di materiale per gli innesti. Agli avi chiede di guardarlo; nelle ultime parole immagina un ritorno insieme a una dimora immersa nei raggi d’oro. Non sappiamo a chi si rivolga né quale casa intenda.',
-      highlighted: true,
     }],
     evidence: [
       'È il sovrano di Grantempesta.',
@@ -427,9 +399,6 @@ const conceptArchive: LoreConcept[] = [
     summary:
       'Esiliati dall’Interregno e poi richiamati dalla luce dorata, seguono la Grazia alla ricerca dell’Elden Ring.',
     body: 'I Senzaluce sono morti che ancora vivono, richiamati nell’Interregno dalla Grazia. Gli echi di Marika descrivono guerrieri privati dell’oro negli occhi, esiliati con Godfrey e destinati a tornare dopo la morte verso l’Elden Ring: l’identificazione con i Senzaluce è forte, ma non ancora esplicita. Le Vergini delle Dita trasformano per loro le rune in forza.',
-    bodyHighlights: [
-      'Gli echi di Marika delineano ora la stessa sequenza: Grazia sottratta e occhi spenti, esilio con Godfrey per combattere e morire, quindi restituzione dopo la morte e richiamo verso l’Elden Ring. L’identificazione dei Senzaluce con quei guerrieri è sempre più forte, ma non ancora dichiarata apertamente.',
-    ],
     imageUrl: './concepts/senzaluce.jpg',
     imageAlt: 'Un Senzaluce davanti a una figura illuminata in un ambiente sotterraneo',
     evidence: [
@@ -459,10 +428,6 @@ const conceptArchive: LoreConcept[] = [
     summary:
       'Fiamma gialla delle Tre Dita: erompe dagli occhi, consuma chi tenta di controllarla e promette di cancellare ogni distinzione nel caos.',
     body: 'La Frenesia è una fiamma gialla legata alle Tre Dita. Erompe dagli occhi, accumula follia anche nell’incantatore ed è efficace soltanto contro i Senzaluce. Tutti coloro che provarono a controllarla finirono per soccombere dopo una lotta interiore disperata; lo Scoppio frenetico rappresenta soltanto una misera vittoria temporanea. Una nota del Villaggio della Frenesia colloca il “Lord della Fiamma Frenetica” e le Tre Dita nelle profondità sotto Leyndell. Un fantasma invoca un vero Lord capace di incenerire tutto ciò che divide e distingue, affinché il caos prenda il mondo. Per l’origine del morbo vedi Shabriri; per il cavaliere marchiato dalla fiamma vedi Vyke.',
-    bodyHighlights: [
-      'Tutti coloro che provarono a controllarla finirono per soccombere dopo una lotta interiore disperata; lo Scoppio frenetico rappresenta soltanto una misera vittoria temporanea.',
-      'Una nota del Villaggio della Frenesia colloca il “Lord della Fiamma Frenetica” e le Tre Dita nelle profondità sotto Leyndell. Un fantasma invoca un vero Lord capace di incenerire tutto ciò che divide e distingue, affinché il caos prenda il mondo.',
-    ],
     imageUrl: './concepts/frenesia.png',
     imageAlt: 'Un abitante afflitto dalla Frenesia con fiamme gialle che erompono dagli occhi',
     gallery: [
@@ -531,9 +496,6 @@ const conceptArchive: LoreConcept[] = [
     summary:
       'Luce dorata visibile ai Senzaluce: restituisce loro vita e indica il cammino verso l’Elden Ring.',
     body: 'La Grazia è una luce dorata che guida i Senzaluce e nell’introduzione si accende accanto a cinque di loro. Marika afferma di poterla sottrarre, spegnendo l’oro negli occhi e causando l’esilio dall’Interregno. Gli occhi dorati di Kenneth suggeriscono invece che conservi la Grazia e che non sia un Senzaluce.',
-    bodyHighlights: [
-      'Marika afferma di poterla sottrarre, spegnendo l’oro negli occhi e causando l’esilio dall’Interregno. Gli occhi dorati di Kenneth suggeriscono invece che conservi la Grazia e che non sia un Senzaluce.',
-    ],
     imageUrl: './concepts/grazia.jpg',
     imageAlt: 'Una scia luminosa della Grazia sopra un luogo di riposo nell’Interregno',
     evidence: [
@@ -578,7 +540,7 @@ const conceptArchive: LoreConcept[] = [
     summary:
       'Figura spettrale diretta all’Albero Madre; lungo il viaggio trasmette le parole di Marika sul dominio dell’Ordine e sulla scelta di restarne fuori.',
     body: 'Melina appare e scompare come uno spettro. Portava con sé il destriero Torrente e ce lo affida; inoltre si offre di trasformare le rune in forza come farebbe una Vergine delle Dita, a patto che la accompagniamo alla base dell’Albero Madre. Al Grande Montacarichi di Dectus riferisce un’eco di Marika: l’Albero Madre controlla ogni cosa e impone una scelta, unirsi all’Ordine oppure restarne fuori, senza potere e relegati ai margini.',
-    textSections: [{ title: 'Alle porte dell’Albero Madre', text: 'Melina racconta di essere nata ai piedi dell’Albero Madre, dove sua madre le diede uno scopo. Vuole scoprire da sé la ragione della sua vita, bruciata e priva di corpo.', highlighted: true }],
+    textSections: [{ title: 'Alle porte dell’Albero Madre', text: 'Melina racconta di essere nata ai piedi dell’Albero Madre, dove sua madre le diede uno scopo. Vuole scoprire da sé la ragione della sua vita, bruciata e priva di corpo.' }],
     imageUrl: './concepts/melina.png',
     imageAlt: 'Melina con un occhio chiuso e un simbolo scuro sul volto',
     evidence: [
@@ -618,7 +580,7 @@ const conceptArchive: LoreConcept[] = [
     liveReadStatus: 'da-leggere',
     summary: 'Senzaluce incontrato sul ponte crollato di Altus mentre indica verso la capitale.',
     body: 'Goldmask compare fra i Senzaluce richiamati dalla Grazia nell’introduzione. Ad Altus lo abbiamo incontrato sul ponte crollato.',
-    textSections: [{ title: 'Sul ponte di Altus', text: 'Abbiamo incontrato il nobile Maschera d’Oro sul ponte crollato: non parla e indica verso la capitale.', highlighted: true }],
+    textSections: [{ title: 'Sul ponte di Altus', text: 'Abbiamo incontrato il nobile Maschera d’Oro sul ponte crollato: non parla e indica verso la capitale.' }],
     imageUrl: './concepts/goldmask.jpg',
     imageAlt: 'Goldmask disteso accanto alla sua maschera dorata e a una luce di Grazia',
     gallery: [{ imageUrl: 'https://static.wikia.nocookie.net/eldenring/images/0/07/ER_NPC_Closeup_Goldmask.png/revision/latest?cb=20230712224626', imageAlt: 'Maschera d’Oro incontrato ad Altus', caption: 'Maschera d’Oro sul ponte di Altus' }],
@@ -636,7 +598,6 @@ const conceptArchive: LoreConcept[] = [
     liveReadStatus: 'da-leggere',
     summary: 'Compagna di Morte che raccoglie la forza dei campioni per restituirla a un lord defunto e attende la risurrezione del proprio Signore.',
     body: 'Fia giace con potenti cavalieri, preleva parte della loro forza e intende trasferirla alle spoglie del lord defunto con cui dovrà unirsi. L’abbraccio concede la Benedizione del Baldacchino. Conosce inoltre l’ossessione di Rogier per i Neri Coltelli; per quella ricerca vedi Stregone Rogier. Si proclama Fia, Compagna di Morte, e insegna che Coloro che vivono nella morte attendono umilmente il proprio Signore, destinato a risorgere come signore dei molti e dei miti. Chiede alla Tavola Rotonda di non turbare la morte di Godwyn l’Elevato.',
-    bodyHighlights: ['Si proclama Fia, Compagna di Morte, e insegna che Coloro che vivono nella morte attendono umilmente il proprio Signore, destinato a risorgere come signore dei molti e dei miti. Chiede alla Tavola Rotonda di non turbare la morte di Godwyn l’Elevato.'],
     imageUrl: './concepts/fia-tavola-rotonda.png',
     imageAlt: 'Fia seduta nella propria stanza alla Tavola Rotonda',
     evidence: [
@@ -678,7 +639,6 @@ const conceptArchive: LoreConcept[] = [
     liveReadStatus: 'da-leggere',
     summary: 'Autorità della Tavola Rotonda e padre adottivo di Nepheli. Ha ordinato il massacro degli Albinauri in cerca del medaglione.',
     body: 'Sir Gideon Ofnir, detto l’Onnisciente, è un’autorità della Tavola Rotonda. Considera ospiti i Senzaluce privi del riconoscimento delle Due Dita. Gideon ordinò il massacro degli Albinauri per ottenere il medaglione e ripudiò Nepheli quando lei si oppose ai suoi uomini. Vede nell’ambizione persino un possibile stimolo voluto dalla Regina per i Senzaluce. Per la profezia sul massacro vedi Profezia della Leggidita.',
-    bodyHighlights: ['Gideon ordinò il massacro degli Albinauri per ottenere il medaglione e ripudiò Nepheli quando lei si oppose ai suoi uomini. Vede nell’ambizione persino un possibile stimolo voluto dalla Regina per i Senzaluce. Per la profezia sul massacro vedi Profezia della Leggidita.'],
     imageUrl: './concepts/gideon-tavola-rotonda.png',
     imageAlt: 'Sir Gideon Ofnir in armatura alla Tavola Rotonda',
     evidence: [
@@ -700,7 +660,6 @@ const conceptArchive: LoreConcept[] = [
     summary:
       'Reclutatore della futura dinastia Mohgwyn, devoto a Mohg e ostile all’autorità delle Due Dita.',
     body: 'Varré considera le Due Dita inaffidabili dopo la Disgregazione e recluta cavalieri per Mohg. L’iniziazione delle Dita Sanguinanti unisce sangue di vergine, dolore e sangue del Lord, trasformando il dito offerto in un simbolo permanente di appartenenza. Per le prove compiute vedi la quest La Maschera Bianca.',
-    bodyHighlights: ['Varré considera le Due Dita inaffidabili dopo la Disgregazione e recluta cavalieri per Mohg. L’iniziazione delle Dita Sanguinanti unisce sangue di vergine, dolore e sangue del Lord, trasformando il dito offerto in un simbolo permanente di appartenenza.'],
     imageUrl: './concepts/varre.webp',
     imageAlt: 'Varré dal volto bianco in piedi nei pressi di Sepolcride',
     gallery: [
@@ -708,8 +667,8 @@ const conceptArchive: LoreConcept[] = [
       { imageUrl: './concepts/medaglia-sangue-puro.webp', imageAlt: 'Medaglia dorata dei Cavalieri Purosangue ornata di rosso', caption: 'Medaglia del Cavaliere Purosangue · udienza da Mohg' },
     ],
     textSections: [
-      { title: 'Dito Sanguinante', text: 'Permette invasioni senza consumarsi. Il sangue nell’unghia continua a pulsare di un dolore che Varré presenta come legame con Mohg.', highlighted: true },
-      { title: 'Medaglia del Cavaliere Purosangue', text: 'Prova dell’appartenenza alla nuova dinastia Mohgwyn. Può concedere udienza a Mohg, che per ora dorme accanto alla Divinità.', highlighted: true },
+      { title: 'Dito Sanguinante', text: 'Permette invasioni senza consumarsi. Il sangue nell’unghia continua a pulsare di un dolore che Varré presenta come legame con Mohg.' },
+      { title: 'Medaglia del Cavaliere Purosangue', text: 'Prova dell’appartenenza alla nuova dinastia Mohgwyn. Può concedere udienza a Mohg, che per ora dorme accanto alla Divinità.' },
     ],
     evidence: [
       'Considera le Due Dita scombussolate dalla Disgregazione.',
@@ -730,10 +689,6 @@ const conceptArchive: LoreConcept[] = [
     summary:
       'Emissarie della Volontà Superiore, parlano attraverso la Leggidita Enia e ordinano ai Senzaluce di raccogliere Rune Maggiori.',
     body: 'Enia interpreta le Due Dita come emissarie della Volontà Superiore: guidano i Senzaluce verso le Rune Maggiori e la restaurazione dell’Ordine Aureo. Corhyn ne segue la fede, mentre Renna contesta la loro autorità. Una seconda coppia, avvizzita e immobile, giace sulla Torre Divina di Sepolcride; quantità e natura di queste entità restano ignote.',
-    bodyHighlights: [
-      'Enia interpreta le Due Dita: riconoscono chi porta una scheggia e ordinano di raccogliere Rune Maggiori per restaurare l’Ordine Aureo.',
-      'In cima alla Torre Divina di Sepolcride giace un’altra coppia di Dita, avvizzita e immobile: non sappiamo se ogni Runa Maggiore abbia le proprie Due Dita né se queste coppie appartengano a qualcosa di più grande.',
-    ],
     imageUrl: './concepts/due-dita.webp',
     imageAlt: 'Le Due Dita nella camera della Tavola Rotonda',
     imagePosition: '50% 42%',
@@ -748,17 +703,14 @@ const conceptArchive: LoreConcept[] = [
       {
         title: 'Il messaggio interpretato da Enia',
         text: 'L’Elden Ring è la radice dell’Ordine Aureo, sostegno delle terre e fonte della Grazia. La sua frantumazione ha corrotto l’Ordine e diffuso rovina, ma la Volontà Superiore non ha abbandonato l’Interregno: per questo i Senzaluce vengono guidati dalla Grazia e chiamati ad agire.',
-        highlighted: true,
       },
       {
         title: 'Rune Maggiori e rimembranze',
         text: 'Le Rune Maggiori appartengono ai semidei, figli di Marika; Godrick è però soltanto un parente lontano dal sangue divino molto diluito. Alla morte, i semidei e i più grandi campioni vengono incisi dall’Albero Madre in rimembranze che conservano il potere dei loro antichi proprietari.',
-        highlighted: true,
       },
       {
         title: 'Le Dita della Torre',
         text: 'Alla sommità della Torre Divina di Sepolcride giacciono Due Dita avvizzite, diverse dalla coppia viva della Tavola Rotonda. La scoperta dimostra che non esiste una sola coppia, ma non chiarisce quante siano né se formino una “mano”.',
-        highlighted: true,
       },
     ],
     evidence: [
@@ -783,9 +735,6 @@ const conceptArchive: LoreConcept[] = [
     liveReadStatus: 'da-leggere',
     summary: 'Primo mercante incontrato, membro di una tribù di mercanti nomadi.',
     body: 'Kalé appartiene a una tribù di mercanti nomadi. Riconosce l’ululato del Tetrobosco come quello di Blaidd e conosce il segnale capace di richiamare il Mezzolupo.',
-    bodyHighlights: [
-      'Riconosce l’ululato nel Tetrobosco e conosce il segnale capace di richiamare il Mezzolupo.',
-    ],
     imageUrl: './concepts/kale.webp',
     imageAlt: 'Il mercante Kalé seduto accanto a un fuoco con il suo strumento',
     evidence: ['È il primo mercante incontrato.', 'Appartiene a una tribù di mercanti nomadi.', 'Conosce il segnale per richiamare il Mezzolupo.'],
@@ -823,7 +772,6 @@ const conceptArchive: LoreConcept[] = [
     liveReadStatus: 'da-leggere',
     summary: 'Due metà raffiguranti l’Albero Madre attivano il Grande Montacarichi di Dectus, collegando Liurnia all’Altopiano di Altus.',
     body: 'Il Medaglione raffigura l’Albero Madre ed è diviso in due metà. Riunite, attivano il Grande Montacarichi che collega Liurnia all’Altopiano di Altus. Red ha trovato la metà destra a Forte Faroth, nell’Estremo Dracotumulo: il medaglione è completo. Il montacarichi resta da attivare.',
-    bodyHighlights: ['Red ha trovato la metà destra a Forte Faroth, nell’Estremo Dracotumulo: il medaglione è completo. Il montacarichi resta da attivare.'],
     imageUrl: './concepts/medaglione-dectus.png',
     imageAlt: 'La metà sinistra del Medaglione di Dectus con l’Albero Madre inciso',
     evidence: [
@@ -844,7 +792,6 @@ const conceptArchive: LoreConcept[] = [
     liveReadStatus: 'da-leggere',
     summary: 'Mezzolupo e ombra fedele di Ranni; Iji lo ha rinchiuso in una galera eterna e Red lo ha liberato. La sua storia si chiude con lo scontro alla guglia di Ranni.',
     body: 'Blaidd è l’ombra fedele di Ranni e serve la principessa insieme a Iji e Seluvis. La Maschera del lupo nero apparteneva però a un assassino che ne imitò l’aspetto: la somiglianza è sorprendente, ma identità e scopo del sosia restano ignoti. Il ritrovamento della maschera su un cadavere presso la torre di Seluvis rende il rapporto ancora più sospetto. Iji lo ha rinchiuso nella galera eterna del Limiere, temendo che nuocesse a Ranni; dopo essere stato liberato, Blaidd corre dalla principessa. Le Due Dita glielo diedero come ombra incapace di tradire, ma se Ranni resiste al loro volere l’ombra impazzisce e diventa una maledizione. Ranni dice che Blaidd le rimase fedele anche dopo la sua ribellione. Lo considera per questo un fallimento delle Due Dita, che lo avevano creato come vassallo di un’Empirea. L’ultima Ombra funesta aveva le sue sembianze. Ranni, congedandosi, parla ancora di Blaidd come di un alleato amato. Fuori dalla guglia di Ranni, Blaidd è circondato dai corpi delle Assassine dei Neri Coltelli. Ha perso il senno e attacca Red pur continuando a dire che non tradirebbe mai Ranni. Il suo crollo richiama il conflitto temuto da Iji fra il vincolo imposto dalle Due Dita e la sua fedeltà alla principessa. Lo Spadone reale fu infuso di magia del freddo quando giurò di servire soltanto Ranni. Il mantello di pelliccia lo riparava dal freddo, che infastidiva anche lui. I guanti ricordano che avrebbe sfidato il destino pur di restarle fedele.',
-    bodyHighlights: ['Ranni dice che Blaidd le rimase fedele anche dopo la sua ribellione. Lo considera per questo un fallimento delle Due Dita, che lo avevano creato come vassallo di un’Empirea. L’ultima Ombra funesta aveva le sue sembianze. Ranni, congedandosi, parla ancora di Blaidd come di un alleato amato.', 'Fuori dalla guglia di Ranni, Blaidd è circondato dai corpi delle Assassine dei Neri Coltelli. Ha perso il senno e attacca Red pur continuando a dire che non tradirebbe mai Ranni. Il suo crollo richiama il conflitto temuto da Iji fra il vincolo imposto dalle Due Dita e la sua fedeltà alla principessa. Lo Spadone reale fu infuso di magia del freddo quando giurò di servire soltanto Ranni. Il mantello di pelliccia lo riparava dal freddo, che infastidiva anche lui. I guanti ricordano che avrebbe sfidato il destino pur di restarle fedele.'],
     imageUrl: './concepts/mezzolupo.jpg',
     imageAlt: 'Il Mezzolupo in armatura, con una grande spada sulle spalle',
     imagePosition: '50% 20%',
@@ -894,7 +841,7 @@ const conceptArchive: LoreConcept[] = [
     summary:
       'Nobildonna sopravvissuta ai propri compagni, ora consapevole del suo potenziale come Spirit Tuner sotto la guida di Hewg.',
     body: 'Roderika è stata lasciata indietro dalle proprie guardie sulla via di Grantempesta. Dopo aver scoperto il terribile destino dei suoi compagni destinati agli innesti, riconosce il proprio potenziale come Spirit Tuner. Sotto la guida di Hewg trova così un nuovo scopo nella vita.',
-    textSections: [{ title: 'L’arte della sintonia', text: 'La sintonia spiritica non si limita a infondere forza: è un’arte fra accordare uno strumento e intrattenere una conversazione, che arricchisce entrambe le parti.', highlighted: true }],
+    textSections: [{ title: 'L’arte della sintonia', text: 'La sintonia spiritica non si limita a infondere forza: è un’arte fra accordare uno strumento e intrattenere una conversazione, che arricchisce entrambe le parti.' }],
     imageUrl: './concepts/roderika.jpg',
     imageAlt: 'Roderika in mantello rosso conversa all’interno di una capanna',
     evidence: [
@@ -1133,7 +1080,6 @@ const conceptArchive: LoreConcept[] = [
     liveReadStatus: 'da-leggere',
     summary: 'I quadri dei saloni accademici confrontano volti dipinti e maschere di pietra, con possibili legami alle Epitomi.',
     body: 'Rimosso il grande ritratto della scalinata, già ricondotto a Rennala e ora trattato nella sua scheda. Restano due confronti: una parete con quattro ritratti maschili e tre maschere di pietra sopra di essi, e un ritratto femminile con scintipietra verde. Le annotazioni propongono Karolos/Azur, Olivinus/Lusat, uno spadaccino di Lazuli simile agli stregoni armati e una figura doppia dei Bisavi senza maschera doppia; la donna condivide pietra e abiti con l’unica stregona incontrata finora. Sono ipotesi di lavoro, non identificazioni; per le scuole vedi Maschere di scintipietra.',
-    bodyHighlights: ['Rimosso il grande ritratto della scalinata, già ricondotto a Rennala e ora trattato nella sua scheda.', 'Le annotazioni propongono Karolos/Azur, Olivinus/Lusat, uno spadaccino di Lazuli simile agli stregoni armati e una figura doppia dei Bisavi senza maschera doppia; la donna condivide pietra e abiti con l’unica stregona incontrata finora.'],
     imageUrl: './concepts/ritratti-raya-lucaria-maschere.webp',
     imageAlt: 'Quattro ritratti maschili di Raya Lucaria con tre maschere di pietra sopra, annotati come Karolos, Olivinus, Lazuli e Bisavi',
     gallery: [
@@ -1167,7 +1113,6 @@ const conceptArchive: LoreConcept[] = [
     liveReadStatus: 'da-leggere',
     summary: 'Corone e dottrine distinguono le Epitomi dell’Accademia; Haima affida agli arbitri la forza necessaria a sedare i conflitti.',
     body: 'Le corone di pietra distinguono le Epitomi dell’Accademia. Karolos discende da Azur e studia le comete; Olivinus discende da Lusat e le meteore. Lazuli segue le stregonerie cariane e considera la luna pari alle stelle; i Bisavi erano l’élite aperta a ogni stregoneria. L’Epitome di Haima forma invece gli arbitri dell’Accademia: Cannone e Martelletto impiegano la forza come mezzo per placare i conflitti. Per il confronto fra corone e dipinti vedi Ritratti di Raya Lucaria.',
-    bodyHighlights: ['L’Epitome di Haima forma invece gli arbitri dell’Accademia: Cannone e Martelletto impiegano la forza come mezzo per placare i conflitti.'],
     imageUrl: './concepts/sellen.png',
     imageAlt: 'La maschera di scintipietra indossata dalla Strega Sellen',
     gallery: [
@@ -1197,7 +1142,6 @@ const conceptArchive: LoreConcept[] = [
       {
         title: 'Epitome di Haima',
         text: 'Forma gli arbitri dell’Accademia. Cannone di Haima lancia un proiettile esplosivo ad arco; Martelletto di Haima crea un grande martello magico e permette un secondo colpo. Entrambi usano la potenza per sedare i conflitti.',
-        highlighted: true,
       },
     ],
     evidence: ['Le corone identificano studiosi meritevoli e differenti Epitomi.', 'Lazuli studia la magia cariana e pone la luna alla pari delle stelle.', 'I Bisavi erano studiosi d’élite aperti a ogni stregoneria.', 'Karolos discende da Azur; Olivinus da Lusat.', 'Haima è l’Epitome degli arbitri dell’Accademia.', 'Le stregonerie di Haima usano la forza per sedare i conflitti.'],
@@ -1224,7 +1168,6 @@ const conceptArchive: LoreConcept[] = [
     textSections: [{
       title: 'Talismano della scuola di pietra',
       text: 'Raffigura una scuola di stregoni incisi, incubo dell’Accademia. Per chi segue la Corrente Primeva, fondere gli stregoni in semi di stelle è soltanto un altro percorso di ricerca scientifica.',
-      highlighted: true,
     }],
     evidence: ['È una tradizione proibita della stregoneria di scintipietra.', 'L’Accademia considera queste scuole un incubo.', 'Gli stregoni vengono raccolti e fusi in semi di stelle.', 'Il relativo talismano aumenta la potenza delle stregonerie.'],
     questions: ['Che cosa sono davvero i semi di stelle?', 'Chi pratica ancora la Corrente Primeva?', 'Perché l’Accademia la teme?'],
@@ -1267,7 +1210,6 @@ const conceptArchive: LoreConcept[] = [
     summary:
       'Incantatrice apostata di Raya Lucaria: oltre alla maestra e alla prigioniera, nel nascondiglio di Seluvis compare un fantoccio con il suo aspetto.',
     body: 'Sellen definisce la scintipietra “ambra del cosmo”, capace di conservare vita residua e vitalità stellare. Una seconda Sellen, identica ma imprigionata fra cristalli nella Penisola del Pianto, non provoca alcuna reazione nella maestra. Nel nascondiglio di Seluvis troviamo inoltre un fantoccio di Sellen: il legame con i corpi già incontrati diventa più concreto, ma non è ancora spiegato.',
-    bodyHighlights: ['Nel nascondiglio di Seluvis troviamo inoltre un fantoccio di Sellen: il legame con i corpi già incontrati diventa più concreto, ma non è ancora spiegato.'],
     imageUrl: './concepts/sellen.png',
     imageAlt: 'La Strega Sellen mascherata nelle Rovine del Crocevia',
     gallery: [
@@ -1319,7 +1261,6 @@ const conceptArchive: LoreConcept[] = [
     liveReadStatus: 'da-leggere',
     summary: 'Grande palude di Caelid completamente inondata dalla marcescenza scarlatta.',
     body: 'La Palude di Aeonia si estende nel cuore di Caelid, nel luogo in cui Malenia liberò la marcescenza contro Radahn durante la battaglia omonima. Le sue acque infliggono marcescenza; lungo i margini sorgono Sellia e le sue miniere.',
-    bodyHighlights: ['La battaglia di Aeonia terminò quando Malenia sbocciò come un fiore rosso e liberò la marcescenza contro Radahn.'],
     imageUrl: './concepts/palude-aeonia.png',
     imageAlt: 'La Palude di Aeonia immersa nella foschia rossa di Caelid',
     evidence: ['Si trova a Caelid.', 'La battaglia fra Malenia e Radahn culminò qui nella fioritura scarlatta.', 'È inondata di marcescenza scarlatta.', 'Sellia e le sue miniere sorgono ai suoi margini.'],
@@ -1388,7 +1329,6 @@ const conceptArchive: LoreConcept[] = [
     liveReadStatus: 'da-leggere',
     summary: 'Draghi terrestri un tempo umani: eroi maledetti per aver praticato la comunione draconica, condannati a strisciare sul ventre.',
     body: 'Il Drago di Magma ha un aspetto più vicino a una lucertola che ai draghi già incontrati: avanza strisciando, ma usa gli arti anteriori quasi fossero braccia e con essi impugna una gigantesca lama. La Scaglialama conferma l’origine umana: questi draghi terrestri erano eroi che praticarono la comunione draconica, grave trasgressione per la quale furono maledetti a strisciare sul ventre come ombre di ciò che erano. La forma umanoide non li collega quindi ai Soldati Draconici. Per il confronto con le stirpi già note vedi Draghi antichi e moderni.',
-    bodyHighlights: ['La Scaglialama conferma l’origine umana: questi draghi terrestri erano eroi che praticarono la comunione draconica, grave trasgressione per la quale furono maledetti a strisciare sul ventre come ombre di ciò che erano.'],
     imageUrl: './concepts/drago-di-magma.png',
     imageAlt: 'Un Drago di Magma simile a una grande lucertola impugna una lama ricurva fra le rocce',
     imagePosition: '50% 42%',
@@ -1450,7 +1390,7 @@ const conceptArchive: LoreConcept[] = [
       { imageUrl: './concepts/cimelio-portatrice-protesi.png', imageAlt: 'Il Cimelio della portatrice di protesi, inciso con una scena eroica', caption: 'Cimelio della portatrice di protesi · dono di Millicent' },
       { imageUrl: './concepts/guerriera-protesi-trailer.webp', imageAlt: 'Una guerriera dai capelli rossi sistema la propria protesi nel trailer', caption: 'Trailer · una guerriera dai capelli rossi sistema la protesi' },
     ],
-    textSections: [{ title: 'Sulle tracce di Malenia', text: 'Millicent racconta di seguire il cammino di Malenia dopo la battaglia con Radahn e la fioritura della marcescenza a Caelid. Vorrebbe incontrarla e pensa che si trovi a nord, oltre l’Albero Madre.', highlighted: true }, {
+    textSections: [{ title: 'Sulle tracce di Malenia', text: 'Millicent racconta di seguire il cammino di Malenia dopo la battaglia con Radahn e la fioritura della marcescenza a Caelid. Vorrebbe incontrarla e pensa che si trovi a nord, oltre l’Albero Madre.' }, {
       title: 'Cimelio della portatrice di protesi',
       text: 'La giovane dell’eroico racconto nacque nella marcescenza maledetta. Dopo l’incontro con un mentore e la sua lama fluente ottenne ali di forza incomparabile. Red suppone che il racconto riguardi Millicent, ma l’identità non è ancora confermata.',
     }],
@@ -1500,7 +1440,6 @@ const conceptArchive: LoreConcept[] = [
     liveReadStatus: 'da-leggere',
     summary: 'Rifugio dei Senzaluce oggi; in passato fu anche un covo di sicari incaricati di eliminare chi abbandonava la Grazia.',
     body: 'La Tavola Rotonda riunisce figure con obiettivi e fedi differenti, mentre il riconoscimento delle Due Dita regola l’accesso pieno alla comunità. Gli incantesimi degli assassini rivelano però un volto più oscuro: un tempo la Tavola inviava sicari contro i Senzaluce che si allontanavano dalla guida della Grazia. Anche questi esecutori erano Senzaluce già smarriti, condannati a svolgere il proprio dovere nell’oscurità senza Grazia.',
-    bodyHighlights: ['Un tempo la Tavola inviava sicari contro i Senzaluce che si allontanavano dalla guida della Grazia. Anche questi esecutori erano Senzaluce già smarriti, condannati a svolgere il proprio dovere nell’oscurità senza Grazia.'],
     imageUrl: './concepts/tavola-rotonda.webp',
     imageAlt: 'La grande tavola circolare al centro del rifugio dei Senzaluce',
     imagePosition: '50% 48%',
@@ -1519,7 +1458,6 @@ const conceptArchive: LoreConcept[] = [
     liveReadStatus: 'da-leggere',
     summary: 'Cavaliere della casata Hoslow. Dopo aver ritrovato Lanya, giura vendetta contro i ribelli che cacciano i Senzaluce.',
     body: 'Diallos è un cavaliere degli Hoslow e uno dei visitatori della Tavola Rotonda. Accusa i ribelli che danno la caccia ad altri Senzaluce di aver aggredito la sua serva Lanya. Nel giurare vendetta invoca il motto della sua casata: la storia degli Hoslow è scritta col sangue.',
-    bodyHighlights: ['Accusa i ribelli che danno la caccia ad altri Senzaluce di aver aggredito la sua serva Lanya. Nel giurare vendetta invoca il motto della sua casata: la storia degli Hoslow è scritta col sangue.'],
     imageUrl: './concepts/diallos.png',
     imageAlt: 'Diallos Hoslow con l’armatura decorata della sua casata',
     evidence: ['Appartiene alla casata Hoslow.', 'Attribuisce ai ribelli l’aggressione a Lanya.'],
@@ -1552,7 +1490,6 @@ const conceptArchive: LoreConcept[] = [
     liveReadStatus: 'da-leggere',
     summary: 'D non era un solo uomo: due gemelli con corpi e menti distinte condividono un’unica anima. Il secondo è stato trovato nell’acquedotto presso Nokron.',
     body: 'D cacciava Coloro che vivono nella morte e un tempo studiava la Morte insieme a Rogier. La sua Armatura gemella raffigura due corpi abbracciati e rivela il legame fra i due D: corpi e menti separati, ma una sola anima. Il gemello più giovane è stato infine trovato rannicchiato nell’acquedotto presso Nokron, vicino al luogo indicato dalla lettera di Rogier.',
-    bodyHighlights: ['Il gemello più giovane è stato infine trovato rannicchiato nell’acquedotto presso Nokron, vicino al luogo indicato dalla lettera di Rogier.'],
     imageUrl: './concepts/d.jpg',
     imageAlt: 'D indossa l’armatura gemella con una seconda testa sulla spalla',
     evidence: ['Cacciava i non morti.', 'Ha viaggiato con Rogier studiando la Morte.', 'I due D condividono una sola anima.', 'Il gemello più giovane è stato trovato nell’acquedotto presso Nokron.', 'Il fratello sarebbe stato davanti al Principe della Morte.'],
@@ -1569,7 +1506,6 @@ const conceptArchive: LoreConcept[] = [
     liveReadStatus: 'da-leggere',
     summary: 'Fabbro incatenato alla Tavola Rotonda; oltre a forgiare armi, guida Roderika nello sviluppo delle sue capacità.',
     body: 'Hewg è imprigionato e incatenato alla Tavola Rotonda con il compito di forgiare armi per i Senzaluce. Lascia emergere un forte terrore nei confronti di una misteriosa figura femminile. Riconosce inoltre il potenziale di Roderika e accetta di guidarla come Spirit Tuner.',
-    bodyHighlights: ['Riconosce inoltre il potenziale di Roderika e accetta di guidarla come Spirit Tuner.'],
     imageUrl: './concepts/hewg.png',
     imageAlt: 'Il Maestro Fabbro Hewg incatenato presso la sua forgia',
     evidence: ['È prigioniero e incatenato.', 'Deve lavorare come fabbro per i Senzaluce.', 'Guida Roderika come Spirit Tuner.'],
@@ -1586,7 +1522,6 @@ const conceptArchive: LoreConcept[] = [
     liveReadStatus: 'da-leggere',
     summary: 'Dottrina legata alle Due Dita, ma non riducibile al fanatismo dei suoi cacciatori: persino Goldmask ne contesta la ricerca di un “male assoluto”.',
     body: 'Corhyn lega l’Ordine Aureo agli insegnamenti delle Due Dita, ma Cura dell’Ordine ne mostra una frattura interna. Goldmask lamenta che i cacciatori di Coloro che vivono nella morte abbiano trasformato studio e sapienza in fanatismo, inventandosi un male assoluto da combattere. La descrizione lascia aperta una domanda decisiva: quell’odio appartiene davvero ai fondamenti dell’Ordine, oppure è una deformazione dei suoi seguaci?',
-    bodyHighlights: ['Goldmask lamenta che i cacciatori di Coloro che vivono nella morte abbiano trasformato studio e sapienza in fanatismo, inventandosi un male assoluto da combattere. La descrizione lascia aperta una domanda decisiva: quell’odio appartiene davvero ai fondamenti dell’Ordine, oppure è una deformazione dei suoi seguaci?'],
     imageUrl: './concepts/ordine-aureo.jpg',
     imageAlt: 'Un simbolo dorato formato da cerchi e linee intrecciate associato all’Ordine Aureo',
     imagePosition: '50% 42%',
@@ -1610,7 +1545,6 @@ const conceptArchive: LoreConcept[] = [
     liveReadStatus: 'da-leggere',
     summary: 'Potere dei Giganti del Fuoco, custodito dai Monaci del Fuoco e legato a un Dio Caduto che dimorerebbe ancora nei giganti.',
     body: 'La Fiamma della Rovina è anatema per l’Albero Madre e i profeti che la scorgono vengono esiliati. Il suo potere appartiene ai Giganti del Fuoco e a un Dio Caduto che dimorerebbe ancora in loro. Sulle Vette dei Giganti continua a covare, sorvegliata dai Monaci del Fuoco.',
-    bodyHighlights: ['L’incantamento leggendario Fiamma del Dio Caduto attinge direttamente al potere dei Giganti del Fuoco e genera una sfera ardente che si dice abitata da un dio. La descrizione afferma che questo Dio Caduto si nasconde ancora nei Giganti. Sulle lontane Vette dei Giganti la fiamma continua a covare ed è sorvegliata dai Monaci del Fuoco, giunti da quelle montagne settentrionali.'],
     imageUrl: './concepts/fiamma-dio-caduto.png',
     imageAlt: 'Una sfera infuocata evocata dall’incantamento Fiamma del Dio Caduto',
     gallery: [
@@ -1631,7 +1565,6 @@ const conceptArchive: LoreConcept[] = [
     liveReadStatus: 'da-leggere',
     summary: 'Esseri non morti che D considera impuri e blasfemi; Fia li rappresenta e annuncia che attendono il proprio Signore, destinato a risorgere.',
     body: 'Coloro che vivono nella morte sono non morti comparsi dopo la diffusione delle radici mortali. D li considera un’aberrazione blasfema da estirpare e associa alla loro presenza i Marinai; Rogier sostiene invece che siano vittime innocenti di una falla nell’Ordine. Fia parla a nome loro: afferma che vivono umilmente nella morte e attendono di accogliere il proprio Signore, che risorgerà come signore dei molti e dei miti. Chiede alla Tavola Rotonda di non turbare la morte di Godwyn l’Elevato.',
-    bodyHighlights: ['Fia parla a nome loro: afferma che vivono umilmente nella morte e attendono di accogliere il proprio Signore, che risorgerà come signore dei molti e dei miti. Chiede alla Tavola Rotonda di non turbare la morte di Godwyn l’Elevato.'],
     imageUrl: './concepts/coloro-che-vivono-nella-morte.png',
     imageAlt: 'Uno scheletro armato che continua a muoversi nella morte',
     imagePosition: '50% 28%',
@@ -1649,7 +1582,6 @@ const conceptArchive: LoreConcept[] = [
     liveReadStatus: 'da-leggere',
     summary: 'Figura enigmatica legata al sonno, descritta ora come fanciulla, ora come fanciullo, apparsa e scomparsa all’improvviso.',
     body: 'Gigli rarissimi e una spada d’argento legano Santa Trina al sonno e all’ottundimento dei sensi. La spada, portata dai suoi chierici, rende ancora più incerta la sua identità: alcuni la ricordano come una graziosa fanciulla, altri sono certi fosse un ragazzo. L’unico punto condiviso è la rapidità con cui apparve e scomparve.',
-    bodyHighlights: ['Alcuni la ricordano come una graziosa fanciulla, altri sono certi fosse un ragazzo. L’unico punto condiviso è la rapidità con cui apparve e scomparve.'],
     imageUrl: './concepts/spada-santa-trina.png',
     imageAlt: 'Spada d’argento di Santa Trina, decorata con motivi viola legati al sonno',
     gallery: [{ imageUrl: './concepts/santa-trina.png', imageAlt: 'Un raro giglio viola associato alla fede in Santa Trina', caption: 'Giglio di Trina · fede e sonno' }],
@@ -1667,7 +1599,6 @@ const conceptArchive: LoreConcept[] = [
     liveReadStatus: 'da-leggere',
     summary: 'Lord del Sangue venerato da Varré e futuro sovrano della nuova dinastia Mohgwyn.',
     body: 'Varré chiama Mohg “luminare” e attribuisce alla futura dinastia Mohgwyn forza, visione e amore. Il Lord dormirebbe accanto a una Divinità non identificata. Rose di Sangue e Fendente Sanguinario sono gli indizi materiali del suo culto; per iniziazione e medaglia vedi Varré.',
-    bodyHighlights: ['Varré chiama Mohg “luminare” e attribuisce alla futura dinastia Mohgwyn forza, visione e amore. Il Lord dormirebbe accanto a una Divinità non identificata.'],
     imageUrl: './concepts/rosa-sangue.png',
     imageAlt: 'Una rosa rossa intrisa di sangue, offerta al Lord del Sangue',
     evidence: [
@@ -1689,7 +1620,6 @@ const conceptArchive: LoreConcept[] = [
     liveReadStatus: 'da-leggere',
     summary: 'Stato primordiale in cui ogni forma di vita era ancora mescolata; corna e code possono manifestarne l’antica energia vitale.',
     body: 'Gli Aspetti del Crogiolo — Coda e Corno — chiariscono che il Crogiolo primordiale era una condizione in cui tutte le forme di vita erano ancora mescolate. Le due appendici sono manifestazioni delle energie vitali originarie dell’Albero Madre. Anche lo scudo del Crogiolo porta un grande corno al centro e afferma che al suo interno alberga un’antica divinità, per ora senza nome. Il Nodulo del Crogiolo riproduce un grumo osseo che un tempo cresceva sui corpi umani e riuniva tratti di più creature. Questi segni erano ritenuti divini nell’antichità e col tempo furono disprezzati come impurità.',
-    bodyHighlights: ['Il Nodulo del Crogiolo riproduce un grumo osseo che un tempo cresceva sui corpi umani e riuniva tratti di più creature. Questi segni erano ritenuti divini nell’antichità e col tempo furono disprezzati come impurità.'],
     imageUrl: './concepts/crogiolo-primordiale.png',
     imageAlt: 'Un corno in germoglio, oggetto legato ai tratti della vita primordiale',
     gallery: [{ imageUrl: './concepts/nodulo-crogiolo.png', imageAlt: 'Nodulo del Crogiolo', caption: 'Nodulo del Crogiolo' }],
@@ -1735,7 +1665,6 @@ const conceptArchive: LoreConcept[] = [
     liveReadStatus: 'da-leggere',
     summary: 'Una città sotterranea sotto un cielo stellato artificiale, appartenente a una civiltà anteriore all’Albero Madre; Nokron, gemella di Nokstella, ne custodisce il tesoro.',
     body: 'Sotto l’Interregno si estende una città illuminata da un cielo stellato che sembra artificiale. Le descrizioni collocano in questa regione le tombe di civiltà fiorite prima dell’Albero Madre. Nokstella ha una gemella, Nokron: Red vi è entrata dal cratere aperto dalla stella caduta, presso il pozzo del Tetrobosco. In fondo alla città è custodito il tesoro di Nokron; per la lama vedi Tesoro di Nokron. La Luna di Nokstella rappresenta una luna nera perduta, che secondo il talismano guidava innumerevoli stelle. Resta da capire se sia la stessa Luna Nera della tradizione cariana.',
-    bodyHighlights: ['La Luna di Nokstella rappresenta una luna nera perduta, che secondo il talismano guidava innumerevoli stelle. Resta da capire se sia la stessa Luna Nera della tradizione cariana.'],
     imageUrl: './concepts/citta-eterna.webp',
     imageAlt: 'Le rovine della Città Eterna sotto un cielo stellato sotterraneo',
     gallery: [{ imageUrl: './concepts/nokstella.jpg', imageAlt: 'Nokstella, Città Eterna', caption: 'Nokstella, Città Eterna' }, { imageUrl: './concepts/luna-nokstella.png', imageAlt: 'Luna di Nokstella', caption: 'Luna di Nokstella' }],
@@ -1800,7 +1729,6 @@ const conceptArchive: LoreConcept[] = [
     liveReadStatus: 'da-leggere',
     summary: 'Creatura dall’aspetto di un insetto gigante, con cranio umano, mandibole e un occhio stellato al centro della fronte.',
     body: 'Una strana bestia meteoritica non ancora identificata ricorda un insetto gigantesco. Ha un cranio umano incorniciato da mandibole da insetto e, al centro del cranio, un occhio dai colori di un cielo stellato. La sua somiglianza con Astel è notevole. Il Ricordo identifica Astel come una stella deforme nata in un vuoto lontano, una stella cadente di cattivo presagio. Distrusse una Città Eterna e le sottrasse il cielo. Il testo lascia aperta l’identità della città. La Leggidita può liberare il potere custodito nel Ricordo, che può anche essere consumato per ottenere rune.',
-    bodyHighlights: ['Il Ricordo identifica Astel come una stella deforme nata in un vuoto lontano, una stella cadente di cattivo presagio. Distrusse una Città Eterna e le sottrasse il cielo. Il testo lascia aperta l’identità della città. La Leggidita può liberare il potere custodito nel Ricordo, che può anche essere consumato per ottenere rune.'],
     imageUrl: './concepts/astel.png',
     imageAlt: 'Creatura meteoritica con corpo da insetto, cranio umano e un occhio luminoso stellato',
     imagePosition: '50% 30%',
@@ -1819,7 +1747,6 @@ const conceptArchive: LoreConcept[] = [
     liveReadStatus: 'da-leggere',
     summary: 'Popolo privo di scrittura e metallurgia che celebra una reincarnazione naturale di carne, anima, corna e spiriti.',
     body: 'I Seguaci ancestrali vivono lungo il Siofra, lontani dall’Albero Madre, e rifiutano scrittura e metallurgia. Le loro arti spirituali e il culto delle corna esprimono una rinascita continua: dalla carne e dall’anima attendono nuovi germogli, mentre una bestia longeva può trasformarsi in Spirito Ancestrale. Le pire hanno risvegliato il cadavere di un enorme cervo e aperto l’accesso al suo spirito.',
-    bodyHighlights: ['Le pire hanno risvegliato il cadavere di un enorme cervo e aperto l’accesso al suo spirito.'],
     imageUrl: './concepts/spirito-ancestrale.webp',
     imageAlt: 'Lo Spirito Ancestrale, enorme cervo oscuro dalle corna luminose',
     imagePosition: '50% 45%',
@@ -1843,7 +1770,6 @@ const conceptArchive: LoreConcept[] = [
     liveReadStatus: 'da-leggere',
     summary: 'Vaso senziente detto Pugno di Ferro, deciso a perfezionarsi nell’arte della guerra.',
     body: 'Alexander è un Vaso Guerriero senziente che misura il proprio valore in battaglia. Quando il suo corpo si incrina e perde le interiora, può riempirsi con i resti di altri guerrieri per ricostruirsi più forte. Sul coperchio porta inciso l’Albero Madre. Ha giurato di non tornare a casa. Dice che i guerrieri dentro di lui lo rimproverano per la nostalgia: chi vuole diventare un campione deve lasciarsi alle spalle il passato.',
-    bodyHighlights: ['Ha giurato di non tornare a casa. Dice che i guerrieri dentro di lui lo rimproverano per la nostalgia: chi vuole diventare un campione deve lasciarsi alle spalle il passato.'],
     imageUrl: './concepts/alexander.webp',
     imageAlt: 'Alexander, grande vaso guerriero senziente bloccato nel terreno',
     imagePosition: '50% 45%',
@@ -1896,7 +1822,6 @@ const conceptArchive: LoreConcept[] = [
     liveReadStatus: 'da-leggere',
     summary: 'Capitale reale costruita alla base dell’Albero Madre, osservata soltanto da una porzione isolata.',
     body: 'Leyndell si sviluppa alla base dell’Albero Madre. Nella città giace un drago morto con quattro ali e quattro zampe, forse appartenente alla stirpe antica, mentre un’apertura enorme sembra penetrare nel tronco cavo. La Torre del Ritorno collega tramite teletrasporto a una porzione isolata della capitale.',
-    bodyHighlights: ['Le descrizioni distinguono ora i draghi moderni dai loro antichi progenitori dotati di scaglie di pietra: la creatura a quattro ali della capitale potrebbe appartenere alla stirpe antica, ma non ne conosciamo ancora l’identità.'],
     imageUrl: './concepts/leyndell.webp',
     imageAlt: 'Leyndell alla base dell’Albero Madre, con il corpo di un enorme drago sopra la città',
     imagePosition: '50% 48%',
@@ -1968,7 +1893,6 @@ const conceptArchive: LoreConcept[] = [
     category: 'Personaggio', state: 'osservato', liveReadStatus: 'da-leggere',
     summary: 'Studioso dei Neri Coltelli morto per il morbo mortale; lascia una lettera sul fratello minore di D e sul Principe della Morte.',
     body: 'Rogier studia la congiura dei Neri Coltelli e dal Grafopugnale ricava il nome di Ranni; per rito e arma vedi Assassine dei Neri Coltelli. Ritiene Coloro che vivono nella morte vittime innocenti di una falla nell’Ordine e cerca nel marchio un modo per salvarli. La contaminazione subita sotto Grantempesta infine lo uccide. Sul corpo lascia una lettera: il fratello minore di D dorme nell’acquedotto presso Nokron e avrebbe sostato davanti al Principe della Morte.',
-    bodyHighlights: ['La contaminazione subita sotto Grantempesta infine lo uccide. Sul corpo lascia una lettera: il fratello minore di D dorme nell’acquedotto presso Nokron e avrebbe sostato davanti al Principe della Morte.'],
     imageUrl: './concepts/rogier.png', imageAlt: 'Rogier con un cappello a tesa larga e abiti da stregone', imagePosition: '50% 20%',
     evidence: ['Studia la Notte dei Neri Coltelli.', 'Nel Grafopugnale legge il nome di Ranni.', 'Vuole salvare Coloro che vivono nella morte, non sterminarli.', 'È morto dopo la contaminazione del morbo mortale.', 'La sua lettera localizza il fratello minore di D presso Nokron.'],
     questions: ['La falla nell’Ordine può essere corretta?', 'Perché il fratello di D sostò davanti al Principe della Morte?'],
@@ -2018,7 +1942,6 @@ const conceptArchive: LoreConcept[] = [
     category: 'Personaggio', state: 'osservato', liveReadStatus: 'da-leggere',
     summary: 'Guerriera Senzaluce ripudiata da Gideon dopo essersi opposta al massacro degli Albinauri.',
     body: 'Nepheli serviva Gideon, suo padre adottivo. Disprezza gli innesti di Godrick e il modo in cui hanno insozzato i venti di Grantempesta. Da bambina vide i deboli subire violenze simili a quelle del villaggio degli Albinauri. Il massacro ordinato da Gideon infrange la fiducia nella sua promessa di proteggerli. Le ceneri del Re Falco le ricordano il suo primo falco.',
-    bodyHighlights: ['Da bambina vide i deboli subire violenze simili a quelle del villaggio degli Albinauri. Il massacro ordinato da Gideon infrange la fiducia nella sua promessa di proteggerli. Le ceneri del Re Falco le ricordano il suo primo falco.'],
     imageUrl: './concepts/nepheli.png', imageAlt: 'Nepheli Loux con abiti da guerriera e una grande ascia', imagePosition: '50% 22%',
     evidence: ['È una Senzaluce e guerriera.', 'Gideon è suo padre adottivo.', 'Disprezza gli innesti di Godrick.'],
     questions: ['Il nome Loux indica un legame con Hoarah Loux?', 'Il suo richiamo ai venti di Grantempesta ha un significato più profondo?'],
@@ -2040,7 +1963,7 @@ const conceptArchive: LoreConcept[] = [
     category: 'Personaggio', state: 'osservato', liveReadStatus: 'da-leggere',
     summary: 'Guerriero solitario che dà la caccia alle Dita Sanguinanti e ammonisce a non esitare contro di loro.',
     body: 'Yura indossa un grande cappello di ferro e impugna una lama insolitamente lunga. Si definisce cacciatore di Dita Sanguinanti: Senzaluce soggiogati da un sangue corrotto, fanatici che perseguitano i propri simili. Secondo lui la loro follia ha cancellato ogni possibile fratellanza, perciò invita a non lasciare che l’emozione trattenga la lama. Yura considera Eleonora, il Dito Sanguinante Viola, la più letale dei suoi avversari. Anche nella sua devozione al sangue, la riconosce come una fiera cavaliera.',
-    textSections: [{ title: 'Eleonora', text: 'Ferito mortalmente alla Seconda Chiesa di Marika, Yura supplica Eleonora di non cedere più al sangue corrotto. La sua spada gemella, forgiata nella Terra dei Giunchi, conserva la fama di una maestria simile a un turbine, ora macchiata dal sangue maledetto. La Lacrima di cristallo purificante contrasta il rito del sangue di Mohg.', highlighted: true }],
+    textSections: [{ title: 'Eleonora', text: 'Ferito mortalmente alla Seconda Chiesa di Marika, Yura supplica Eleonora di non cedere più al sangue corrotto. La sua spada gemella, forgiata nella Terra dei Giunchi, conserva la fama di una maestria simile a un turbine, ora macchiata dal sangue maledetto. La Lacrima di cristallo purificante contrasta il rito del sangue di Mohg.' }],
     imageUrl: './concepts/yura.jpg', imageAlt: 'Yura con il grande cappello di ferro e una lunga lama', imagePosition: '22% 50%',
     externalLinks: [{ label: 'Scheda wiki di Yura', url: 'https://eldenring.wiki.fextralife.com/Bloody_Finger_Hunter_Yura' }],
     evidence: ['Si presenta come cacciatore di Dita Sanguinanti.', 'Interviene nello scontro contro Nerijus.', 'Descrive le Dita Sanguinanti come Senzaluce corrotti che cacciano i propri simili.'],
@@ -2052,7 +1975,6 @@ const conceptArchive: LoreConcept[] = [
     category: 'Luogo', state: 'osservato', liveReadStatus: 'da-leggere',
     summary: 'Strutture rivolte verso il mare interno: quella di Sepolcride riattiva la runa di Godrick, quella di Liurnia custodisce il corpo abbandonato di Ranni.',
     body: 'La Torre Divina di Sepolcride riattiva la Runa Maggiore di Godrick e custodisce Due Dita avvizzite. La Torre Divina di Liurnia, raggiunta dalla forma capovolta della Torre di Studio Cariana, conserva invece il corpo originario di Ranni e il suo Marchio della Morte. Sulla mappa le torri paiono convergere verso il mare interno dell’Interregno, ma il significato del disegno resta da verificare.',
-    bodyHighlights: ['La Torre Divina di Liurnia, raggiunta dalla forma capovolta della Torre di Studio Cariana, conserva invece il corpo originario di Ranni e il suo Marchio della Morte.'],
     imageUrl: './concepts/torre-divina-sepolcride.webp',
     imageAlt: 'La Torre Divina di Sepolcride oltre il lungo ponte, sotto i rami dell’Albero Madre',
     imagePosition: '50% 46%',
@@ -2069,7 +1991,6 @@ const conceptArchive: LoreConcept[] = [
     category: 'Luogo', state: 'osservato', liveReadStatus: 'da-leggere',
     summary: 'Regione lacustre dominata dall’Accademia di Raya Lucaria e segnata dal conflitto con la casa reale di Caria.',
     body: 'Liurnia è una regione di acque, rovine e accampamenti dominata dall’Accademia di Raya Lucaria, protetta da sigilli. Insegne e campi di battaglia conservano le tracce dello scontro con la famiglia reale di Caria; per i due schieramenti vedi Guerra civile di Liurnia.',
-    bodyHighlights: ['Rovine, accampamenti e insegne mostrano inoltre le tracce di una guerra civile fra l’Accademia e la famiglia reale di Caria.'],
     imageUrl: './concepts/liurnia-lacustre.jpg', imageAlt: 'Le rovine e i ponti di Liurnia emergono dalla nebbia sotto l’Albero Madre', imagePosition: '50% 46%',
     evidence: ['La regione si estende oltre Grantempesta.', 'L’Accademia di Raya Lucaria domina il paesaggio lacustre.', 'Il territorio conserva tracce del conflitto fra Accademia e casa reale cariana.'],
     questions: ['Perché le due potenze magiche di Liurnia entrarono in guerra?', 'Che cosa nascondono le numerose rovine sommerse?'],
@@ -2095,7 +2016,6 @@ const conceptArchive: LoreConcept[] = [
     category: 'Personaggio', state: 'osservato', liveReadStatus: 'da-leggere',
     summary: 'Deriso come “pietra ottusa”, tornò a Raya Lucaria e completò una barriera degna di fondare una nuova Epitome.',
     body: 'Thops si credeva privo di talento, ma una seconda Chiave di scintipietra gli permise di tornare all’Accademia. Lo abbiamo ritrovato morto alla sua scrivania dopo il compimento della Barriera di Thops: una stregoneria capace di deviare magie e incantesimi. La scoperta che gli stregoni avevano deriso viene descritta come degna di una nuova Epitome.',
-    bodyHighlights: ['La scoperta che gli stregoni avevano deriso viene descritta come degna di una nuova Epitome.'],
     imageUrl: './concepts/thops.jpg', imageAlt: 'Thops seduto su una panca con le vesti da studioso di scintipietra', imagePosition: '50% 34%',
     gallery: [{ imageUrl: './concepts/barriera-thops.png', imageAlt: 'Icona azzurra della Barriera di Thops su una pergamena', caption: 'Barriera di Thops · una scoperta degna di una nuova Epitome' }],
     externalLinks: [{ label: 'Immagine indicata per Thops', url: 'https://static.wikia.nocookie.net/eldenring/images/0/0e/ER_NPC_Closeup_Thops.png/revision/latest?cb=20230710220608' }],
@@ -2108,7 +2028,6 @@ const conceptArchive: LoreConcept[] = [
     category: 'Indizio', state: 'da-verificare', liveReadStatus: 'da-leggere',
     summary: 'Il massacro degli Albinauri e il vaso di Albus chiariscono la profezia sul favore di Miquella.',
     body: 'Una Leggidita parla del favore di Miquella, di un oggetto associato a un vaso e di un massacro inutile compiuto da un “Onniudente”. Il massacro è quello degli Albinauri, ordinato da Gideon. Il vaso era il travestimento di Albus, che custodiva metà del medaglione diretto alla terra di Miquella.',
-    bodyHighlights: ['Il massacro è quello degli Albinauri, ordinato da Gideon. Il vaso era il travestimento di Albus, che custodiva metà del medaglione diretto alla terra di Miquella.'],
     evidence: ['La Leggidita nomina il favore di Miquella.', 'Cita un “Onniudente” e un massacro compiuto invano.', 'Indica un oggetto da sottrarre a un “grande vaso”.'],
     questions: ['Che cosa intende la Leggidita per favore di Miquella?'],
     tags: ['Leggidita', 'Miquella', 'Onniudente', 'Gideon', 'massacro', 'grande vaso'], position: { x: 20, y: 90 },
@@ -2129,7 +2048,6 @@ const conceptArchive: LoreConcept[] = [
     category: 'Tema', state: 'osservato', liveReadStatus: 'da-leggere',
     summary: 'Meno di venti cavalieri della casa reale cariana, capaci di usare spade catalizzatrici ed evocazioni spiritiche contro la legione del Cuculo.',
     body: 'Le loro spade dritte sono incastonate con scintipietra azzurra e possono fungere da catalizzatori per abilità da battaglia stregonesche. Lo scudo cariano a goccia, incastonato di scintipietra blu, eccelle contro magia e sacro. Erano meno di venti, ma questo potere permise loro di affrontare alla pari persino i campioni d’oro. Le tracce della guerra civile di Liurnia li mostrano contrapposti alla legione del Cuculo schierata dall’Accademia; per compensare l’inferiorità numerica ricorrevano anche a evocazioni spiritiche.',
-    bodyHighlights: ['Le tracce della guerra civile di Liurnia li mostrano contrapposti alla legione del Cuculo schierata dall’Accademia; per compensare l’inferiorità numerica ricorrevano anche a evocazioni spiritiche.', 'Lo scudo cariano a goccia, incastonato di scintipietra blu, eccelle contro magia e sacro.'],
     imageUrl: './concepts/elmo-cavaliere-cariano.png',
     imageAlt: 'Elmo argentato di un Cavaliere cariano, decorato con una cresta azzurra',
     gallery: [{ imageUrl: './concepts/spadone-cariano.png', imageAlt: 'Una grande lama magica azzurra evocata da una tecnica cariana', caption: 'Spadone cariano · stregoneria della casa reale' }],
@@ -2137,7 +2055,6 @@ const conceptArchive: LoreConcept[] = [
       {
         title: 'Scudo cariano',
         text: 'Scudo a goccia con scintipietra blu, portato dai cavalieri al servizio della casa reale. Ipotesi di lettura: la doppia difesa da sacro e magia rifletterebbe due fronti di Caria, contro l’Albero Madre nelle guerre di Liurnia e contro l’Accademia nella guerra civile del Cuculo.',
-        highlighted: true,
       },
     ],
     evidence: ['Sono giurati alla casa reale cariana.', 'Le spade incastonate di scintipietra fungono da catalizzatori.', 'Lo scudo a goccia eccelle contro magia e sacro.', 'Erano meno di venti.', 'Potevano competere con i campioni d’oro.', 'Combatterono i Guerrieri del Cuculo servendosi anche di evocazioni spiritiche.'],
@@ -2159,7 +2076,6 @@ const conceptArchive: LoreConcept[] = [
     category: 'Personaggio', state: 'osservato', liveReadStatus: 'da-leggere',
     summary: 'Bestia leonina che guida la stirpe aurea come anziano consigliere e compare nell’iconografia di Godfrey e di Radahn.',
     body: 'Uno scudo d’oro opaco identifica la bestia incisa sul proprio stemma come Serosh, anziano consigliere della stirpe aurea. La stessa figura leonina appare sulla schiena di Godfrey. Compare anche sull’armatura di Radahn, dove il leone d’oro simboleggia Godfrey e la sua bestia reggente. Non sappiamo ancora se Serosh sia una creatura reale, un simbolo araldico o entrambe le cose.',
-    bodyHighlights: ['Compare anche sull’armatura di Radahn, dove il leone d’oro simboleggia Godfrey e la sua bestia reggente.'],
     imageUrl: './concepts/serosh-scudo.png', imageAlt: 'Scudo d’oro con lo stemma della bestia Serosh inciso al centro',
     evidence: ['Serosh è una bestia leonina.', 'È l’anziano consigliere della stirpe aurea.', 'La sua figura compare sulla schiena di Godfrey.', 'Il leone sull’armatura di Radahn simboleggia Godfrey e Serosh.'],
     questions: ['Serosh è ancora vivo?', 'In che modo guida la stirpe aurea?', 'Perché appare sulla schiena di Godfrey?'],
@@ -2170,7 +2086,6 @@ const conceptArchive: LoreConcept[] = [
     category: 'Personaggio', state: 'osservato', liveReadStatus: 'da-leggere',
     summary: 'Esploratrice al servizio di Lady Tanith, incaricata di reclutare Senzaluce per la famiglia di Villa Vulcano.',
     body: 'Rya serve Lady Tanith e cerca Senzaluce dal cuore saldo per la famiglia di Villa Vulcano. La sua postura curva resta un tratto inspiegato. Porta un medaglione di grande importanza con il ritratto di una donna straniera; per l’oggetto e il suo ladro vedi Mercante di gamberi.',
-    bodyHighlights: ['Rya serve Lady Tanith e cerca Senzaluce dal cuore saldo per la famiglia di Villa Vulcano.'],
     imageUrl: './concepts/rya.png', imageAlt: 'Rya in abito verde, con pelle chiarissima e postura curva', imagePosition: '50% 20%',
     evidence: ['Serve Lady Tanith di Villa Vulcano.', 'Recluta Senzaluce per una famiglia di campioni.', 'Attribuisce grande importanza al medaglione rubato.'],
     questions: ['Che cosa chiederà la famiglia di Villa Vulcano?', 'Chi rappresenta la donna sul medaglione?', 'Qual è la vera natura di Rya?'],
@@ -2185,7 +2100,6 @@ const conceptArchive: LoreConcept[] = [
     liveReadStatus: 'da-leggere',
     summary: 'Conflitto fra l’Accademia di Raya Lucaria e la famiglia reale di Caria, combattuto sul campo da Guerrieri del Cuculo e Cavalieri cariani.',
     body: 'L’Accademia schierò la numerosa legione del Cuculo, mentre Caria oppose meno di venti cavalieri capaci di usare spade catalizzatrici ed evocazioni spiritiche. Nel Maniero Cariano compaiono però spiriti di soldati del Cuculo che difendono la dimora dagli intrusi: una presenza contraddittoria, dato che il loro esercito assediò proprio i cariani.',
-    bodyHighlights: ['Nel Maniero Cariano compaiono però spiriti di soldati del Cuculo che difendono la dimora dagli intrusi: una presenza contraddittoria, dato che il loro esercito assediò proprio i cariani.'],
     imageUrl: './concepts/guerra-civile-liurnia.jpg',
     imageAlt: 'Un campo di battaglia di Liurnia coperto da grandi spade conficcate nel terreno',
     imagePosition: '50% 48%',
@@ -2236,7 +2150,6 @@ const conceptArchive: LoreConcept[] = [
     category: 'Tema', state: 'osservato', liveReadStatus: 'da-leggere',
     summary: 'Corruzione legata agli effetti della Morte: deforma i corpi e ha infine ucciso sia D sia Rogier.',
     body: 'Il morbo contamina Rogier dopo il contatto con il cadavere sotto Grantempesta; la Vitalità governa la resistenza ai suoi effetti. Dopo essersi sentito scivolare in un sonno profondo e senza fondo, Rogier viene ritrovato morto. Anche D muore trafitto dallo stesso morbo. Una pustola di carne viene attribuita al Principe della Morte, un tempo Godwyn: il Primo Morto fra i semidei, sepolto fra le radici dell’Albero Madre sotto la capitale.',
-    bodyHighlights: ['Dopo essersi sentito scivolare in un sonno profondo e senza fondo, Rogier viene ritrovato morto.'],
     imageUrl: './concepts/pustola-principe-morte.png', imageAlt: 'Pustola scura e deformata attribuita al Principe della Morte',
     evidence: ['Il cadavere sotto Grantempesta mostra gli effetti del morbo.', 'Rogier è morto dopo essere stato sopraffatto dalla contaminazione.', 'D è stato trovato morto, trafitto dal morbo.', 'La pustola del Principe della Morte aumenta la resistenza agli effetti della Morte.', 'Godwyn viene chiamato Primo Morto e Principe della Morte.'],
     questions: ['Il cadavere sotto Grantempesta appartiene a Godwyn o è soltanto una reliquia della congiura?', 'Come si diffonde il morbo mortale?', 'Perché Godwyn sarebbe sepolto fra le radici dell’Albero Madre?'],
@@ -2247,7 +2160,6 @@ const conceptArchive: LoreConcept[] = [
     category: 'Indizio', state: 'osservato', liveReadStatus: 'da-leggere',
     summary: 'Il marchio che doveva formare un cerchio si spezzò in due mezze ruote: nello stesso istante morirono la carne di Ranni e l’anima del Principe della Morte.',
     body: 'Il segno cercato da Rogier è inciso sul corpo abbandonato di Ranni e viene chiamato anche ferita a mezza ruota del centipede. Avrebbe dovuto formare un cerchio, ma due semidei morirono nello stesso momento: Ranni fu la prima a morire nella carne, mentre il Principe della Morte morì soltanto nell’anima. I fondamentalisti dell’Ordine conservano inoltre centopiedi aurei essiccati: la loro curva ricorda quella del marchio, ma per ora è soltanto una somiglianza osservata.',
-    bodyHighlights: ['I fondamentalisti dell’Ordine conservano inoltre centopiedi aurei essiccati: la loro curva ricorda quella del marchio, ma per ora è soltanto una somiglianza osservata.'],
     imageUrl: './concepts/marchio-della-morte.webp',
     imageAlt: 'La mezza ruota bianca del Marchio della Morte incisa su uno sfondo oscuro',
     imagePosition: '50% 50%',
@@ -2300,7 +2212,6 @@ const conceptArchive: LoreConcept[] = [
     category: 'Personaggio', state: 'osservato', liveReadStatus: 'da-leggere',
     summary: 'Regina di Caria rinchiusa nella biblioteca di Raya Lucaria: culla l’uovo d’ambra di Radagon e pratica una reincarnazione imperfetta; da sconfitta evoca una sua versione spiritica al pieno potere.',
     body: 'Regina di Caria, governatrice di Raya Lucaria e Strega della Luna Piena. Un talismano narra di una giovane astrologa che seguì le stelle, incontrò la luna piena e divenne regina: gli indizi fanno pensare a Rennala, senza nominarla. Dopo l’abbandono di Radagon e la ribellione dell’Accademia resta rinchiusa nella grande biblioteca, persa nei propri pensieri mentre culla l’uovo d’ambra lasciatole dal marito, con la statua dell’ex consorte ancora nella sala. Si dedica alla reincarnazione, ma imperfetta: i reincarnati nascono da culle malformati, senza uso degli arti inferiori, con corpi infantili da neonati, e cantano ninnananne per alleviare i dolori. Ferita a terra, viene difesa da uno spirito evocato da Ranni che proietta una Rennala spiritica al pieno della sua potenza; in questa fase possono comparire lupi, cavaliere limiere, gigante e drago.',
-    bodyHighlights: ['Un talismano narra di una giovane astrologa che seguì le stelle, incontrò la luna piena e divenne regina: gli indizi fanno pensare a Rennala, senza nominarla.'],
     imageUrl: './concepts/rennala.webp',
     imageAlt: 'Rennala spiritica al pieno potere davanti alla luna piena, con lo scettro regale cariano',
     imagePosition: '50% 30%',
@@ -2321,7 +2232,6 @@ const conceptArchive: LoreConcept[] = [
       {
         title: 'La giovane astrologa',
         text: 'Un talismano racconta di una giovane astrologa che inseguì le stelle, incontrò la luna piena e col tempo divenne regina. Il profilo coincide con Rennala, ma la descrizione non ne pronuncia il nome.',
-        highlighted: true,
       },
     ],
     evidence: ['Guida la famiglia reale di Caria e l’Accademia di Raya Lucaria.', 'È detta Strega della Luna Piena.', 'Un talismano lega una giovane astrologa, la luna piena e una regina.', 'Fu abbandonata da Radagon.', 'Dopo la ribellione dell’Accademia fu rinchiusa nella biblioteca.', 'Custodisce l’uovo d’ambra di Radagon.', 'I reincarnati escono malformati dalle culle.', 'La seconda fase è uno spirito proiettato da Ranni.'],
@@ -2333,7 +2243,7 @@ const conceptArchive: LoreConcept[] = [
     category: 'Personaggio', state: 'osservato', liveReadStatus: 'da-leggere',
     summary: 'Campione dai capelli rossi, padre di Ranni, Radahn e Rykard con Rennala; in seguito divenne secondo marito di Marika e secondo Elden Lord.',
     body: 'Campione dai capelli rossi, combatté Rennala e poi la sposò; da loro nacquero Ranni, Radahn e Rykard. Al matrimonio ordinò ai precettori magici cariani di coprirsi la bocca con una maschera cucita da filo d’oro, imponendo segretezza assoluta sui loro affari. Dopo l’esilio di Godfrey lasciò Caria, divenne consorte di Marika e secondo Elden Lord. L’Icona di Radagon conferma il volto e soprattutto i capelli rossi; racconta inoltre la sua aspirazione alla completezza, perseguita studiando stregonerie con Rennala e incantesimi con Marika. Il Sigillo di Radagon conserva invece il reticolo già confrontato con la statua maschile osservata in chiesa.',
-    textSections: [{ title: 'Combattimenti rituali', text: 'Il Talismano della spada rituale racconta che i combattimenti in onore dell’Albero Madre erano già scomparsi all’epoca del re consorte Radagon; le arene sopravvivono in ogni terra.', highlighted: true }],
+    textSections: [{ title: 'Combattimenti rituali', text: 'Il Talismano della spada rituale racconta che i combattimenti in onore dell’Albero Madre erano già scomparsi all’epoca del re consorte Radagon; le arene sopravvivono in ogni terra.' }],
     imageUrl: './concepts/statua-chiesa-maschile.webp',
     imageAlt: 'Statua maschile osservata in una chiesa e attribuita forse a Radagon o Godfrey',
     gallery: [
@@ -2355,9 +2265,8 @@ const conceptArchive: LoreConcept[] = [
     liveReadStatus: 'da-leggere',
     summary: 'Principessa cariana ed Empirea ribelle. Vive in una bambola modellata sulla sua mentore, la strega delle nevi.',
     body: 'Ranni, figlia di Rennala e Radagon e sorella di Radahn e Rykard, usò il nome Renna quando si presentò a Red. La strega delle nevi le insegnò la magia del freddo e a temere la Luna Nera. Il corpo originario, dai capelli rossi, giace sulla Torre Divina di Liurnia con il Marchio della Morte. Renna è il nome della mentore segreta di Ranni, la strega delle nevi sulle cui sembianze fu modellata la bambola. Nel racconto di Ranni, un Empireo è un candidato scelto dalle proprie Due Dita per succedere a Marika come dio della nuova era. Fra i semidei, solo lei, Miquella e Malenia avevano questo titolo. Blaidd le fu assegnato come vassallo. Per sottrarsi al controllo delle Due Dita rubò la Runa della Morte e uccise la propria carne empirea. Chiama le Ombre funeste assassini delle Due Dita. Ranni vuole uccidere le Due Dita, tradire ciò che la lega al passato e liberarsi dell’ordine precedente. La Chiave del palazzo scartata, abbandonata insieme alla sua carne, apre lo scrigno delle principesse cariane accanto a Rennala. L’Anello della Luna Nera suggella un giuramento gelido: chi lo riceve da Ranni come consorte ha diritto al titolo di lord. L’iscrizione chiede di lasciare l’anello dov’è: Ranni vuole affrontare da sola la solitudine oltre la notte. All’Altare della Luna, Ranni accetta Red come suo lord. Parte verso il cielo notturno per cercare il proprio ordine e chiede a Red di percorrere il cammino del lord fino al momento in cui si rivedranno. Possibili lati positivi: allontanando il suo ordine dalla terra e dal legame con vita e anime, Ranni potrebbe ridurre l’ingerenza divina e lasciare agli abitanti maggiore libertà di scegliere il proprio destino. Possibili lati negativi: un ordine lontano e impossibile da percepire potrebbe privare gli abitanti di certezze, di una guida e di una protezione riconoscibile, lasciandoli più soli di fronte all’incertezza. Sono interpretazioni: Ranni non chiarisce se l’impossibilità di vedere, sentire, credere e toccare riguardi il rapporto con l’ordine oppure anche la vita quotidiana.',
-    bodyHighlights: ['Possibili lati positivi: allontanando il suo ordine dalla terra e dal legame con vita e anime, Ranni potrebbe ridurre l’ingerenza divina e lasciare agli abitanti maggiore libertà di scegliere il proprio destino. Possibili lati negativi: un ordine lontano e impossibile da percepire potrebbe privare gli abitanti di certezze, di una guida e di una protezione riconoscibile, lasciandoli più soli di fronte all’incertezza. Sono interpretazioni: Ranni non chiarisce se l’impossibilità di vedere, sentire, credere e toccare riguardi il rapporto con l’ordine oppure anche la vita quotidiana.', 'Ranni vuole uccidere le Due Dita, tradire ciò che la lega al passato e liberarsi dell’ordine precedente. La Chiave del palazzo scartata, abbandonata insieme alla sua carne, apre lo scrigno delle principesse cariane accanto a Rennala. L’Anello della Luna Nera suggella un giuramento gelido: chi lo riceve da Ranni come consorte ha diritto al titolo di lord. L’iscrizione chiede di lasciare l’anello dov’è: Ranni vuole affrontare da sola la solitudine oltre la notte.', 'All’Altare della Luna, Ranni accetta Red come suo lord. Parte verso il cielo notturno per cercare il proprio ordine e chiede a Red di percorrere il cammino del lord fino al momento in cui si rivedranno.'],
     textSections: [
-      { title: 'Il dialogo alla guglia', text: "I take it thou'st noticed?\n\nI shouldn't be surprised.\nI thought I might expound a little further...\nUpon the order I envision.\n\nMine will be an order not of gold,\nbut the stars and moon of the chill night.\n\nI would keep them far\nfrom the earth beneath our feet.\nAs it is now, life,\nand souls,\nand order\nare bound tightly together,\nbut I would have them at great remove.\n\nAnd have the certainties of\nsight, emotion, faith, and touch...\nAll become impossibilities.\n\nWhich is why I would abandon this soil,\nwith mine order.\n\nWouldst thou come to me,\neven now,\nmy one and only lord?", highlighted: true },
+      { title: 'Il dialogo alla guglia', text: "I take it thou'st noticed?\n\nI shouldn't be surprised.\nI thought I might expound a little further...\nUpon the order I envision.\n\nMine will be an order not of gold,\nbut the stars and moon of the chill night.\n\nI would keep them far\nfrom the earth beneath our feet.\nAs it is now, life,\nand souls,\nand order\nare bound tightly together,\nbut I would have them at great remove.\n\nAnd have the certainties of\nsight, emotion, faith, and touch...\nAll become impossibilities.\n\nWhich is why I would abandon this soil,\nwith mine order.\n\nWouldst thou come to me,\neven now,\nmy one and only lord?" },
     ],
     evidence: ['Ranni si era presentata con il nome della sua mentore, Renna.', 'Ha abbandonato il proprio corpo fisico e vive in una bambola.', 'La strega delle nevi le insegnò il freddo e il timore della Luna Nera.', 'Ha ricevuto la lama di Nokron ed è partita sul proprio sentiero oscuro.', 'Il corpo sulla Torre Divina ha capelli rossi e porta il Marchio della Morte.'],
     questions: ['Dove conduce il sentiero oscuro di Ranni?', 'Quali altri aspetti definiscono un Empireo?', 'Perché la strega delle nevi le insegnò a temere la Luna Nera?', 'Qual era il suo movente nella congiura?'],
@@ -2382,7 +2291,7 @@ const conceptArchive: LoreConcept[] = [
     summary: 'Mappa provvisoria delle famiglie divine: distingue le parentele esplicite dai rami ancora senza collocazione.',
     body: 'Il ramo cariano è certo: Rennala e Radagon sono genitori di Ranni, Radahn e Rykard. Radagon diventa poi consorte di Marika. Godrick discende invece da Godfrey, ma il grado esatto della parentela con gli altri semidei resta ignoto.',
     textSections: [
-      { title: 'Ramo cariano · confermato', text: 'Rennala + Radagon\n├─ Ranni\n├─ Radahn\n└─ Rykard\n\nI tre sono fratelli.', highlighted: true },
+      { title: 'Ramo cariano · confermato', text: 'Rennala + Radagon\n├─ Ranni\n├─ Radahn\n└─ Rykard\n\nI tre sono fratelli.' },
       { title: 'Secondo matrimonio · confermato', text: 'Marika + Radagon\n\nRadagon diventa il secondo Elden Lord dopo l’esilio di Godfrey. I figli di questa unione non sono ancora stati identificati nella run.' },
       { title: 'Stirpe aurea · grado incerto', text: 'Godfrey\n└─ …\n   └─ Godrick\n\nGodrick è un discendente lontano: mancano ancora i passaggi necessari per definirne fratelli o cugini.' },
       { title: 'Rami ancora da collocare', text: 'Godwyn, Malenia, Miquella e Morgott sono già emersi, ma gli indizi letti finora non bastano a fissarne con precisione genitori, fratelli o cugini.' },
@@ -2417,7 +2326,6 @@ const conceptArchive: LoreConcept[] = [
     liveReadStatus: 'da-leggere',
     summary: 'Fabbro gigante, alleato di Blaidd e antico servitore dei reali cariani; localizza Nokron e rinchiude Blaidd per proteggere Ranni.',
     body: 'Iji è un fabbro gigante, alleato di Blaidd e antico servitore dei reali cariani. Conosce la trappola incantata che respinse i Cavalieri del Cuculo dal Maniero Cariano; per il conflitto vedi Guerra civile di Liurnia. Custodisce inoltre il Sigillo di filigrana cariano, che definisce Ranni l’ultima principessa della Luna rimasta. Ha localizzato Nokron, la Città Eterna gemella di Nokstella, sotto il pozzo del Tetrobosco: nessun passaggio fu trovato finché la caduta della stella non lo aprì. Confessa anche di aver rinchiuso Blaidd in una galera eterna per impedirgli di nuocere a Ranni; per il destino dell’ombra vedi Blaidd il Mezzolupo.',
-    bodyHighlights: ['Ha localizzato Nokron, la Città Eterna gemella di Nokstella, sotto il pozzo del Tetrobosco: nessun passaggio fu trovato finché la caduta della stella non lo aprì. Confessa anche di aver rinchiuso Blaidd in una galera eterna per impedirgli di nuocere a Ranni'],
     imageUrl: './concepts/iji.webp',
     imageAlt: 'Iji, gigantesco fabbro cariano seduto lungo la strada del maniero',
     imagePosition: '48% 36%',
@@ -2451,7 +2359,6 @@ const conceptArchive: LoreConcept[] = [
     liveReadStatus: 'da-leggere',
     summary: 'Altopiano dove si rifugiarono e nidificarono i draghi scampati alla marcescenza scarlatta.',
     body: 'La mappa descrive il Dracotumulo come l’altopiano a nord di Caelid scelto dai draghi che riuscirono a sfuggire alla marcescenza scarlatta. Il nome nasce dai loro nidi e dalla paura che tiene lontani i viaggiatori. La stessa mappa completa inoltre il profilo circolare dell’Interregno attorno al suo mare interno; per la disposizione delle torri vedi Torri Divine. Red ha ucciso il drago gigante, immobile a terra e afflitto dalla marcescenza scarlatta; i suoi figli hanno tentato di difenderla mentre soffriva.',
-    bodyHighlights: ['Red ha ucciso il drago gigante, immobile a terra e afflitto dalla marcescenza scarlatta; i suoi figli hanno tentato di difenderla mentre soffriva.'],
     imageUrl: './concepts/dracotumulo.webp',
     imageAlt: 'Il Dracotumulo sotto un cielo scarlatto, osservato da una rupe sopra i nidi dei draghi',
     imagePosition: '50% 46%',
@@ -2486,7 +2393,6 @@ const conceptArchive: LoreConcept[] = [
     liveReadStatus: 'da-leggere',
     summary: 'Esseri inorganici ma viventi, vicini agli ideali della Corrente Primeva e venerati dagli stregoni.',
     body: 'Cristallo polverizzante chiarisce che i Cristalliani, pur essendo inorganici, sono vivi. Aderiscono agli ideali della Corrente Primeva e per questo vengono accolti dagli stregoni come ospiti venerati. La loro esistenza rende meno netta la separazione fra minerale, pensiero e vita già suggerita dalla scintipietra. La loro pelle di cristallo li protegge dai danni. Colpi consecutivi la spezzano, rendendoli fragilissimi. La Spada di cristallo, impossibile da forgiare per un umano, rivela che custodiscono i propri cristalli. Secondo una teoria attendono il ritorno del creatore che scolpirà nuovi simili.',
-    bodyHighlights: ['La loro pelle di cristallo li protegge dai danni. Colpi consecutivi la spezzano, rendendoli fragilissimi. La Spada di cristallo, impossibile da forgiare per un umano, rivela che custodiscono i propri cristalli. Secondo una teoria attendono il ritorno del creatore che scolpirà nuovi simili.'],
     imageUrl: './concepts/cristalliano-lancia.jpeg',
     imageAlt: 'Cristalliano dalla pelle azzurra con una lancia',
     gallery: [{ imageUrl: './concepts/spada-cristallo.png', imageAlt: 'Spada di cristallo', caption: 'Spada di cristallo' }, { imageUrl: './concepts/cristallo-polverizzante.png', imageAlt: 'Cristalli azzurri che esplodono da una pergamena', caption: 'Cristallo polverizzante · testimonianza sui Cristalliani' }],
@@ -2572,7 +2478,6 @@ const conceptArchive: LoreConcept[] = [
     liveReadStatus: 'da-leggere',
     summary: 'Precettore cariano trovato morto nella propria torre; il suo nascondiglio conferma che pozioni e bambole servivano a creare fantocci evocabili.',
     body: 'Seluvis serviva Ranni insieme a Blaidd e Iji. La maschera dalla bocca cucita richiama l’ordine di segretezza imposto da Radagon ai precettori cariani. Sellen reagiva al suo nome con disgusto e Gideon lo definiva un “molestatore di bambole”: nel suo nascondiglio troviamo infatti numerosi fantocci, fra cui uno di Sellen, e ceneri che li trasformano in evocazioni spiritiche. Dopo la partenza di Ranni, Seluvis viene trovato senza vita nella propria torre.',
-    bodyHighlights: ['La maschera dalla bocca cucita richiama l’ordine di segretezza imposto da Radagon ai precettori cariani.', 'nel suo nascondiglio troviamo infatti numerosi fantocci, fra cui uno di Sellen, e ceneri che li trasformano in evocazioni spiritiche. Dopo la partenza di Ranni, Seluvis viene trovato senza vita nella propria torre.'],
     imageUrl: './concepts/seluvis.webp',
     imageAlt: 'Seluvis con maschera metallica e grande cappello scuro nella propria torre',
     imagePosition: '50% 28%',
@@ -2731,14 +2636,8 @@ const conceptArchive: LoreConcept[] = [
   },
 ]
 
-const currentEpisodeConceptIds = new Set<string>([
-  'mezzolupo', 'ranni-principessa-lunare', 'bestia-meteoritica', 'medaglione-dectus', 'dracotumulo',
-  'melina', 'goldmask', 'roderika', 'millicent', 'yura', 'radagon', 'dominula', 'apostolo-sacriderma', 'altus-indizi-aurei',
-])
-const currentEpisodeUpdatedConceptIds = new Set<string>([
-  'melina', 'goldmask', 'roderika', 'millicent', 'yura', 'radagon',
-  'mezzolupo', 'ranni-principessa-lunare', 'bestia-meteoritica', 'medaglione-dectus', 'dracotumulo',
-])
+const currentEpisodeConceptIds = new Set<string>()
+const currentEpisodeUpdatedConceptIds = new Set<string>()
 
 export const concepts: LoreConcept[] = conceptArchive.map((concept) => ({
   ...concept,
