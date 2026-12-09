@@ -317,6 +317,14 @@ try {
     assert.match(await page.locator('.dossier-detail-meta').textContent(), id === 'monte-gelmir' ? /Nuova/ : /Aggiornata/)
     assert.equal(await page.locator('.dossier-text-section.is-highlighted').count(), id === 'monte-gelmir' ? 0 : id === 'draghi-antichi' ? 3 : id === 'mangiasterco' ? 2 : 1)
     if (id === 'spiriti') assert.match(await page.locator('.dossier-detail').textContent(), /Oleg.*Morgott.*Gideon/is)
+    if (id === 'incubi-di-red') {
+      assert.match(await page.locator('.dossier-detail').textContent(), /Incubi di Red.*sono Presagi/is)
+      assert.match(await page.locator('.dossier-relations').textContent(), /Margit.*Presagi/is)
+      assert.match(await page.locator('.dossier-state').textContent(), /Osservato/i)
+    }
+    if (id === 'draghi-antichi') assert.match(await page.locator('.dossier-text-section.is-highlighted').first().textContent(), /alleanza fra Godwyn e i draghi antichi/i)
+    if (id === 'sellia') assert.match(await page.locator('.dossier-text-section.is-highlighted').textContent(), /assassini.*sono maestri/i)
+    if (id === 'ordine-aureo') assert.match(await page.locator('.dossier-state').textContent(), /Osservato/i)
     if (id === 'monte-gelmir') {
       assert.match(await page.locator('.dossier-detail').textContent(), /soldati.*capitale.*marionetta.*Villa Vulcano/is)
       await page.locator('.dossier-detail-scroll > .dossier-image-open img').evaluate(image => image.decode())
