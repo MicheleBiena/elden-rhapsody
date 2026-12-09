@@ -34,7 +34,7 @@ Gli approfondimenti editoriali esterni alla live sono riconoscibili dal tag
 **Approfondimento di Trainer**. Restano separati dalle osservazioni confermate e
 non anticipano la soluzione del mistero proposto.
 
-Il giro di lettura conserva 18 schede aggiornate, la nuova quest del Mangiasterco e gli aggiornamenti del Questbook ancora da leggere. Un promemoria urgente ricorda di consegnare a Gurranq le radici mortali. Le note mantengono una separazione netta:
+Il giro di lettura conserva 19 schede aggiornate, il nuovo fascicolo su Monte Gelmir e gli aggiornamenti del Questbook ancora da leggere. Un promemoria urgente ricorda di consegnare a Gurranq le radici mortali. Le note mantengono una separazione netta:
 identità, lore e ipotesi sulla lavagna;
 azioni compiute, posizioni e prossimi passi nel Questbook. Quando un fatto è già
 spiegato altrove, il testo rimanda alla scheda dedicata.
@@ -126,6 +126,10 @@ Le azioni compiute finiscono nel Questbook; identità, descrizioni e relazioni
 restano nei Fascicoli. Questa separazione evita che la lavagna diventi un secondo
 diario e rende più facile tornare su un mistero dopo molte ore di gioco.
 
+I collegamenti forniti da Trainer sono informazioni da rivelare durante la run e
+vanno riportati come tali. Restano teorie soltanto quelli che Trainer o i giocatori
+presentano esplicitamente come ipotesi; non aggiungere cautele automatiche.
+
 ## Dati locali
 
 Elden Rhapsody è un sito statico e non richiede un account. Posizioni delle
@@ -181,6 +185,7 @@ titolari. Le immagini restano proprietà dei loro autori e delle fonti indicate
 nelle schede del sito.
 
 La scheda di Astel include l’immagine della [belva meteoritica](https://i.ytimg.com/vi/kxb6Yw8JKr8/maxresdefault.jpg) e un’[analisi dei giocatori sulle forme meteoritiche](https://i.redd.it/thq87lqbaxn81.png), entrambe fornite per la run.
+L’immagine del Monte Gelmir proviene dalla [fonte indicata per la run](https://static.wikia.nocookie.net/eldenring/images/a/a8/ER_Mt_Gelmir.png/revision/latest?cb=20230717135942).
 
 Il dizionario degli identificativi usato dal Build Lab è generato dai dati di
 [ClayAmore/ER-Save-Editor](https://github.com/ClayAmore/ER-Save-Editor), distribuiti

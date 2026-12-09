@@ -289,7 +289,7 @@ const conceptArchive: LoreConcept[] = [
     summary:
       'Albero dorato dominante; gli Alberi Madre Minori producono resine, mentre i Semi d’oro generano piccoli arboscelli.',
     body: 'L’Albero Madre domina l’Interregno ed è legato alla Grazia. Gli Alberi Madre Minori crescono in varie regioni, producono resine usate nelle fiale e possono essere difesi da Avatar. Dopo lo Shattering, i Semi d’oro sparsi dall’Albero Madre hanno generato arboscelli luminosi: sembra quindi che l’albero stia tentando di riprodursi.',
-    textSections: [{ title: 'I semi impossibili', text: 'Il Talismano del seme cremisi racconta che un tempo l’Albero Madre era ritenuto perfetto ed eterno e si credeva impossibile l’esistenza dei suoi semi. La loro comparsa suggerisce che l’albero possa essere ormai in declino o morente: è un’interpretazione, non una conferma della descrizione.', highlighted: true }],
+    textSections: [{ title: 'I semi impossibili', text: 'Il Talismano del seme cremisi racconta che un tempo l’Albero Madre era ritenuto perfetto ed eterno e si credeva impossibile l’esistenza dei suoi semi. La loro comparsa è un segno che l’Albero Madre sta morendo.', highlighted: true }],
     imageUrl: './concepts/albero-madre.webp',
     imageAlt: 'L’enorme Albero Madre risplende d’oro sopra l’Interregno',
     gallery: [
@@ -653,6 +653,7 @@ const conceptArchive: LoreConcept[] = [
     liveReadStatus: 'da-leggere',
     summary: 'Autorità della Tavola Rotonda e padre adottivo di Nepheli. Ha ordinato il massacro degli Albinauri in cerca del medaglione.',
     body: 'Sir Gideon Ofnir, detto l’Onnisciente, è un’autorità della Tavola Rotonda. Considera ospiti i Senzaluce privi del riconoscimento delle Due Dita. Gideon ordinò il massacro degli Albinauri per ottenere il medaglione e ripudiò Nepheli quando lei si oppose ai suoi uomini. Vede nell’ambizione persino un possibile stimolo voluto dalla Regina per i Senzaluce. Per la profezia sul massacro vedi Profezia della Leggidita.',
+    textSections: [{ title: 'Chiedere di Morgott', text: 'Morgott, il Lord Benedetto dalla Grazia che notò il cavaliere Oleg dopo il suo esilio, è il sovrano di Leyndell. Red, chiedi a Gideon che cosa sa di lui: stiamo per raggiungerlo.', highlighted: true }],
     imageUrl: './concepts/gideon-tavola-rotonda.png',
     imageAlt: 'Sir Gideon Ofnir in armatura alla Tavola Rotonda',
     evidence: [
@@ -1026,7 +1027,7 @@ const conceptArchive: LoreConcept[] = [
     summary:
       'Spiriti di eroi che, secondo le descrizioni raccolte, non ritornano all’Albero Madre.',
     body: 'Le ceneri descrivono gli spiriti evocabili come eroi che non ritornano all’Albero Madre. La formulazione fa nascere una domanda: il ritorno all’albero potrebbe essere il destino normale dei morti, mentre questi spiriti ne restano esclusi.',
-    textSections: [{ title: 'Oleg, cavaliere esiliato', text: 'Le ceneri trovate nella Tomba dell’eroe degli Acriti chiamano Oleg una delle due Ali della Tempesta. Dopo l’esilio attirò l’attenzione del Lord benedetto dalla Grazia; il testo annotato non ne specifica l’identità.', highlighted: true }],
+    textSections: [{ title: 'Oleg, cavaliere esiliato', text: 'Le ceneri trovate nella Tomba dell’eroe degli Acriti chiamano Oleg una delle due Ali della Tempesta. Dopo l’esilio attirò l’attenzione di Morgott, il Lord Benedetto dalla Grazia e sovrano di Leyndell. Red, chiedi a Gideon Ofnir che cosa sa di Morgott: stiamo per raggiungerlo.', highlighted: true }],
     imageUrl: './concepts/spiriti.jpg',
     imageAlt: 'Tre figure spettrali rappresentano differenti evocazioni spirituali',
     evidence: ['Le descrizioni affermano che questi eroi non ritornano all’Albero Madre.'],
@@ -1539,7 +1540,7 @@ const conceptArchive: LoreConcept[] = [
     liveReadStatus: 'da-leggere',
     summary: 'Dottrina legata alle Due Dita, ma non riducibile al fanatismo dei suoi cacciatori: persino Goldmask ne contesta la ricerca di un “male assoluto”.',
     body: 'Corhyn lega l’Ordine Aureo agli insegnamenti delle Due Dita, ma Cura dell’Ordine ne mostra una frattura interna. Goldmask lamenta che i cacciatori di Coloro che vivono nella morte abbiano trasformato studio e sapienza in fanatismo, inventandosi un male assoluto da combattere. La descrizione lascia aperta una domanda decisiva: quell’odio appartiene davvero ai fondamenti dell’Ordine, oppure è una deformazione dei suoi seguaci?',
-    textSections: [{ title: 'Fede, intelletto e ricerca', text: 'Il Sigillo dell’Ordine Aureo definisce il fondamentalismo una forma di studio e potenzia incantesimi che dipendono sia dalla fede sia dall’intelligenza. L’Arco a puleggia, opera probabilmente di un genio formatosi nel fondamentalismo, richiede conoscenze matematiche e meccaniche avanzate. Questo intreccio di fede e sapere richiama la ricerca di completezza di Radagon, a capo dell’Ordine, descritta dalla sua Icona: il collegamento è un’interpretazione.', highlighted: true }],
+    textSections: [{ title: 'Fede, intelletto e ricerca', text: 'Il Sigillo dell’Ordine Aureo definisce il fondamentalismo una forma di studio e potenzia incantesimi che dipendono sia dalla fede sia dall’intelligenza. L’Arco a puleggia, opera probabilmente di un genio formatosi nel fondamentalismo, richiede conoscenze matematiche e meccaniche avanzate. Questo intreccio di fede e sapere si collega alla ricerca di completezza di Radagon, a capo dell’Ordine, descritta dalla sua Icona.', highlighted: true }],
     imageUrl: './concepts/ordine-aureo.jpg',
     imageAlt: 'Un simbolo dorato formato da cerchi e linee intrecciate associato all’Ordine Aureo',
     imagePosition: '50% 42%',
@@ -2140,14 +2141,14 @@ const conceptArchive: LoreConcept[] = [
     category: 'Tema',
     state: 'da-verificare',
     liveReadStatus: 'da-leggere',
-    summary: 'Creature umanoidi coperte di corna, molte delle quali mozzate, vestite di stracci ma ornate d’oro.',
-    body: '“Incubi di Red” è il nome provvisorio dato a queste creature. Le corna crescono su molte parti del corpo e sembrano essere state recise intenzionalmente. Indossano vesti povere, simili a stracci da schiavi, ma conservano ornamenti dorati.',
-    textSections: [{ title: 'Le corna dei Presagi', text: 'La Grande Mannaia degli Ammazzapresagi è composta da corna di Presagio amputate: conferma che i Presagi hanno corna. Gli Incubi di Red mostrano corna mozzate simili, un forte indizio della loro possibile identità; la descrizione dell’arma da sola non identifica quelle creature né chi abbia tagliato le loro corna.', highlighted: true }],
+    summary: 'Presagi umanoidi coperti di corna, molte delle quali mozzate, vestiti di stracci ma ornati d’oro.',
+    body: '“Incubi di Red” è il nome dato a questi Presagi. Le corna crescono su molte parti del corpo e sono state mozzate. Indossano vesti povere, simili a stracci da schiavi, ma conservano ornamenti dorati.',
+    textSections: [{ title: 'Le corna dei Presagi', text: 'La Grande Mannaia degli Ammazzapresagi è composta da corna di Presagio amputate. Gli Incubi di Red sono Presagi e le loro corna mozzate mostrano le conseguenze di questa pratica.', highlighted: true }],
     imageUrl: './concepts/incubi-di-red.jpg',
     imageAlt: 'Creatura umanoide massiccia con corna mozzate, stracci e ornamenti dorati',
     imagePosition: '50% 25%',
     evidence: ['Hanno corna diffuse su tutto il corpo.', 'Molte corna appaiono mozzate.', 'Vestono stracci ma portano decorazioni dorate.'],
-    questions: ['Chi ha reciso le loro corna?', 'Perché portano oro nonostante l’aspetto servile?', 'Le corna hanno un legame con il Crogiolo primordiale o con i Presagi?'],
+    questions: ['Chi ha reciso le loro corna?', 'Perché portano oro nonostante l’aspetto servile?', 'Le corna hanno un legame con il Crogiolo primordiale?'],
     tags: ['corna', 'ornamenti d’oro', 'schiavitù', 'Crogiolo', 'Presagi'],
     position: { x: 50, y: 95 },
   },
@@ -2266,7 +2267,7 @@ const conceptArchive: LoreConcept[] = [
     category: 'Personaggio', state: 'osservato', liveReadStatus: 'da-leggere',
     summary: 'Campione dai capelli rossi, padre di Ranni, Radahn e Rykard con Rennala; in seguito divenne secondo marito di Marika e secondo Elden Lord.',
     body: 'Campione dai capelli rossi, combatté Rennala e poi la sposò; da loro nacquero Ranni, Radahn e Rykard. Al matrimonio ordinò ai precettori magici cariani di coprirsi la bocca con una maschera cucita da filo d’oro, imponendo segretezza assoluta sui loro affari. Dopo l’esilio di Godfrey lasciò Caria, divenne consorte di Marika e secondo Elden Lord. L’Icona di Radagon conferma il volto e soprattutto i capelli rossi; racconta inoltre la sua aspirazione alla completezza, perseguita studiando stregonerie con Rennala e incantesimi con Marika. Il Sigillo di Radagon conserva invece il reticolo già confrontato con la statua maschile osservata in chiesa.',
-    textSections: [{ title: 'Combattimenti rituali', text: 'Il Talismano della spada rituale racconta che i combattimenti in onore dell’Albero Madre erano già scomparsi all’epoca del re consorte Radagon; le arene sopravvivono in ogni terra.' }, { title: 'Fondamentalismo e completezza', text: 'Il Sigillo dell’Ordine Aureo usa fede e intelligenza per gli incantesimi fondamentalisti, mentre l’Arco a puleggia collega quella scuola a matematica e meccanica. Questa unione di studio e fede richiama la completezza cercata da Radagon secondo la sua Icona: il nesso resta una lettura degli indizi.', highlighted: true }],
+    textSections: [{ title: 'Combattimenti rituali', text: 'Il Talismano della spada rituale racconta che i combattimenti in onore dell’Albero Madre erano già scomparsi all’epoca del re consorte Radagon; le arene sopravvivono in ogni terra.' }, { title: 'Fondamentalismo e completezza', text: 'Il Sigillo dell’Ordine Aureo usa fede e intelligenza per gli incantesimi fondamentalisti, mentre l’Arco a puleggia collega quella scuola a matematica e meccanica. Questa unione di studio e fede si collega alla completezza cercata da Radagon secondo la sua Icona.', highlighted: true }],
     imageUrl: './concepts/statua-chiesa-maschile.webp',
     imageAlt: 'Statua maschile osservata in una chiesa e attribuita forse a Radagon o Godfrey',
     gallery: [
@@ -2640,7 +2641,7 @@ const conceptArchive: LoreConcept[] = [
     summary: 'Un villaggio in festa nasconde indizi inquietanti nei costumi e negli strumenti delle danzatrici.',
     body: 'Un fantasma terrorizzato supplica di non essere scuoiato mentre sente una melodia festosa. I cappucci delle danzatrici accompagnano la festa; quello blu è riservato alle giovani che vi hanno un ruolo centrale. Le armi cerimoniali ornate di fiori e stoffe concedono piccole quantità di rune colpendo: mannaia, falcetto e rastrello sono fatti di ossa umane, mentre la mazza porta un teschio troppo grande per essere umano.',
     imageUrl: './concepts/dominula.webp', imageAlt: 'Le celebranti danzano nel villaggio dei mulini di Dominula',
-    textSections: [{ title: 'Una festa per il Sacriderma?', text: 'Le celebranti pregano rivolte verso il Sacriderma e sacrificano e scuoiano nobili della capitale. Ballano e ridono anche attorno ai crocifissi, simboli della regina Marika ricoperti di fiori, quasi a schernirla. Questi indizi fanno pensare che la festa sia un rito macabro in onore del Sacriderma; il suo significato resta da verificare.' }],
+    textSections: [{ title: 'La festa del Sacriderma', text: 'Le celebranti pregano rivolte verso il Sacriderma e sacrificano e scuoiano nobili della capitale in un rito macabro in suo onore. Ballano e ridono anche attorno ai crocifissi, simboli della regina Marika ricoperti di fiori, come per schernirla.' }],
     evidence: ['Un fantasma teme di essere scuoiato.', 'Le armi cerimoniali ricavano rune dai colpi.', 'Tre strumenti sono fatti di ossa umane.'], questions: ['Qual è il significato della festa?', 'A chi appartiene il grande teschio?'], tags: ['Dominula', 'festa', 'danzatrici', 'ossa', 'rune'], position: { x: 30, y: 93 },
   },
   {
@@ -2657,21 +2658,28 @@ const conceptArchive: LoreConcept[] = [
     body: 'La leggidita sul ponte crollato parla di rovine d’oro a est e del sacrilegio del serpente a ovest, attribuendo il dolore che attende a una maledizione di Marika. A est si trova la capitale, a ovest il Monte Gelmir: il nesso è una pista da verificare. La Spada aurea del troll fu data ai giganti minori che combatterono per l’Albero Madre nella guerra contro i Giganti; ora essi hanno perso la ragione e le lame hanno perso la doratura. Il Talismano Granscudo racconta che i cavalieri di Leyndell imitavano le Sentinelle dell’Albero e ponevano lo scudo prima della spada per proteggere ciò che lo merita.',
     textSections: [
       { title: 'I profumieri della capitale', text: 'Un tempo i profumieri di Leyndell erano speziali rispettati, considerati benedetti. Durante la Disgregazione furono arruolati e sostituirono gli aromi curativi con veleni ed esplosivi. L’arte, prima gelosamente custodita nella capitale, si diffuse nell’Interregno: le bottiglie da profumo sono necessarie per fabbricare i loro preparati.', highlighted: true },
-      { title: 'La guerra sul Monte Gelmir', text: 'Sul Monte Gelmir osserviamo soldati della capitale combattere contro soldati marionetta, vergini di ferro dei torturatori e altri meccanismi provenienti dal monte. Per ora non abbiamo visto un vero esercito di soldati difendere il monte; un legame con la difesa di Villa Vulcano resta un’ipotesi.', highlighted: true },
     ],
     evidence: ['La leggidita nomina rovine d’oro, un serpente e la maledizione di Marika.', 'Giganti minori combatterono per l’Albero Madre.', 'I cavalieri di Leyndell prendevano a modello le Sentinelle.'], questions: ['Il serpente indica qualcosa sul Monte Gelmir?', 'Che cosa significa la maledizione?'], tags: ['Altus', 'leggidita', 'Leyndell', 'Gelmir', 'serpente', 'giganti', 'Sentinelle'], position: { x: 10, y: 93 },
+  },
+  {
+    id: 'monte-gelmir', name: 'Monte Gelmir e Villa Vulcano', eyebrow: 'La guerra sul monte', category: 'Luogo', state: 'osservato', liveReadStatus: 'da-leggere',
+    summary: 'Sul Monte Gelmir le truppe della capitale affrontano le macchine che difendono il monte e Villa Vulcano.',
+    body: 'Sul Monte Gelmir osserviamo i soldati della capitale combattere contro soldati marionetta, vergini di ferro dei torturatori e altri meccanismi schierati a difesa del monte e di Villa Vulcano. Non abbiamo visto un vero esercito di soldati fra i difensori. Patches ci ha avvertito che a Villa Vulcano i Senzaluce vengono cacciati come animali.',
+    imageUrl: './concepts/monte-gelmir.webp', imageAlt: 'Monte Gelmir e Villa Vulcano nel paesaggio vulcanico',
+    evidence: ['I soldati della capitale combattono sul Monte Gelmir.', 'Le difese comprendono marionette, vergini di ferro e altri meccanismi.', 'Patches avverte che a Villa Vulcano si dà la caccia ai Senzaluce.'],
+    questions: ['Che cosa cerca la capitale sul monte?', 'Chi controlla le macchine di Villa Vulcano?'], tags: ['Monte Gelmir', 'Villa Vulcano', 'Leyndell', 'marionette', 'vergini di ferro', 'Patches'], position: { x: 30, y: 95 },
   },
 ]
 
 const currentEpisodeConceptIds = new Set<string>([
   'assassine-neri-coltelli', 'albero-madre', 'godrick-innestato', 'mangiasterco', 'draghi-antichi', 'morbo-mortale',
   'grazia', 'melina', 'sellia',
-  'regina-marika', 'spiriti', 'corhyn', 'ordine-aureo', 'bestia-meteoritica', 'patches', 'incubi-di-red', 'radagon', 'altus-indizi-aurei',
+  'regina-marika', 'spiriti', 'corhyn', 'ordine-aureo', 'bestia-meteoritica', 'patches', 'incubi-di-red', 'radagon', 'altus-indizi-aurei', 'monte-gelmir', 'gideon-ofnir',
 ])
 const currentEpisodeUpdatedConceptIds = new Set<string>([
   'assassine-neri-coltelli', 'albero-madre', 'godrick-innestato', 'mangiasterco', 'draghi-antichi', 'morbo-mortale',
   'grazia', 'melina', 'sellia',
-  'regina-marika', 'spiriti', 'corhyn', 'ordine-aureo', 'bestia-meteoritica', 'patches', 'incubi-di-red', 'radagon', 'altus-indizi-aurei',
+  'regina-marika', 'spiriti', 'corhyn', 'ordine-aureo', 'bestia-meteoritica', 'patches', 'incubi-di-red', 'radagon', 'altus-indizi-aurei', 'gideon-ofnir',
 ])
 
 export const concepts: LoreConcept[] = conceptArchive.map((concept) => ({
@@ -2683,7 +2691,7 @@ export const concepts: LoreConcept[] = conceptArchive.map((concept) => ({
 }))
 
 export const connections: LoreConnection[] = [
-  { id: 'dominula-apostolo', from: 'dominula', to: 'apostolo-sacriderma', label: 'rito in suo onore?', note: 'Le celebranti pregano verso l’Apostolo: la festa potrebbe essere un rito in suo onore.', kind: 'ipotesi' },
+  { id: 'dominula-apostolo', from: 'dominula', to: 'apostolo-sacriderma', label: 'rito in suo onore', note: 'Le celebranti pregano verso l’Apostolo e celebrano un rito macabro in suo onore.', kind: 'traccia' },
   { id: 'apostolo-maliketh', from: 'apostolo-sacriderma', to: 'maliketh-lama-nera', label: 'fiamma e morte', note: 'La fiamma nera perse il vero potere quando Maliketh sigillò la Morte Fatidica.', kind: 'traccia' },
   { id: 'altus-leyndell', from: 'altus-indizi-aurei', to: 'leyndell', label: 'verso est', note: 'La leggidita indica rovine d’oro a est; la capitale si trova in quella direzione.', kind: 'ipotesi' },
   {

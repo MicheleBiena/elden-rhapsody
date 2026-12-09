@@ -18,7 +18,7 @@ try {
   assert.match(await page.locator('.urgent-reminder').textContent(), /urgente.*Gurranq.*radici mortali/i)
   assert.equal(await page.locator('.urgent-reminder a').getAttribute('href'), '#/questbook/gurranq')
   const groupButtons = page.locator('.dossier-rail button')
-  assert.equal(await groupButtons.count(), 15)
+  assert.equal(await groupButtons.count(), 16)
   await groupButtons.nth(3).click()
   assert.equal(await page.locator('#dossier-page-title').textContent(), 'Stregoneria')
   await page.getByRole('button', { name: 'Apri Iji', exact: true }).click()
@@ -39,7 +39,7 @@ try {
   assert.match(await page.locator('.dossier-text-section').nth(1).textContent(), /quella terra, un tempo benedetta/i)
   assert.equal(await page.locator('.dossier-external-links a').getAttribute('href'), 'https://www.youtube.com/watch?v=GnnvyQn9EPo')
   const allIds = new Set()
-  for (let index = 0; index < 15; index++) {
+  for (let index = 0; index < 16; index++) {
     await groupButtons.nth(index).click()
     await page.waitForFunction(index => document.querySelectorAll('.dossier-rail button')[index]?.getAttribute('aria-current') === 'true', index)
     const cards = await page.locator('.dossier-note').evaluateAll(elements => elements.map(element => {
@@ -51,11 +51,11 @@ try {
       assert.equal(cards[a].x < cards[b].right && cards[a].right > cards[b].x && cards[a].y < cards[b].bottom && cards[a].bottom > cards[b].y, false, `Cards overlap: ${cards[a].id}, ${cards[b].id}`)
     }
   }
-  assert.equal(allIds.size, 133)
+  assert.equal(allIds.size, 134)
 
   await groupButtons.nth(13).click()
   await page.getByRole('button', { name: 'Apri Dominula, villaggio dei mulini', exact: true }).click()
-  assert.match(await page.locator('.dossier-detail').textContent(), /pregano.*Sacriderma.*scuoiano.*nobili.*Marika.*rito macabro/is)
+  assert.match(await page.locator('.dossier-detail').textContent(), /pregano.*Sacriderma.*scuoiano.*nobili.*rito macabro.*Marika/is)
   await page.locator('.dossier-detail-scroll > .dossier-image-open img').evaluate(image => image.decode())
   await page.getByRole('button', { name: 'Apri Apostolo Sacriderma', exact: true }).click()
   assert.match(await page.locator('.dossier-detail').textContent(), /veste floscia.*pelle umana o divina.*non è confermata.*Morte Fatidica/is)
@@ -310,12 +310,17 @@ try {
   await page.waitForFunction(() => document.querySelector('#dossier-page-title').textContent === 'Castel Morne')
   assert.equal(await page.locator('#dossier-detail-title').textContent(), 'Progenie')
 
-  const liveNotes = ['regina-marika', 'assassine-neri-coltelli', 'albero-madre', 'godrick-innestato', 'grazia', 'melina', 'mangiasterco', 'patches', 'radagon', 'incubi-di-red', 'draghi-antichi', 'sellia', 'bestia-meteoritica', 'corhyn', 'ordine-aureo', 'spiriti', 'morbo-mortale', 'altus-indizi-aurei']
-  await page.getByRole('button', { name: '18 da leggere', exact: true }).click()
+  const liveNotes = ['regina-marika', 'assassine-neri-coltelli', 'albero-madre', 'godrick-innestato', 'grazia', 'melina', 'mangiasterco', 'patches', 'radagon', 'incubi-di-red', 'draghi-antichi', 'sellia', 'bestia-meteoritica', 'corhyn', 'gideon-ofnir', 'ordine-aureo', 'spiriti', 'morbo-mortale', 'altus-indizi-aurei', 'monte-gelmir']
+  await page.getByRole('button', { name: '20 da leggere', exact: true }).click()
   for (const [index, id] of liveNotes.entries()) {
     await page.waitForURL(new RegExp(`#/board/${id}$`))
-    assert.match(await page.locator('.dossier-detail-meta').textContent(), /Aggiornata/)
-    assert.equal(await page.locator('.dossier-text-section.is-highlighted').count(), id === 'draghi-antichi' ? 3 : ['mangiasterco', 'altus-indizi-aurei'].includes(id) ? 2 : 1)
+    assert.match(await page.locator('.dossier-detail-meta').textContent(), id === 'monte-gelmir' ? /Nuova/ : /Aggiornata/)
+    assert.equal(await page.locator('.dossier-text-section.is-highlighted').count(), id === 'monte-gelmir' ? 0 : id === 'draghi-antichi' ? 3 : id === 'mangiasterco' ? 2 : 1)
+    if (id === 'spiriti') assert.match(await page.locator('.dossier-detail').textContent(), /Oleg.*Morgott.*Gideon/is)
+    if (id === 'monte-gelmir') {
+      assert.match(await page.locator('.dossier-detail').textContent(), /soldati.*capitale.*marionetta.*Villa Vulcano/is)
+      await page.locator('.dossier-detail-scroll > .dossier-image-open img').evaluate(image => image.decode())
+    }
     if (index < liveNotes.length - 1) await page.getByRole('button', { name: 'Appunto successivo', exact: true }).click()
   }
   await page.getByRole('button', { name: 'Esci dalla lettura live', exact: true }).click()
@@ -408,9 +413,9 @@ try {
   await page.evaluate(() => localStorage.removeItem('elden-rhapsody:board-positions-v8'))
   await page.evaluate(() => localStorage.removeItem('elden-rhapsody:board-positions-v7'))
   await page.getByRole('button', { name: 'Lavagna completa', exact: true }).click()
-  assert.equal(await page.locator('.concept-card').count(), 133)
+  assert.equal(await page.locator('.concept-card').count(), 134)
   assert.equal(await page.evaluate(() => localStorage.getItem('elden-rhapsody:board-positions-v6')), oldPositions)
-  await page.waitForFunction(() => Object.keys(JSON.parse(localStorage.getItem('elden-rhapsody:board-positions-v21') || '{}')).length === 133)
+  await page.waitForFunction(() => Object.keys(JSON.parse(localStorage.getItem('elden-rhapsody:board-positions-v21') || '{}')).length === 134)
   const v10Positions = '{"elden-ring":{"x":22,"y":4.8},"godrick-innestato":{"x":40,"y":18}}'
   await page.evaluate(value => {
     localStorage.setItem('elden-rhapsody:board-positions-v10', value)
@@ -459,7 +464,7 @@ try {
   await page.getByRole('button', { name: 'Torna al fascicolo', exact: true }).click()
   await page.waitForURL(/#\/board$/)
   assert.deepEqual(errors, [])
-  console.log('Dossiers passed: 133 cards, 18 unread, overlap repair, dragging, keyboard, zoom, links, history, search, mobile and legacy migration.')
+  console.log('Dossiers passed: 134 cards, 20 unread, overlap repair, dragging, keyboard, zoom, links, history, search, mobile and legacy migration.')
 } finally {
   await browser.close()
 }
