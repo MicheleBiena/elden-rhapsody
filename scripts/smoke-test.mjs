@@ -266,8 +266,8 @@ assert.match(await page.locator('.board-legend').textContent(), /Evento\s*4/)
 assert.match(await page.locator('.board-legend').textContent(), /Tema\s*32/)
 assert.match(await page.locator('.board-legend').textContent(), /Personaggio\s*64/)
 assert.match(await page.locator('.board-legend').textContent(), /Luogo\s*19/)
-assert.equal(await page.locator('.concept-card.is-read').count(), 124)
-assert.equal(await page.locator('.concept-card.is-unread').count(), 9)
+assert.equal(await page.locator('.concept-card.is-read').count(), 115)
+assert.equal(await page.locator('.concept-card.is-unread').count(), 18)
 assert.equal(
   await page
     .locator('.concept-card.is-read')
@@ -309,14 +309,14 @@ assert.match(
 )
 assert.match(
   (await page
-    .locator('.concept-card.is-read')
+    .locator('.concept-card.is-unread')
     .filter({ has: page.getByRole('heading', { name: 'Astel e la bestia meteoritica', exact: true }) })
     .textContent()) || '',
   /cranio umano/i,
 )
 assert.match(
   (await page
-    .locator('.concept-card.is-read')
+    .locator('.concept-card.is-unread')
     .filter({ has: page.getByRole('heading', { name: 'Ordine Aureo', exact: true }) })
     .textContent()) || '',
   /Goldmask.*male assoluto/i,
@@ -347,20 +347,20 @@ assert.match(
   /eroi.*comunione draconica/is,
 )
 assert.match(await page.locator('.board-live-note').textContent(), /133 appunti.*253 fili/is)
-assert.match(await page.locator('.board-legend').textContent(), /Da leggere\s*9/)
+assert.match(await page.locator('.board-legend').textContent(), /Da leggere\s*18/)
 
 await page.getByRole('button', { name: 'Apri la prima novità' }).click()
 await page.locator('.concept-dialog[open]').waitFor()
-assert.equal(await page.locator('#concept-dialog-title').textContent(), 'Assassine dei Neri Coltelli')
+assert.equal(await page.locator('#concept-dialog-title').textContent(), 'Regina Marika l’Eterna')
 assert.equal(await page.locator('.concept-text-section.is-highlighted').count(), 1)
 await page.locator('.dialog-close').click()
 await page.locator('.concept-card').filter({ has: page.getByRole('heading', { name: 'Regina Marika l’Eterna', exact: true }) }).locator('.card-action').click()
 await page.locator('.concept-dialog[open]').waitFor()
 assert.equal(await page.locator('#concept-dialog-title').textContent(), 'Regina Marika l’Eterna')
-assert.match(await page.locator('.dialog-content').textContent(), /Già letto in live/)
+assert.match(await page.locator('.dialog-content').textContent(), /Da leggere in live/)
 assert.match(await page.locator('.dialog-content').textContent(), /Tornate nell’Interregno/i)
 assert.equal(await page.locator('.live-update-highlight').count(), 0)
-assert.equal(await page.locator('.concept-text-section.is-highlighted').count(), 0)
+assert.equal(await page.locator('.concept-text-section.is-highlighted').count(), 1)
 await page.locator('.dialog-close').click()
 await page.waitForURL(/#\/board$/)
 

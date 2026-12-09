@@ -1027,13 +1027,13 @@ export const quests: QuestEntry[] = [
     id: "patches",
     title: "Con amici come questi",
     npc: "Patches",
-    region: "Sepolcride",
+    region: "Sepolcride e Monte Gelmir",
     status: "in-corso",
-    summary:
-      "Patches si è arreso dopo averci aggredito, ha aperto il suo emporio e ci ha poi ingannati con un forziere che ci ha teletrasportati a Tetrobosco.",
+    updateKind: "aggiornata",
+    summary: "Sul Monte Gelmir Patches ci inganna ancora, poi ci avverte di stare lontani da Villa Vulcano.",
     lastSeen: {
-      location: "Grotta di Acquafosca",
-      note: "Siamo tornati a parlargli dopo essere sfuggiti alla trappola di trasferimento.",
+      location: "Monte Gelmir",
+      note: "Torniamo da Patches dopo il calcio nel burrone e ascoltiamo il suo avvertimento.",
     },
     steps: [
       {
@@ -1052,6 +1052,7 @@ export const quests: QuestEntry[] = [
         title: "Ritorno alla grotta",
         text: "Torniamo da Patches dopo la trappola. Si mostra sorpreso di vederci vivi e tratta l’inganno come una lezione, poi riprende i suoi affari.",
       },
+      { title: "Le pietre arcobaleno", text: "Sul Monte Gelmir seguiamo le pietre arcobaleno: Patches ci tira un calcio e ci fa cadere nel burrone. Torniamo da lui; si scusa, ci insegna il gesto «Calmati» e sostiene che a Villa Vulcano i Senzaluce vengano cacciati come animali." },
     ],
     portrait: {
       imageUrl: "./concepts/patches.png",
@@ -1408,11 +1409,10 @@ export const quests: QuestEntry[] = [
   },
   {
     id: "cogito-ergo-sum", title: "Cogito ergo sum", npc: "Maschera d’Oro", region: "Altopiano di Altus", status: "in-corso", updateKind: "aggiornata",
-    summary: "Incontriamo il nobile Maschera d’Oro sul ponte crollato: indica verso la capitale.",
-    lastSeen: { location: "Ponte crollato, Altopiano di Altus", note: "Maschera d’Oro indica verso la capitale senza parlare." },
-    steps: [{ title: "Il nobile sul ponte", text: "Incontriamo Maschera d’Oro sul ponte crollato di Altus. Indica in direzione della capitale." }],
-    nextStep: { text: "Provare a seguire la direzione indicata verso la capitale.", hypothetical: true },
-    trainerAdvice: "Trovare Corhyn vicino a dove stava la mappa di Altus.",
+    summary: "Abbiamo indicato a Corhyn dove trovare Maschera d’Oro; ora il chierico studia al suo fianco sul ponte di Altus.",
+    lastSeen: { location: "Ponte crollato, Altopiano di Altus", note: "Corhyn ha raggiunto Maschera d’Oro e ne annota i movimenti delle dita." },
+    steps: [{ title: "Il nobile sul ponte", text: "Incontriamo Maschera d’Oro sul ponte crollato di Altus. Indica in direzione della capitale." }, { title: "Corhyn ritrova il maestro", text: "Incontriamo Corhyn vicino alla mappa di Altus e gli indichiamo dove si trova Maschera d’Oro. Ritroviamo poi il chierico sul ponte al fianco del maestro, intento a registrare i movimenti delle sue dita." }],
+    trainerAdvice: "Dentro la Capitale.",
     portrait: { imageUrl: "https://static.wikia.nocookie.net/eldenring/images/0/07/ER_NPC_Closeup_Goldmask.png/revision/latest?cb=20230712224626", imageAlt: "Il nobile Maschera d’Oro" },
     linkedConceptIds: ["goldmask", "corhyn", "leyndell"],
   },

@@ -255,6 +255,7 @@ const conceptArchive: LoreConcept[] = [
     imageUrl: './concepts/regina-marika.webp',
     imageAlt: 'La Regina Marika l’Eterna sospesa davanti a un arco scuro',
     textSections: [
+      { title: 'Il Favore dell’Albero Madre', text: 'Il talismano Favore dell’Albero Madre raffigura una benedizione speciale: si racconta che, all’inizio dell’Età dell’Albero Madre, fosse Marika stessa a conferirla personalmente.', highlighted: true },
       {
         title: 'Chiesa del Pellegrinaggio · il richiamo',
         language: 'it',
@@ -1025,6 +1026,7 @@ const conceptArchive: LoreConcept[] = [
     summary:
       'Spiriti di eroi che, secondo le descrizioni raccolte, non ritornano all’Albero Madre.',
     body: 'Le ceneri descrivono gli spiriti evocabili come eroi che non ritornano all’Albero Madre. La formulazione fa nascere una domanda: il ritorno all’albero potrebbe essere il destino normale dei morti, mentre questi spiriti ne restano esclusi.',
+    textSections: [{ title: 'Oleg, cavaliere esiliato', text: 'Le ceneri trovate nella Tomba dell’eroe degli Acriti chiamano Oleg una delle due Ali della Tempesta. Dopo l’esilio attirò l’attenzione del Lord benedetto dalla Grazia; il testo annotato non ne specifica l’identità.', highlighted: true }],
     imageUrl: './concepts/spiriti.jpg',
     imageAlt: 'Tre figure spettrali rappresentano differenti evocazioni spirituali',
     evidence: ['Le descrizioni affermano che questi eroi non ritornano all’Albero Madre.'],
@@ -1487,7 +1489,8 @@ const conceptArchive: LoreConcept[] = [
     state: 'osservato',
     liveReadStatus: 'da-leggere',
     summary: 'Fedele delle Due Dita che insegna incantamenti e studia i segreti dell’Ordine Aureo.',
-    body: 'Corhyn si presenta come chierico e insegnante di incantamenti: poteri concessi dalle Due Dita. Alla Tavola Rotonda continua inoltre a esplorare i segreti dell’Ordine Aureo.',
+    body: 'Corhyn si presenta come chierico e insegnante di incantamenti: poteri concessi dalle Due Dita. Lasciata la Tavola Rotonda per esplorare i segreti dell’Ordine Aureo, raggiunge Maschera d’Oro sul ponte di Altus.',
+    textSections: [{ title: 'Al fianco di Maschera d’Oro', text: 'Corhyn riconosce di sapere ancora poco dell’Ordine e trova la propria vocazione nell’annotare i movimenti delle dita del maestro, pur senza comprenderli. Per aiutarlo accetta persino libri di preghiere che considera eretici, disposto a mettere alla prova la propria fede.', highlighted: true }],
     imageUrl: './concepts/corhyn.png',
     imageAlt: 'Fratello Corhyn con veste e collare di legno alla Tavola Rotonda',
     evidence: ['È fedele alle Due Dita.', 'Insegna incantamenti.', 'Studia i segreti dell’Ordine Aureo.'],
@@ -1536,6 +1539,7 @@ const conceptArchive: LoreConcept[] = [
     liveReadStatus: 'da-leggere',
     summary: 'Dottrina legata alle Due Dita, ma non riducibile al fanatismo dei suoi cacciatori: persino Goldmask ne contesta la ricerca di un “male assoluto”.',
     body: 'Corhyn lega l’Ordine Aureo agli insegnamenti delle Due Dita, ma Cura dell’Ordine ne mostra una frattura interna. Goldmask lamenta che i cacciatori di Coloro che vivono nella morte abbiano trasformato studio e sapienza in fanatismo, inventandosi un male assoluto da combattere. La descrizione lascia aperta una domanda decisiva: quell’odio appartiene davvero ai fondamenti dell’Ordine, oppure è una deformazione dei suoi seguaci?',
+    textSections: [{ title: 'Fede, intelletto e ricerca', text: 'Il Sigillo dell’Ordine Aureo definisce il fondamentalismo una forma di studio e potenzia incantesimi che dipendono sia dalla fede sia dall’intelligenza. L’Arco a puleggia, opera probabilmente di un genio formatosi nel fondamentalismo, richiede conoscenze matematiche e meccaniche avanzate. Questo intreccio di fede e sapere richiama la ricerca di completezza di Radagon, a capo dell’Ordine, descritta dalla sua Icona: il collegamento è un’interpretazione.', highlighted: true }],
     imageUrl: './concepts/ordine-aureo.jpg',
     imageAlt: 'Un simbolo dorato formato da cerchi e linee intrecciate associato all’Ordine Aureo',
     imagePosition: '50% 42%',
@@ -1746,7 +1750,8 @@ const conceptArchive: LoreConcept[] = [
     imageUrl: './concepts/astel.png',
     imageAlt: 'Creatura meteoritica con corpo da insetto, cranio umano e un occhio luminoso stellato',
     imagePosition: '50% 30%',
-    gallery: [{ imageUrl: './concepts/bestia-meteoritica.png', imageAlt: 'La creatura dal cranio umano già annotata', caption: 'La bestia meteoritica annotata in precedenza' }, { imageUrl: './concepts/ricordo-astel.png', imageAlt: 'Ricordo di Astel inciso nell’Albero Madre', caption: 'Ricordo di Astel · la stella che sottrasse il cielo' }],
+    gallery: [{ imageUrl: './concepts/bestia-meteoritica.png', imageAlt: 'La creatura dal cranio umano già annotata', caption: 'La bestia meteoritica annotata in precedenza' }, { imageUrl: './concepts/ricordo-astel.png', imageAlt: 'Ricordo di Astel inciso nell’Albero Madre', caption: 'Ricordo di Astel · la stella che sottrasse il cielo' }, { imageUrl: './concepts/belva-gelmir.webp', imageAlt: 'Belva meteoritica incontrata in un cratere', caption: 'La belva meteoritica nel cratere' }, { imageUrl: './concepts/teoria-stelle.webp', imageAlt: 'Analisi dei giocatori che confronta le forme meteoritiche', caption: 'Analisi dei giocatori · ipotesi sulle forme e sulla loro evoluzione' }],
+    textSections: [{ title: 'Una possibile metamorfosi', text: 'Nel cratere di un meteorite incontriamo una belva meteoritica. La sua somiglianza con le stelle deformi sospese e con Astel suggerisce una possibile evoluzione simile a quella degli insetti: belva, stella deforme e infine Astel. L’immagine di confronto è un’analisi dei giocatori; la sequenza e il rapporto fra le creature restano ipotesi da verificare.', highlighted: true }],
     evidence: ['Ha proporzioni e mandibole da insetto gigante.', 'Il volto ricorda un cranio umano.', 'Un occhio dai colori stellati occupa il centro del cranio.'],
     questions: ['Quale Città Eterna distrusse Astel?', 'Che rapporto c’è fra Astel e la creatura annotata in precedenza?', 'Il suo occhio è legato al cielo stellato sotterraneo?'],
     tags: ['Astel', 'Naturalborn of the Void', 'Città Eterna', 'bestia meteoritica', 'insetto', 'cranio umano', 'occhio stellato', 'Ainsel'],
@@ -1966,10 +1971,11 @@ const conceptArchive: LoreConcept[] = [
     category: 'Personaggio', state: 'osservato', liveReadStatus: 'da-leggere',
     summary: 'Bandito dalla lingua sciolta che alterna resa, commercio e inganni con estrema naturalezza.',
     body: 'Patches è un uomo calvo dal volto segnato, armato di lancia e grande scudo. Si presenta inizialmente come bandito, ma sa arrendersi quando lo scontro volge al peggio e trasformarsi subito dopo in mercante. La cordialità del suo emporio non lo rende affidabile: tratta i propri inganni come lezioni impartite agli altri e torna agli affari senza particolare rimorso.',
+    textSections: [{ title: 'Il calcio sul Monte Gelmir', text: 'Patches attira Red con pietre arcobaleno e la getta in un burrone con un calcio. Quando torna da lui, si scusa e sostiene di volerla mettere in guardia: dice che a Villa Vulcano i brutali cacciano i Senzaluce come animali. Le insegna il gesto «Calmati».', highlighted: true }],
     imageUrl: './concepts/patches.png', imageAlt: 'Primo piano di Patches, uomo calvo dal volto segnato', imagePosition: '50% 32%',
     externalLinks: [{ label: 'Scheda wiki di Patches', url: 'https://eldenring.wiki.fextralife.com/Patches' }],
     evidence: ['Combatte con lancia e scudo.', 'Si arrende e apre un emporio.', 'Usa un forziere come trappola di trasferimento.'],
-    questions: ['Perché alterna aggressioni e commercio?', 'Dove si sposterà dopo la Grotta di Acquafosca?'],
+    questions: ['Perché alterna aggressioni e commercio?', 'Il suo avvertimento su Villa Vulcano è attendibile?'],
     tags: ['Patches', 'mercante', 'bandito', 'inganno', 'forziere-trappola'], position: { x: 90, y: 87 },
   },
   {
@@ -2051,7 +2057,7 @@ const conceptArchive: LoreConcept[] = [
     category: 'Tema', state: 'osservato', liveReadStatus: 'da-leggere',
     summary: 'I draghi moderni discendono da antichi progenitori corazzati di pietra e possono essere permeati da elementi come la scintipietra.',
     body: 'I draghi moderni discendono da progenitori corazzati di scaglie di pietra, divenute ora capaci di ferirli mortalmente. Il drago a quattro ali di Leyndell potrebbe appartenere alla stirpe antica. Smarag, drago moderno ricoperto di scintipietra e capace di soffiare fiamme magiche, dimostra che la stirpe può essere permeata da elementi differenti.',
-    textSections: [{ title: 'Godwyn, Fortissax e Kristoff', text: 'Un cimitero di spade ad Altus ricorda la mattanza dei draghi antichi: Godwyn l’Aureo lottò fino all’ultimo e la sua impresa gli valse l’amicizia del temuto Fortissax. Le ceneri di Kristoff descrivono il cavaliere di Leyndell come devoto agli antichi draghi, capaci di colpire con i fulmini. Dopo la Prima Difesa di Leyndell, la cattura di Godefroy l’Innestato gli valse l’onore della sepoltura nell’Albero Madre. L’amicizia potrebbe essere legata alla nascita del culto dei draghi, ma la lapide non lo conferma.', highlighted: true }, { title: 'Le sentinelle draconiche', text: 'Le armi delle sentinelle draconiche sono composte di scaglie, ossa e denti dei draghi antichi. La loro descrizione conferma che il fulmine dei draghi antichi è particolarmente efficace contro i draghi moderni.', highlighted: true }],
+    textSections: [{ title: 'Godwyn, Fortissax e Kristoff', text: 'Un cimitero di spade ad Altus ricorda la mattanza dei draghi antichi: Godwyn l’Aureo lottò fino all’ultimo e la sua impresa gli valse l’amicizia del temuto Fortissax. Le ceneri di Kristoff descrivono il cavaliere di Leyndell come devoto agli antichi draghi, capaci di colpire con i fulmini. Dopo la Prima Difesa di Leyndell, la cattura di Godefroy l’Innestato gli valse l’onore della sepoltura nell’Albero Madre. L’amicizia potrebbe essere legata alla nascita del culto dei draghi, ma la lapide non lo conferma.', highlighted: true }, { title: 'Le sentinelle draconiche', text: 'Le armi delle sentinelle draconiche sono composte di scaglie, ossa e denti dei draghi antichi. La loro descrizione conferma che il fulmine dei draghi antichi è particolarmente efficace contro i draghi moderni.', highlighted: true }, { title: 'Sigillo della comunione draconica', text: 'Il sigillo trovato nella Tomba dell’eroe degli Acriti potenzia gli incantesimi della comunione e usa anche l’Arcano. La descrizione dice che il cuore sacrificato e divorato concede potere: questa pratica è così primordiale che il termine «incantesimo» sarebbe improprio.', highlighted: true }],
     imageUrl: './concepts/drago-smarag.png', imageAlt: 'Smarag, drago a due ali ricoperto di scintipietra, soffia una fiamma magica azzurra', imagePosition: '50% 40%',
     gallery: [{ imageUrl: './concepts/grasso-antidrago.png', imageAlt: 'Grasso solidificato preparato con una miscela di pietra ghiaiosa', caption: 'Grasso antidrago · le scaglie perdute feriscono i discendenti' }],
     evidence: ['I draghi moderni discendono dai draghi antichi.', 'Nel passaggio fra le stirpi hanno perduto le scaglie di pietra.', 'Smarag è un drago moderno infuso di scintipietra.', 'Smarag soffia fiamme magiche.'],
@@ -2135,7 +2141,8 @@ const conceptArchive: LoreConcept[] = [
     state: 'da-verificare',
     liveReadStatus: 'da-leggere',
     summary: 'Creature umanoidi coperte di corna, molte delle quali mozzate, vestite di stracci ma ornate d’oro.',
-    body: '“Incubi di Red” è il nome provvisorio dato a queste creature. Le corna crescono su molte parti del corpo e sembrano essere state recise intenzionalmente. Indossano vesti povere, simili a stracci da schiavi, ma conservano ornamenti dorati. Per ora questi dettagli sono osservazioni visive: non conosciamo il loro nome, la loro condizione né chi abbia tagliato le corna.',
+    body: '“Incubi di Red” è il nome provvisorio dato a queste creature. Le corna crescono su molte parti del corpo e sembrano essere state recise intenzionalmente. Indossano vesti povere, simili a stracci da schiavi, ma conservano ornamenti dorati.',
+    textSections: [{ title: 'Le corna dei Presagi', text: 'La Grande Mannaia degli Ammazzapresagi è composta da corna di Presagio amputate: conferma che i Presagi hanno corna. Gli Incubi di Red mostrano corna mozzate simili, un forte indizio della loro possibile identità; la descrizione dell’arma da sola non identifica quelle creature né chi abbia tagliato le loro corna.', highlighted: true }],
     imageUrl: './concepts/incubi-di-red.jpg',
     imageAlt: 'Creatura umanoide massiccia con corna mozzate, stracci e ornamenti dorati',
     imagePosition: '50% 25%',
@@ -2259,7 +2266,7 @@ const conceptArchive: LoreConcept[] = [
     category: 'Personaggio', state: 'osservato', liveReadStatus: 'da-leggere',
     summary: 'Campione dai capelli rossi, padre di Ranni, Radahn e Rykard con Rennala; in seguito divenne secondo marito di Marika e secondo Elden Lord.',
     body: 'Campione dai capelli rossi, combatté Rennala e poi la sposò; da loro nacquero Ranni, Radahn e Rykard. Al matrimonio ordinò ai precettori magici cariani di coprirsi la bocca con una maschera cucita da filo d’oro, imponendo segretezza assoluta sui loro affari. Dopo l’esilio di Godfrey lasciò Caria, divenne consorte di Marika e secondo Elden Lord. L’Icona di Radagon conferma il volto e soprattutto i capelli rossi; racconta inoltre la sua aspirazione alla completezza, perseguita studiando stregonerie con Rennala e incantesimi con Marika. Il Sigillo di Radagon conserva invece il reticolo già confrontato con la statua maschile osservata in chiesa.',
-    textSections: [{ title: 'Combattimenti rituali', text: 'Il Talismano della spada rituale racconta che i combattimenti in onore dell’Albero Madre erano già scomparsi all’epoca del re consorte Radagon; le arene sopravvivono in ogni terra.' }],
+    textSections: [{ title: 'Combattimenti rituali', text: 'Il Talismano della spada rituale racconta che i combattimenti in onore dell’Albero Madre erano già scomparsi all’epoca del re consorte Radagon; le arene sopravvivono in ogni terra.' }, { title: 'Fondamentalismo e completezza', text: 'Il Sigillo dell’Ordine Aureo usa fede e intelligenza per gli incantesimi fondamentalisti, mentre l’Arco a puleggia collega quella scuola a matematica e meccanica. Questa unione di studio e fede richiama la completezza cercata da Radagon secondo la sua Icona: il nesso resta una lettura degli indizi.', highlighted: true }],
     imageUrl: './concepts/statua-chiesa-maschile.webp',
     imageAlt: 'Statua maschile osservata in una chiesa e attribuita forse a Radagon o Godfrey',
     gallery: [
@@ -2648,6 +2655,10 @@ const conceptArchive: LoreConcept[] = [
     summary: 'Un presagio sul ponte e due oggetti raccontano la protezione dell’Albero Madre e i conflitti del passato.',
     imageUrl: './concepts/altus-panorama.webp', imageAlt: 'Panorama dorato dell’Altopiano di Altus',
     body: 'La leggidita sul ponte crollato parla di rovine d’oro a est e del sacrilegio del serpente a ovest, attribuendo il dolore che attende a una maledizione di Marika. A est si trova la capitale, a ovest il Monte Gelmir: il nesso è una pista da verificare. La Spada aurea del troll fu data ai giganti minori che combatterono per l’Albero Madre nella guerra contro i Giganti; ora essi hanno perso la ragione e le lame hanno perso la doratura. Il Talismano Granscudo racconta che i cavalieri di Leyndell imitavano le Sentinelle dell’Albero e ponevano lo scudo prima della spada per proteggere ciò che lo merita.',
+    textSections: [
+      { title: 'I profumieri della capitale', text: 'Un tempo i profumieri di Leyndell erano speziali rispettati, considerati benedetti. Durante la Disgregazione furono arruolati e sostituirono gli aromi curativi con veleni ed esplosivi. L’arte, prima gelosamente custodita nella capitale, si diffuse nell’Interregno: le bottiglie da profumo sono necessarie per fabbricare i loro preparati.', highlighted: true },
+      { title: 'La guerra sul Monte Gelmir', text: 'Sul Monte Gelmir osserviamo soldati della capitale combattere contro soldati marionetta, vergini di ferro dei torturatori e altri meccanismi provenienti dal monte. Per ora non abbiamo visto un vero esercito di soldati difendere il monte; un legame con la difesa di Villa Vulcano resta un’ipotesi.', highlighted: true },
+    ],
     evidence: ['La leggidita nomina rovine d’oro, un serpente e la maledizione di Marika.', 'Giganti minori combatterono per l’Albero Madre.', 'I cavalieri di Leyndell prendevano a modello le Sentinelle.'], questions: ['Il serpente indica qualcosa sul Monte Gelmir?', 'Che cosa significa la maledizione?'], tags: ['Altus', 'leggidita', 'Leyndell', 'Gelmir', 'serpente', 'giganti', 'Sentinelle'], position: { x: 10, y: 93 },
   },
 ]
@@ -2655,10 +2666,12 @@ const conceptArchive: LoreConcept[] = [
 const currentEpisodeConceptIds = new Set<string>([
   'assassine-neri-coltelli', 'albero-madre', 'godrick-innestato', 'mangiasterco', 'draghi-antichi', 'morbo-mortale',
   'grazia', 'melina', 'sellia',
+  'regina-marika', 'spiriti', 'corhyn', 'ordine-aureo', 'bestia-meteoritica', 'patches', 'incubi-di-red', 'radagon', 'altus-indizi-aurei',
 ])
 const currentEpisodeUpdatedConceptIds = new Set<string>([
   'assassine-neri-coltelli', 'albero-madre', 'godrick-innestato', 'mangiasterco', 'draghi-antichi', 'morbo-mortale',
   'grazia', 'melina', 'sellia',
+  'regina-marika', 'spiriti', 'corhyn', 'ordine-aureo', 'bestia-meteoritica', 'patches', 'incubi-di-red', 'radagon', 'altus-indizi-aurei',
 ])
 
 export const concepts: LoreConcept[] = conceptArchive.map((concept) => ({
