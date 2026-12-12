@@ -214,7 +214,7 @@ try {
   await page.locator('[data-quest-id="recusants"]').click()
   await page.getByRole('heading', { name: 'Recusants', exact: true }).waitFor()
   assert.match(await page.locator('.quest-history').textContent(), /Tanith.*primo incarico.*galleria segreta.*spirito.*serpente/is)
-  assert.match(await page.locator('.quest-next-step').textContent(), /camera del lord.*lancia/i)
+  assert.match(await page.locator('.quest-next-step').textContent(), /Completare altri incarichi/i)
   await page.getByRole('button', { name: 'Chiuse', exact: true }).click()
   assert.equal(await page.locator('.quest-index-link').count(), 7)
   assert.equal(await page.locator('[data-quest-id="blaidd"]').count(), 1)

@@ -1440,7 +1440,7 @@ export const quests: QuestEntry[] = [
       { title: "Oltre le pareti", text: "Scopriamo una galleria segreta che sembra condurre nelle zone proibite della villa. Rya ci parla di rumori di respiro o di scaglie oltre i muri." },
       { title: "La supplica dello spirito", text: "Uno spirito nel corridoio ci chiede di uccidere il grande serpente che ha divorato il pretore Rykard. Dice di aver lasciato una lancia ammazza-serpenti nella camera del lord e vuole risparmiare ulteriore disonore alle ambizioni di Rykard." },
     ],
-    nextStep: { text: "Proseguire l’esplorazione di Villa Vulcano e cercare la camera del lord e la lancia indicata dallo spirito.", hypothetical: false },
+    nextStep: { text: "Completare altri incarichi.", hypothetical: false },
     portrait: { imageUrl: "./concepts/tanith.webp", imageAlt: "Lady Tanith nella sala di Villa Vulcano" },
     linkedConceptIds: ["monte-gelmir", "tanith", "rykard", "bernahl", "rya", "diallos"],
   },
