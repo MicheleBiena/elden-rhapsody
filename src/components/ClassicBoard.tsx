@@ -28,7 +28,6 @@ import { ConceptImage } from './ConceptImage'
 import { HighlightedText } from './HighlightedText'
 import { ImageLightbox } from './ImageLightbox'
 import { KeywordText } from './KeywordText'
-import { UrgentReminder } from './UrgentReminder'
 
 const legacyBoardHeight = 3600
 const previousBoardHeight = 4400
@@ -48,7 +47,7 @@ const currentBoardCanvasHeight = 25000
 const previousLiveBoardCanvasHeight = 27000
 const boardHeight = 29000
 const latestLiveLayoutConceptIds = new Set([
-  'altus-indizi-aurei', 'dominula', 'apostolo-sacriderma', 'monte-gelmir',
+  'altus-indizi-aurei', 'dominula', 'apostolo-sacriderma', 'monte-gelmir', 'tanith', 'rykard', 'bernahl',
   'albinauri',
   'festival-radahn',
   'jerren',
@@ -613,6 +612,9 @@ const boardConceptOrder = [
   'dominula',
   'apostolo-sacriderma',
   'monte-gelmir',
+  'tanith',
+  'rykard',
+  'bernahl',
 ] as const
 
 const orderedConcepts = boardConceptOrder
@@ -911,7 +913,6 @@ export function ClassicBoard({
         </aside>
       </header>
 
-      <UrgentReminder />
 
       <div className="board-toolbar board-toolbar--focused" aria-label="Strumenti della lavagna">
         <div className="board-origin-note">

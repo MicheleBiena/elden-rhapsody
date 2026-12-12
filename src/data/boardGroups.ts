@@ -16,7 +16,7 @@ export const boardGroups = [
   { id: 'grantempesta', label: 'Grantempesta', conceptIds: ['margit', 'rogier', 'antica-grantempesta', 'progenie-innestata', 'nepheli-loux', 'serosh'] },
   { id: 'altus', label: 'Altopiano di Altus', conceptIds: ['altus-indizi-aurei', 'dominula', 'apostolo-sacriderma'] },
   { id: 'farum-azula', label: 'Farum Azula', conceptIds: ['farum-azula-in-frantumi'] },
-  { id: 'monte-gelmir', label: 'Monte Gelmir e Villa Vulcano', conceptIds: ['monte-gelmir'] },
+  { id: 'monte-gelmir', label: 'Monte Gelmir e Villa Vulcano', conceptIds: ['monte-gelmir', 'tanith', 'rykard', 'bernahl'] },
 ]
 
 // Newly added concepts remain reachable even before receiving a curated group.

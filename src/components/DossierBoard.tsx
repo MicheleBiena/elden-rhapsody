@@ -11,7 +11,6 @@ import { ConceptImage } from './ConceptImage'
 import { HighlightedText } from './HighlightedText'
 import { ImageLightbox } from './ImageLightbox'
 import { KeywordText } from './KeywordText'
-import { UrgentReminder } from './UrgentReminder'
 
 const sceneWidth = 880
 const cardHeight = 262
@@ -220,7 +219,6 @@ export function DossierBoard({ activeConceptId, onOpenConcept, onCloseConcept, q
         <button className="dossier-primary" type="button" disabled={!unreadConcepts.length} onClick={() => openConcept(unreadConcepts[0].id, true)}><BookOpen aria-hidden="true" />{unreadConcepts.length} da leggere <ArrowRight aria-hidden="true" /></button>
       </header>
 
-      <UrgentReminder />
       <div className="dossier-workspace">
         <nav className="dossier-rail" ref={railRef} aria-label="Fascicoli tematici">
           <p className="dossier-eyebrow">Archivio <span>{concepts.length}</span></p>

@@ -34,7 +34,7 @@ Gli approfondimenti editoriali esterni alla live sono riconoscibili dal tag
 **Approfondimento di Trainer**. Restano separati dalle osservazioni confermate e
 non anticipano la soluzione del mistero proposto.
 
-Il giro di lettura conserva 19 schede aggiornate, il nuovo fascicolo su Monte Gelmir e gli aggiornamenti del Questbook ancora da leggere. Un promemoria urgente ricorda di consegnare a Gurranq le radici mortali. Le note mantengono una separazione netta:
+Il nuovo giro di lettura raccoglie gli sviluppi su Gurranq e Villa Vulcano, con i fascicoli di Tanith, Rykard e Bernahl. Le radici già trovate sono state consegnate; la ricerca delle altre resta nel Questbook. Le note mantengono una separazione netta:
 identità, lore e ipotesi sulla lavagna;
 azioni compiute, posizioni e prossimi passi nel Questbook. Quando un fatto è già
 spiegato altrove, il testo rimanda alla scheda dedicata.
@@ -186,6 +186,7 @@ nelle schede del sito.
 
 La scheda di Astel include l’immagine della [belva meteoritica](https://i.ytimg.com/vi/kxb6Yw8JKr8/maxresdefault.jpg) e un’[analisi dei giocatori sulle forme meteoritiche](https://i.redd.it/thq87lqbaxn81.png), entrambe fornite per la run.
 L’immagine del Monte Gelmir proviene dalla [fonte indicata per la run](https://static.wikia.nocookie.net/eldenring/images/a/a8/ER_Mt_Gelmir.png/revision/latest?cb=20230717135942).
+Il ritratto di Tanith proviene dalla [fonte indicata per la run](https://image.thenerdstash.com/2022/05/elden-ring-throne-of-volcano-manor-main-min-e1652246309719.jpg).
 
 Il dizionario degli identificativi usato dal Build Lab è generato dai dati di
 [ClayAmore/ER-Save-Editor](https://github.com/ClayAmore/ER-Save-Editor), distribuiti

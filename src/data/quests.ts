@@ -9,7 +9,6 @@ export const quests: QuestEntry[] = [
     npc: "Melina",
     region: "Sepolcride, Liurnia, Altus e Leyndell",
     status: "conclusa",
-    updateKind: "aggiornata",
     summary: "A Leyndell l’accordo con Melina è compiuto. Lei parte per cercare le proprie origini e ci lascia la capacità di crescere e di evocare Torrente.",
 
     lastSeen: { location: "Leyndell, capitale reale", note: "Melina si separa da Red dopo l’arrivo nella capitale." },
@@ -315,13 +314,14 @@ export const quests: QuestEntry[] = [
     npc: "Alexander Iron Fist",
     region: "Sepolcride, Caelid e Liurnia",
     status: "in-corso",
+    updateKind: "aggiornata",
     summary:
-      "Liberato con i vasi d’olio sopra Vasburgo, Alexander parte verso il monte infuocato a nord per riforgiare il proprio corpo.",
+      "Un messaggio di Alexander vicino a Villa Vulcano guarda verso la lava più in basso: il vaso deve cercare ancora.",
     lastSeen: {
       location: "Sopra Vasburgo, Liurnia",
       note: "Si congeda dopo essere stato liberato con l’olio.",
     },
-    destination: { location: "Monte infuocato a nord" },
+    destination: { location: "Monte Gelmir, nella zona di lava sotto Villa Vulcano", note: "Il messaggio di Alexander guarda verso la lava; non lo abbiamo ancora incontrato qui." },
     steps: [
       {
         title: "Verso Castello Mantorosso",
@@ -343,9 +343,10 @@ export const quests: QuestEntry[] = [
         title: "L’olio e il monte infuocato",
         text: "Lo liberiamo con i vasi d’olio. Si era incastrato mentre si avvicinava al ciglio per guardare la sua casa, dove ha giurato di non tornare. Ringrazia Red e parte per rafforzare il vaso nel fuoco.",
       },
+      { title: "Un messaggio presso Villa Vulcano", text: "Vicino a Villa Vulcano troviamo un messaggio di Alexander rivolto verso il basso, dove c’è altra lava: dice che deve cercare ancora. Non lo incontriamo di persona." },
     ],
     nextStep: {
-      text: "Cercare Alexander al monte infuocato a nord.",
+      text: "Cercare Alexander nella zona di lava più in basso rispetto a Villa Vulcano.",
       hypothetical: false,
     },
     portrait: {
@@ -827,7 +828,7 @@ export const quests: QuestEntry[] = [
     status: "in-corso",
     updateKind: "aggiornata",
     summary:
-      "Le radici mortali comparvero dopo la Notte dei Neri Coltelli e precedettero i non morti. Gurranq vuole consumarle; Red ipotizza che consegnargliele tutte possa fermare la piaga.",
+      "Abbiamo consegnato altre radici mortali a Gurranq. La sua fame lo ha reso aggressivo; calmato lo scontro, chiede ancora morte da consumare.",
     lastSeen: {
       location: "Santuario Ferino, Dracotumulo",
     },
@@ -842,15 +843,17 @@ export const quests: QuestEntry[] = [
       },
       {
         title: "L’occhio e il sigillo",
-        text: "Gurranq ci consegna un occhio per trovare le radici mortali e il Sigillo artiglio. Leggiamo le descrizioni dei due oggetti; per ora non abbiamo annotato altri sviluppi.",
+        text: "Gurranq ci consegna un occhio per trovare le radici mortali e il Sigillo artiglio. Leggiamo le descrizioni dei due oggetti.",
       },
       {
         title: "La piaga delle radici",
         text: "Scopriamo che le radici mortali si diffusero dopo la congiura dei Neri Coltelli e che in seguito apparvero Coloro che vivono nella morte. Red ipotizza che farle consumare tutte a Gurranq possa porre fine ai non morti, ma non è ancora confermato.",
       },
+      { title: "La fame si risveglia", text: "Consegniamo altre radici mortali. Dopo la quarta, Gurranq diventa aggressivo; lo affrontiamo finché si calma e ci supplica di fermarci, riconoscendo il proprio appetito e il proprio peccato." },
+      { title: "Il quinto dono", text: "Dopo avergli consegnato un’altra radice, Gurranq ci ringrazia, parla della morte come del proprio peccato e ci concede i suoi artigli. Otteniamo l’incantesimo Artiglio Ferino; la bestia chiede ancora radici." },
     ],
     nextStep: {
-      text: "Portare a Gurranq le nuove radici mortali trovate.",
+      text: "Trovare altre radici mortali e consegnarle a Gurranq.",
       hypothetical: false,
     },
     portrait: {
@@ -993,13 +996,14 @@ export const quests: QuestEntry[] = [
     id: "diallos",
     title: "Vocazione",
     npc: "Diallos Hoslow",
-    region: "Tavola Rotonda e Liurnia Lacustre",
+    region: "Tavola Rotonda, Liurnia e Villa Vulcano",
     status: "in-corso",
+    updateKind: "aggiornata",
     summary:
-      "Ritroviamo Diallos accanto a Lanya nella Città del Cancello. Accusa i ribelli che danno la caccia ai Senzaluce e giura vendetta.",
+      "A Villa Vulcano Diallos ha abbandonato la vendetta per Lanya e si è unito alla famiglia di Tanith, deciso a diventare un campione.",
     lastSeen: {
-      location: "Città del Cancello dell’Accademia, Liurnia",
-      note: "Diallos chiama Lanya senza ottenere risposta.",
+      location: "Villa Vulcano, Monte Gelmir",
+      note: "Diallos ci riconosce come compagni nella famiglia della villa.",
     },
     steps: [
       {
@@ -1010,12 +1014,8 @@ export const quests: QuestEntry[] = [
         title: "Il giuramento degli Hoslow",
         text: "Nel centro di Liurnia Diallos chiama Lanya invano. Ci chiede dove si nascondano i ribelli che danno la caccia ai propri simili e che ritiene responsabili di ciò che è accaduto alla sua serva. Giura di vendicarla appellandosi al motto della sua casata.",
       },
+      { title: "Il cammino di Tanith", text: "Ritroviamo Diallos a Villa Vulcano. Dice che la vendetta non è la risposta e che Tanith vede in lui la stoffa del campione; accetta che quella strada sia macchiata, nonostante il dolore per Lanya." },
     ],
-    nextStep: {
-      text: "Scoprire dove si trova la dimora nascosta dei ribelli che cacciano i Senzaluce.",
-      hypothetical: false,
-    },
-    trainerAdvice: "Procedi a Villa Vulcano. Usa l’invito di Rya per velocizzare questa parte.",
     portrait: {
       imageUrl: "./concepts/diallos.png",
       imageAlt: "Diallos con l’armatura decorata della casata Hoslow",
@@ -1029,7 +1029,6 @@ export const quests: QuestEntry[] = [
     npc: "Patches",
     region: "Sepolcride e Monte Gelmir",
     status: "in-corso",
-    updateKind: "aggiornata",
     summary: "Sul Monte Gelmir Patches ci inganna ancora, poi ci avverte di stare lontani da Villa Vulcano.",
     lastSeen: {
       location: "Monte Gelmir",
@@ -1209,17 +1208,18 @@ export const quests: QuestEntry[] = [
     id: "rya",
     title: "Family’s complicated",
     npc: "Rya l’esploratrice",
-    region: "Liurnia Lacustre",
+    region: "Liurnia Lacustre e Villa Vulcano",
     status: "in-corso",
+    updateKind: "aggiornata",
     summary:
-      "Recuperato il medaglione, Rya rivela di servire Lady Tanith e ci invita ufficialmente a Villa Vulcano sull’Altopiano di Altus.",
+      "Ritroviamo Rya a Villa Vulcano. Dopo il primo incarico dice di sentire oltre le pareti un respiro o lo strisciare di scaglie.",
     lastSeen: {
-      location: "Centro di Liurnia Lacustre",
-      note: "Ci consegna l’invito di Villa Vulcano e spera di incontrarci di nuovo.",
+      location: "Villa Vulcano, Monte Gelmir",
+      note: "Dopo il primo incarico ci parla di rumori insoliti oltre i muri.",
     },
     destination: {
-      location: "Altopiano di Altus",
-      note: "Rya indica il Grande Montacarichi di Dectus oppure il vecchio tunnel scavato nella rupe a nord di Liurnia.",
+      location: "Villa Vulcano",
+      note: "L’invito di Rya ci ha condotti alla famiglia di Lady Tanith.",
     },
     steps: [
       {
@@ -1242,11 +1242,8 @@ export const quests: QuestEntry[] = [
         title: "Due vie verso Altus",
         text: "Rya ci invita a raggiungere l’Altopiano di Altus. Oltre al Grande Montacarichi di Dectus, segnala un vecchio tunnel che attraversa la rupe alla base della valle.",
       },
+      { title: "Di nuovo insieme alla villa", text: "Ritroviamo Rya a Villa Vulcano. Dopo il primo incarico confida di sentire oltre le pareti un respiro o uno strisciare di scaglie, poi attribuisce i rumori alla stanchezza." },
     ],
-    nextStep: {
-      text: "Cercare Rya e Villa Vulcano sull’Altopiano di Altus.",
-      hypothetical: false,
-    },
     portrait: {
       imageUrl: "./concepts/rya.png",
       imageAlt: "Rya in abito verde, con pelle chiarissima e postura curva",
@@ -1408,7 +1405,7 @@ export const quests: QuestEntry[] = [
     linkedConceptIds: ["albinauri", "profezia-leggidita", "gideon-ofnir", "miquella"],
   },
   {
-    id: "cogito-ergo-sum", title: "Cogito ergo sum", npc: "Maschera d’Oro", region: "Altopiano di Altus", status: "in-corso", updateKind: "aggiornata",
+    id: "cogito-ergo-sum", title: "Cogito ergo sum", npc: "Maschera d’Oro", region: "Altopiano di Altus", status: "in-corso",
     summary: "Abbiamo indicato a Corhyn dove trovare Maschera d’Oro; ora il chierico studia al suo fianco sul ponte di Altus.",
     lastSeen: { location: "Ponte crollato, Altopiano di Altus", note: "Corhyn ha raggiunto Maschera d’Oro e ne annota i movimenti delle dita." },
     steps: [{ title: "Il nobile sul ponte", text: "Incontriamo Maschera d’Oro sul ponte crollato di Altus. Indica in direzione della capitale." }, { title: "Corhyn ritrova il maestro", text: "Incontriamo Corhyn vicino alla mappa di Altus e gli indichiamo dove si trova Maschera d’Oro. Ritroviamo poi il chierico sul ponte al fianco del maestro, intento a registrare i movimenti delle sue dita." }],
@@ -1417,15 +1414,34 @@ export const quests: QuestEntry[] = [
     linkedConceptIds: ["goldmask", "corhyn", "leyndell"],
   },
   {
-    id: "maledire-il-mondo", title: "Maledire il mondo", npc: "Mangiasterco", region: "Tavola Rotonda", status: "in-corso", updateKind: "nuova",
-    summary: "Alla Tavola Rotonda incontriamo il Mangiasterco; a Leyndell troviamo una maledizione del semenzaio su una sua vittima.",
-    lastSeen: { location: "Tavola Rotonda", note: "Il Mangiasterco ci intima di lasciarlo in pace." },
+    id: "maledire-il-mondo", title: "Maledire il mondo", npc: "Mangiasterco", region: "Tavola Rotonda e Leyndell", status: "in-corso", updateKind: "aggiornata",
+    summary: "Il Mangiasterco riconosce la maledizione del semenzaio e ci chiede di liberare il suo corpo nelle fogne sotto la capitale.",
+    lastSeen: { location: "Tavola Rotonda", note: "La sua forma rossa ci consegna la chiave e indica il corpo imprigionato nelle fogne." },
+    destination: { location: "Prigione nelle fogne sotto Leyndell", note: "Il Mangiasterco dice che il suo corpo fisico è incatenato lì." },
     steps: [
       { title: "Un ospite inquietante", text: "Incontriamo il Mangiasterco alla Tavola Rotonda, in una forma rossa simile a quella di un invasore. Parla di una maledizione e di una benedizione aborrita, poi ci minaccia se disturbiamo la sua quiete." },
       { title: "Il timore degli spiriti", text: "Roderika sente da lontano gli spiriti urlare e gemere di paura per una maledizione. Immagina la sofferenza inflitta a molte anime e ci chiede di stare lontani dal Mangiasterco." },
       { title: "La maledizione del semenzaio", text: "A Leyndell troviamo una maledizione del semenzaio su un cadavere legato a una sedia. La descrizione la attribuisce a un corpo ucciso e contaminato dal Mangiasterco: la maledizione impedisce all’anima di tornare all’Albero Madre." },
+      { title: "La chiave delle fogne", text: "Il Mangiasterco sente l’odore della maledizione su di noi e ci chiede di liberare il suo corpo fisico dalla prigione nelle fogne sotto la capitale. Ci consegna la chiave e continua a minacciare di ucciderci e contaminare il nostro cadavere." },
     ],
+    nextStep: { text: "Trovare il corpo imprigionato del Mangiasterco nelle fogne sotto la capitale.", hypothetical: false },
+    trainerAdvice: "Controlla i pozzi nella capitale.",
     portrait: { imageUrl: "./quests/mangiasterco.png", imageAlt: "Il Mangiasterco in forma rossa alla Tavola Rotonda" },
     linkedConceptIds: ["mangiasterco", "roderika", "spiriti", "tavola-rotonda"],
+  },
+  {
+    id: "recusants", title: "Recusants", npc: "Lady Tanith e i ribelli", region: "Villa Vulcano, Monte Gelmir", status: "in-corso", updateKind: "nuova",
+    summary: "Ci uniamo alla famiglia di Villa Vulcano e completiamo il primo incarico di caccia. Uno spirito ci chiede di uccidere il grande serpente che ha divorato Rykard.",
+    lastSeen: { location: "Villa Vulcano, Monte Gelmir", note: "Tanith, Rya, Diallos e Bernahl sono alla villa." },
+    destination: { location: "Camera del lord, Villa Vulcano", note: "Lo spirito dice di avervi lasciato una lancia ammazza-serpenti." },
+    steps: [
+      { title: "La famiglia di Tanith", text: "Arriviamo a Villa Vulcano e incontriamo Lady Tanith. Accettiamo il suo invito a combattere contro l’Albero Madre e riceviamo la chiave del salotto. Nella villa ritroviamo Rya e Diallos e incontriamo Bernahl." },
+      { title: "Il primo incarico", text: "Leggiamo la lettera della villa e portiamo a termine il primo incarico di assassinio. Tanith ci accoglie come membri a pieno titolo e ci ricompensa con la stregoneria Proiettile magmatico. Bernahl si presenta come ribelle e ci offre arti di guerra." },
+      { title: "Oltre le pareti", text: "Scopriamo una galleria segreta che sembra condurre nelle zone proibite della villa. Rya ci parla di rumori di respiro o di scaglie oltre i muri." },
+      { title: "La supplica dello spirito", text: "Uno spirito nel corridoio ci chiede di uccidere il grande serpente che ha divorato il pretore Rykard. Dice di aver lasciato una lancia ammazza-serpenti nella camera del lord e vuole risparmiare ulteriore disonore alle ambizioni di Rykard." },
+    ],
+    nextStep: { text: "Proseguire l’esplorazione di Villa Vulcano e cercare la camera del lord e la lancia indicata dallo spirito.", hypothetical: false },
+    portrait: { imageUrl: "./concepts/tanith.webp", imageAlt: "Lady Tanith nella sala di Villa Vulcano" },
+    linkedConceptIds: ["monte-gelmir", "tanith", "rykard", "bernahl", "rya", "diallos"],
   },
 ];

@@ -81,7 +81,6 @@ const conceptArchive: LoreConcept[] = [
       {
         title: 'Alecto e Tiche',
         text: 'Le ceneri di Tiche raccontano che fu una delle assassine che intrisero i pugnali della Runa della Morte e uccisero Godwyn l’Aureo. Figlia di Alecto, capo dei Neri Coltelli, Tiche morì proteggendo la madre durante la fuga dalla capitale.',
-        highlighted: true,
       },
       {
         title: 'Pugnale ceruleo dell’assassino',
@@ -255,7 +254,7 @@ const conceptArchive: LoreConcept[] = [
     imageUrl: './concepts/regina-marika.webp',
     imageAlt: 'La Regina Marika l’Eterna sospesa davanti a un arco scuro',
     textSections: [
-      { title: 'Il Favore dell’Albero Madre', text: 'Il talismano Favore dell’Albero Madre raffigura una benedizione speciale: si racconta che, all’inizio dell’Età dell’Albero Madre, fosse Marika stessa a conferirla personalmente.', highlighted: true },
+      { title: 'Il Favore dell’Albero Madre', text: 'Il talismano Favore dell’Albero Madre raffigura una benedizione speciale: si racconta che, all’inizio dell’Età dell’Albero Madre, fosse Marika stessa a conferirla personalmente.' },
       {
         title: 'Chiesa del Pellegrinaggio · il richiamo',
         language: 'it',
@@ -289,7 +288,7 @@ const conceptArchive: LoreConcept[] = [
     summary:
       'Albero dorato dominante; gli Alberi Madre Minori producono resine, mentre i Semi d’oro generano piccoli arboscelli.',
     body: 'L’Albero Madre domina l’Interregno ed è legato alla Grazia. Gli Alberi Madre Minori crescono in varie regioni, producono resine usate nelle fiale e possono essere difesi da Avatar. Dopo lo Shattering, l’Albero Madre ha sparso Semi d’oro che hanno generato arboscelli luminosi.',
-    textSections: [{ title: 'I semi impossibili', text: 'Il Talismano del seme cremisi racconta che un tempo l’Albero Madre era ritenuto perfetto ed eterno e si credeva impossibile l’esistenza dei suoi semi. La loro comparsa è un segno che l’Albero Madre sta morendo.', highlighted: true }],
+    textSections: [{ title: 'I semi impossibili', text: 'Il Talismano del seme cremisi racconta che un tempo l’Albero Madre era ritenuto perfetto ed eterno e si credeva impossibile l’esistenza dei suoi semi. La loro comparsa è un segno che l’Albero Madre sta morendo.' }],
     imageUrl: './concepts/albero-madre.webp',
     imageAlt: 'L’enorme Albero Madre risplende d’oro sopra l’Interregno',
     gallery: [
@@ -383,7 +382,6 @@ const conceptArchive: LoreConcept[] = [
     textSections: [{
       title: 'Godefroy e gli innesti',
       text: 'Le ceneri del cavaliere Kristoff raccontano che catturò Godefroy l’Innestato dopo la Prima Difesa di Leyndell. Il suo appellativo richiama la pratica di Godrick e solleva domande sul rapporto fra i due e sull’origine degli innesti.',
-      highlighted: true,
     }, {
       title: 'Le sue parole',
       text: 'Pretende che il Senzaluce si inginocchi e considera persino gli altri corpi in termini di materiale per gli innesti. Agli avi chiede di guardarlo; nelle ultime parole immagina un ritorno insieme a una dimora immersa nei raggi d’oro. Non sappiamo a chi si rivolga né quale casa intenda.',
@@ -507,7 +505,7 @@ const conceptArchive: LoreConcept[] = [
     summary:
       'Luce dorata visibile ai Senzaluce: restituisce loro vita e indica il cammino verso l’Elden Ring.',
     body: 'La Grazia è una luce dorata che guida i Senzaluce e nell’introduzione si accende accanto a cinque di loro. Marika afferma di poterla sottrarre, spegnendo l’oro negli occhi e causando l’esilio dall’Interregno. Gli occhi dorati di Kenneth suggeriscono invece che conservi la Grazia e che non sia un Senzaluce.',
-    textSections: [{ title: 'Runa del lord', text: 'La Runa del lord è una grande traccia d’oro, Grazia custodita negli abitanti dell’Interregno, che concede 50.000 rune. Apparteneva a chi era destinato a diventare lord: dopo la frantumazione dell’Elden Ring, di quel destino rimase soltanto un dovere lontano.', highlighted: true }],
+    textSections: [{ title: 'Runa del lord', text: 'La Runa del lord è una grande traccia d’oro, Grazia custodita negli abitanti dell’Interregno, che concede 50.000 rune. Apparteneva a chi era destinato a diventare lord: dopo la frantumazione dell’Elden Ring, di quel destino rimase soltanto un dovere lontano.' }],
     imageUrl: './concepts/grazia.jpg',
     imageAlt: 'Una scia luminosa della Grazia sopra un luogo di riposo nell’Interregno',
     evidence: [
@@ -552,7 +550,7 @@ const conceptArchive: LoreConcept[] = [
     summary:
       'Figura spettrale che ha affidato Torrente a Red e trasmesso echi delle parole di Marika. Giunta a Leyndell, cerca risposte sulle proprie origini.',
     body: 'Melina appare e scompare come uno spettro. Portava con sé il destriero Torrente e ce lo affida; inoltre si offre di trasformare le rune in forza come farebbe una Vergine delle Dita, a patto che la accompagniamo alla base dell’Albero Madre. Al Grande Montacarichi di Dectus riferisce un’eco di Marika: l’Albero Madre controlla ogni cosa e impone una scelta, unirsi all’Ordine oppure restarne fuori, senza potere e relegati ai margini.',
-    textSections: [{ title: 'Alle porte dell’Albero Madre', text: 'Melina racconta di essere nata ai piedi dell’Albero Madre, dove sua madre le diede uno scopo. Vuole scoprire da sé la ragione della sua vita, bruciata e priva di corpo.' }, { title: 'La separazione a Leyndell', text: 'Raggiunta la capitale, Melina considera compiuto il loro accordo e si separa da Red. Le lascia la capacità di trasformare le rune in forza e di evocare Torrente. Melina vuole raggiungere l’Albero Madre per capire meglio la propria origine.', highlighted: true }],
+    textSections: [{ title: 'Alle porte dell’Albero Madre', text: 'Melina racconta di essere nata ai piedi dell’Albero Madre, dove sua madre le diede uno scopo. Vuole scoprire da sé la ragione della sua vita, bruciata e priva di corpo.' }, { title: 'La separazione a Leyndell', text: 'Raggiunta la capitale, Melina considera compiuto il loro accordo e si separa da Red. Le lascia la capacità di trasformare le rune in forza e di evocare Torrente. Melina vuole raggiungere l’Albero Madre per capire meglio la propria origine.' }],
     imageUrl: './concepts/melina.png',
     imageAlt: 'Melina con un occhio chiuso e un simbolo scuro sul volto',
     evidence: [
@@ -635,7 +633,7 @@ const conceptArchive: LoreConcept[] = [
     liveReadStatus: 'da-leggere',
     summary: 'Senzaluce detto “vile”, apparso in forma rossa alla Tavola Rotonda e associato a una maledizione temuta dagli spiriti.',
     body: 'Il Mangiasterco viene presentato fra i Senzaluce richiamati dalla Grazia con l’appellativo “vile”. Alla Tavola Rotonda appare in forma rossa, simile a quella di un invasore. Parla di una maledizione che affligge la vita e di una benedizione aborrita; minaccia di uccidere e contaminare chi disturba la sua quiete.',
-    textSections: [{ title: 'Il lamento degli spiriti', text: 'Dall’altro lato della Tavola, Roderika sente un coro incessante di spiriti che urlano e gemono temendo una maledizione. Avverte anche la maledizione stessa e immagina la sofferenza inflitta a molte anime; ci invita a mantenere le distanze dal Mangiasterco.', highlighted: true }, { title: 'La maledizione del semenzaio', text: 'A Leyndell troviamo la maledizione su un cadavere seduto, legato a una sedia in una stanza isolata, con sangue nella zona dell’inguine. La descrizione parla di una piaga tenera con corna del Presagio, coltivata dal Mangiasterco sui corpi che ha ucciso e contaminato: impedisce alle anime di tornare all’Albero Madre, lasciandole maledette per sempre. La scena mostra la violenza subita dalla vittima. Può richiamare il mito del kappa e dello shirikodama: Red, chiedi a Gibbo.', highlighted: true }],
+    textSections: [{ title: 'Il lamento degli spiriti', text: 'Dall’altro lato della Tavola, Roderika sente un coro incessante di spiriti che urlano e gemono temendo una maledizione. Avverte anche la maledizione stessa e immagina la sofferenza inflitta a molte anime; ci invita a mantenere le distanze dal Mangiasterco.' }, { title: 'La maledizione del semenzaio', text: 'A Leyndell troviamo la maledizione su un cadavere seduto, legato a una sedia in una stanza isolata, con sangue nella zona dell’inguine. La descrizione parla di una piaga tenera con corna del Presagio, coltivata dal Mangiasterco sui corpi che ha ucciso e contaminato: impedisce alle anime di tornare all’Albero Madre, lasciandole maledette per sempre. La scena mostra la violenza subita dalla vittima. Può richiamare il mito del kappa e dello shirikodama: Red, chiedi a Gibbo.' }, { title: 'La carne imprigionata', text: 'Il Mangiasterco riconosce l’odore della maledizione su Red e sostiene che il suo corpo fisico sia incatenato in una prigione nelle fogne sotto la capitale. Le consegna una chiave e le chiede di liberarlo, senza rinunciare a minacciare di ucciderla e contaminarne il cadavere.', highlighted: true }],
     imageUrl: './concepts/mangiasterco.png',
     imageAlt: 'Il Mangiasterco incatenato mentre una luce dorata si accende sul suo petto',
     gallery: [{ imageUrl: './quests/mangiasterco.png', imageAlt: 'Il Mangiasterco in forma rossa alla Tavola Rotonda', caption: 'Il Mangiasterco alla Tavola Rotonda' }],
@@ -653,7 +651,7 @@ const conceptArchive: LoreConcept[] = [
     liveReadStatus: 'da-leggere',
     summary: 'Autorità della Tavola Rotonda e padre adottivo di Nepheli. Ha ordinato il massacro degli Albinauri in cerca del medaglione.',
     body: 'Sir Gideon Ofnir, detto l’Onnisciente, è un’autorità della Tavola Rotonda. Considera ospiti i Senzaluce privi del riconoscimento delle Due Dita. Gideon ordinò il massacro degli Albinauri per ottenere il medaglione e ripudiò Nepheli quando lei si oppose ai suoi uomini. Vede nell’ambizione persino un possibile stimolo voluto dalla Regina per i Senzaluce. Per la profezia sul massacro vedi Profezia della Leggidita.',
-    textSections: [{ title: 'Chiedere di Morgott', text: 'Morgott, il Lord Benedetto dalla Grazia che notò il cavaliere Oleg dopo il suo esilio, è il sovrano di Leyndell. Red, chiedi a Gideon che cosa sa di lui: stiamo per raggiungerlo.', highlighted: true }],
+    textSections: [{ title: 'Chiedere di Morgott', text: 'Morgott, il Lord Benedetto dalla Grazia che notò il cavaliere Oleg dopo il suo esilio, è il sovrano di Leyndell. Red, chiedi a Gideon che cosa sa di lui: stiamo per raggiungerlo.' }],
     imageUrl: './concepts/gideon-tavola-rotonda.png',
     imageAlt: 'Sir Gideon Ofnir in armatura alla Tavola Rotonda',
     evidence: [
@@ -1027,7 +1025,7 @@ const conceptArchive: LoreConcept[] = [
     summary:
       'Spiriti di eroi che, secondo le descrizioni raccolte, non ritornano all’Albero Madre.',
     body: 'Le ceneri descrivono gli spiriti evocabili come eroi che non ritornano all’Albero Madre. La formulazione fa nascere una domanda: il ritorno all’albero potrebbe essere il destino normale dei morti, mentre questi spiriti ne restano esclusi.',
-    textSections: [{ title: 'Oleg, cavaliere esiliato', text: 'Le ceneri trovate nella Tomba dell’eroe degli Acriti chiamano Oleg una delle due Ali della Tempesta. Dopo l’esilio attirò l’attenzione di Morgott, il Lord Benedetto dalla Grazia e sovrano di Leyndell. Red, chiedi a Gideon Ofnir che cosa sa di Morgott: stiamo per raggiungerlo.', highlighted: true }],
+    textSections: [{ title: 'Oleg, cavaliere esiliato', text: 'Le ceneri trovate nella Tomba dell’eroe degli Acriti chiamano Oleg una delle due Ali della Tempesta. Dopo l’esilio attirò l’attenzione di Morgott, il Lord Benedetto dalla Grazia e sovrano di Leyndell. Red, chiedi a Gideon Ofnir che cosa sa di Morgott: stiamo per raggiungerlo.' }],
     imageUrl: './concepts/spiriti.jpg',
     imageAlt: 'Tre figure spettrali rappresentano differenti evocazioni spirituali',
     evidence: ['Le descrizioni affermano che questi eroi non ritornano all’Albero Madre.'],
@@ -1329,7 +1327,7 @@ const conceptArchive: LoreConcept[] = [
     liveReadStatus: 'da-leggere',
     summary: 'Città in rovina accanto ad Aeonia, invasa da fiori della marcescenza e apparizioni di combattenti magici.',
     body: 'Sellia sembra completamente deserta. Fra le rovine e i fiori scarlatti compaiono soltanto fantasmi o apparizioni di maghi e guerrieri magici. Le vicine miniere contengono scintipietra e nascondono trappole per i viaggiatori.',
-    textSections: [{ title: 'L’arte di nascondersi', text: 'Le stregonerie di Sellia trovate da Red occultano il corpo e l’arma. Gli assassini della città sono maestri nel celarsi, muoversi nella notte e sfruttare l’invisibilità.', highlighted: true }],
+    textSections: [{ title: 'L’arte di nascondersi', text: 'Le stregonerie di Sellia trovate da Red occultano il corpo e l’arma. Gli assassini della città sono maestri nel celarsi, muoversi nella notte e sfruttare l’invisibilità.' }],
     imageUrl: './concepts/sellia.png',
     imageAlt: 'Le torri e le rovine di Sellia illuminate da bagliori magici',
     evidence: ['È chiamata città della stregoneria.', 'È invasa dai fiori della marcescenza.', 'È abitata da apparizioni di maghi e guerrieri.', 'Nelle miniere vicine si raccoglie scintipietra.'],
@@ -1473,12 +1471,13 @@ const conceptArchive: LoreConcept[] = [
     category: 'Personaggio',
     state: 'osservato',
     liveReadStatus: 'da-leggere',
-    summary: 'Cavaliere della casata Hoslow. Dopo aver ritrovato Lanya, giura vendetta contro i ribelli che cacciano i Senzaluce.',
-    body: 'Diallos è un cavaliere degli Hoslow e uno dei visitatori della Tavola Rotonda. Accusa i ribelli che danno la caccia ad altri Senzaluce di aver aggredito la sua serva Lanya. Nel giurare vendetta invoca il motto della sua casata: la storia degli Hoslow è scritta col sangue.',
+    summary: 'Cavaliere Hoslow che, dopo aver giurato vendetta per Lanya, si unisce a Villa Vulcano per diventare un campione.',
+    body: 'Diallos è un cavaliere degli Hoslow e uno dei visitatori della Tavola Rotonda. Accusa i ribelli che danno la caccia ad altri Senzaluce di aver aggredito la sua serva Lanya e giura vendetta invocando il motto della casata: la storia degli Hoslow è scritta col sangue.',
+    textSections: [{ title: 'Il cammino del campione', text: 'A Villa Vulcano Diallos dice di aver rinunciato alla vendetta: Tanith gli ha assicurato che ha la stoffa del campione e che il suo cammino può essere macchiato. Si vergogna delle proprie mani pallide, indegne di un guerriero Hoslow, e vuole temprarle lungo questa strada.', highlighted: true }],
     imageUrl: './concepts/diallos.png',
     imageAlt: 'Diallos Hoslow con l’armatura decorata della sua casata',
     evidence: ['Appartiene alla casata Hoslow.', 'Attribuisce ai ribelli l’aggressione a Lanya.'],
-    questions: ['Chi sono i ribelli accusati da Diallos?'],
+    questions: ['Come concilierà le sue ambizioni con il destino di Lanya?'],
     tags: ['Diallos', 'Hoslow', 'Lanya', 'Tavola Rotonda'],
     position: { x: 30, y: 76 },
   },
@@ -1491,7 +1490,7 @@ const conceptArchive: LoreConcept[] = [
     liveReadStatus: 'da-leggere',
     summary: 'Fedele delle Due Dita che insegna incantamenti e studia i segreti dell’Ordine Aureo.',
     body: 'Corhyn si presenta come chierico e insegnante di incantamenti: poteri concessi dalle Due Dita. Lasciata la Tavola Rotonda per esplorare i segreti dell’Ordine Aureo, raggiunge Maschera d’Oro sul ponte di Altus.',
-    textSections: [{ title: 'Al fianco di Maschera d’Oro', text: 'Corhyn riconosce di sapere ancora poco dell’Ordine e trova la propria vocazione nell’annotare i movimenti delle dita del maestro, pur senza comprenderli. Per aiutarlo accetta persino libri di preghiere che considera eretici, disposto a mettere alla prova la propria fede.', highlighted: true }],
+    textSections: [{ title: 'Al fianco di Maschera d’Oro', text: 'Corhyn riconosce di sapere ancora poco dell’Ordine e trova la propria vocazione nell’annotare i movimenti delle dita del maestro, pur senza comprenderli. Per aiutarlo accetta persino libri di preghiere che considera eretici, disposto a mettere alla prova la propria fede.' }],
     imageUrl: './concepts/corhyn.png',
     imageAlt: 'Fratello Corhyn con veste e collare di legno alla Tavola Rotonda',
     evidence: ['È fedele alle Due Dita.', 'Insegna incantamenti.', 'Studia i segreti dell’Ordine Aureo.'],
@@ -1540,7 +1539,7 @@ const conceptArchive: LoreConcept[] = [
     liveReadStatus: 'da-leggere',
     summary: 'Dottrina legata alle Due Dita, ma non riducibile al fanatismo dei suoi cacciatori: persino Goldmask ne contesta la ricerca di un “male assoluto”.',
     body: 'Corhyn lega l’Ordine Aureo agli insegnamenti delle Due Dita, ma Cura dell’Ordine ne mostra una frattura interna. Goldmask lamenta che i cacciatori di Coloro che vivono nella morte abbiano trasformato studio e sapienza in fanatismo, inventandosi un male assoluto da combattere. La descrizione lascia aperta una domanda decisiva: quell’odio appartiene davvero ai fondamenti dell’Ordine, oppure è una deformazione dei suoi seguaci?',
-    textSections: [{ title: 'Fede, intelletto e ricerca', text: 'Il Sigillo dell’Ordine Aureo definisce il fondamentalismo una forma di studio e potenzia incantesimi che dipendono sia dalla fede sia dall’intelligenza. L’Arco a puleggia, opera probabilmente di un genio formatosi nel fondamentalismo, richiede conoscenze matematiche e meccaniche avanzate. Questo intreccio di fede e sapere si collega alla ricerca di completezza di Radagon, a capo dell’Ordine, descritta dalla sua Icona.', highlighted: true }],
+    textSections: [{ title: 'Fede, intelletto e ricerca', text: 'Il Sigillo dell’Ordine Aureo definisce il fondamentalismo una forma di studio e potenzia incantesimi che dipendono sia dalla fede sia dall’intelligenza. L’Arco a puleggia, opera probabilmente di un genio formatosi nel fondamentalismo, richiede conoscenze matematiche e meccaniche avanzate. Questo intreccio di fede e sapere si collega alla ricerca di completezza di Radagon, a capo dell’Ordine, descritta dalla sua Icona.' }],
     imageUrl: './concepts/ordine-aureo.jpg',
     imageAlt: 'Un simbolo dorato formato da cerchi e linee intrecciate associato all’Ordine Aureo',
     imagePosition: '50% 42%',
@@ -1752,7 +1751,7 @@ const conceptArchive: LoreConcept[] = [
     imageAlt: 'Creatura meteoritica con corpo da insetto, cranio umano e un occhio luminoso stellato',
     imagePosition: '50% 30%',
     gallery: [{ imageUrl: './concepts/bestia-meteoritica.png', imageAlt: 'La creatura dal cranio umano già annotata', caption: 'La bestia meteoritica annotata in precedenza' }, { imageUrl: './concepts/ricordo-astel.png', imageAlt: 'Ricordo di Astel inciso nell’Albero Madre', caption: 'Ricordo di Astel · la stella che sottrasse il cielo' }, { imageUrl: './concepts/belva-gelmir.webp', imageAlt: 'Belva meteoritica incontrata in un cratere', caption: 'La belva meteoritica nel cratere' }, { imageUrl: './concepts/teoria-stelle.webp', imageAlt: 'Analisi dei giocatori che confronta le forme meteoritiche', caption: 'Analisi dei giocatori · ipotesi sulle forme e sulla loro evoluzione' }],
-    textSections: [{ title: 'Una possibile metamorfosi', text: 'Nel cratere di un meteorite incontriamo una belva meteoritica. La sua somiglianza con le stelle deformi sospese e con Astel suggerisce una possibile evoluzione simile a quella degli insetti: belva, stella deforme e infine Astel. L’immagine di confronto è un’analisi dei giocatori; la sequenza e il rapporto fra le creature restano ipotesi da verificare.', highlighted: true }],
+    textSections: [{ title: 'Una possibile metamorfosi', text: 'Nel cratere di un meteorite incontriamo una belva meteoritica. La sua somiglianza con le stelle deformi sospese e con Astel suggerisce una possibile evoluzione simile a quella degli insetti: belva, stella deforme e infine Astel. L’immagine di confronto è un’analisi dei giocatori; la sequenza e il rapporto fra le creature restano ipotesi da verificare.' }],
     evidence: ['Ha proporzioni e mandibole da insetto gigante.', 'Il volto ricorda un cranio umano.', 'Un occhio dai colori stellati occupa il centro del cranio.'],
     questions: ['Quale Città Eterna distrusse Astel?', 'Che rapporto c’è fra Astel e la creatura annotata in precedenza?', 'Il suo occhio è legato al cielo stellato sotterraneo?'],
     tags: ['Astel', 'Naturalborn of the Void', 'Città Eterna', 'bestia meteoritica', 'insetto', 'cranio umano', 'occhio stellato', 'Ainsel'],
@@ -1891,6 +1890,7 @@ const conceptArchive: LoreConcept[] = [
     body: 'Gurranq è una bestia ecclesiastica del Santuario Ferino, divorata da una fame inesauribile di radici mortali. Il marchio d’artiglio sul suo sigillo rappresenta la sua ira; l’occhio di pietra reagisce alla vicinanza delle radici. D lo indica come interlocutore, ma il rapporto fra i due resta ignoto. Per diffusione delle radici e ipotesi sui non morti vedi Radici mortali.',
     imageUrl: './concepts/gurranq.webp', imageAlt: 'Gurranq avvolto in una veste scura, con grandi mani artigliate', imagePosition: '50% 35%',
     textSections: [
+      { title: 'La fame e l’Artiglio Ferino', text: 'Gurranq chiama la morte da consumare il proprio peccato e, dopo essere stato sopraffatto dalla fame, supplica Red di fermarsi. L’Artiglio Ferino che le insegna crea artigli d’urto nella terra e rappresenta la sua furia, la natura bestiale riaffiorata e la sua irrequietezza.', highlighted: true },
       { title: 'Sigillo artiglio', text: 'Un raro sigillo sacro legato a Gurranq: permette agli incantesimi di beneficiare della forza fisica e potenzia quelli bestiali appresi da lui. Il segno dell’artiglio esprime la sua ira.' },
       { title: 'Occhio di pietra', text: 'Porta segni di artigli e si dice che tremi vicino alle radici mortali. L’iride viola e torbida si contorce come se fosse viva. Le parole associate all’oggetto chiedono ancora morte da consumare.' },
     ],
@@ -1972,7 +1972,7 @@ const conceptArchive: LoreConcept[] = [
     category: 'Personaggio', state: 'osservato', liveReadStatus: 'da-leggere',
     summary: 'Bandito dalla lingua sciolta che alterna resa, commercio e inganni con estrema naturalezza.',
     body: 'Patches è un uomo calvo dal volto segnato, armato di lancia e grande scudo. Si presenta inizialmente come bandito, ma sa arrendersi quando lo scontro volge al peggio e trasformarsi subito dopo in mercante. La cordialità del suo emporio non lo rende affidabile: tratta i propri inganni come lezioni impartite agli altri e torna agli affari senza particolare rimorso.',
-    textSections: [{ title: 'Il calcio sul Monte Gelmir', text: 'Patches attira Red con pietre arcobaleno e la getta in un burrone con un calcio. Quando torna da lui, si scusa e sostiene di volerla mettere in guardia: dice che a Villa Vulcano i brutali cacciano i Senzaluce come animali. Le insegna il gesto «Calmati».', highlighted: true }],
+    textSections: [{ title: 'Il calcio sul Monte Gelmir', text: 'Patches attira Red con pietre arcobaleno e la getta in un burrone con un calcio. Quando torna da lui, si scusa e sostiene di volerla mettere in guardia: dice che a Villa Vulcano i brutali cacciano i Senzaluce come animali. Le insegna il gesto «Calmati».' }],
     imageUrl: './concepts/patches.png', imageAlt: 'Primo piano di Patches, uomo calvo dal volto segnato', imagePosition: '50% 32%',
     externalLinks: [{ label: 'Scheda wiki di Patches', url: 'https://eldenring.wiki.fextralife.com/Patches' }],
     evidence: ['Combatte con lancia e scudo.', 'Si arrende e apre un emporio.', 'Usa un forziere come trappola di trasferimento.'],
@@ -2058,7 +2058,7 @@ const conceptArchive: LoreConcept[] = [
     category: 'Tema', state: 'osservato', liveReadStatus: 'da-leggere',
     summary: 'I draghi moderni discendono da antichi progenitori corazzati di pietra e possono essere permeati da elementi come la scintipietra.',
     body: 'I draghi moderni discendono da progenitori corazzati di scaglie di pietra, divenute ora capaci di ferirli mortalmente. Il drago a quattro ali di Leyndell potrebbe appartenere alla stirpe antica. Smarag, drago moderno ricoperto di scintipietra e capace di soffiare fiamme magiche, dimostra che la stirpe può essere permeata da elementi differenti.',
-    textSections: [{ title: 'Godwyn, Fortissax e Kristoff', text: 'Un cimitero di spade ad Altus ricorda la mattanza dei draghi antichi: Godwyn l’Aureo lottò fino all’ultimo e la sua impresa gli valse l’amicizia del temuto Fortissax. La guerra si concluse con un’alleanza fra Godwyn e i draghi antichi. Le ceneri di Kristoff descrivono il cavaliere di Leyndell come devoto agli antichi draghi, capaci di colpire con i fulmini. Dopo la Prima Difesa di Leyndell, la cattura di Godefroy l’Innestato gli valse l’onore della sepoltura nell’Albero Madre. Il culto dei draghi nacque da questa alleanza?', highlighted: true }, { title: 'Le sentinelle draconiche', text: 'Le armi delle sentinelle draconiche sono composte di scaglie, ossa e denti dei draghi antichi. La loro descrizione conferma che il fulmine dei draghi antichi è particolarmente efficace contro i draghi moderni.', highlighted: true }, { title: 'Sigillo della comunione draconica', text: 'Il sigillo trovato nella Tomba dell’eroe degli Acriti potenzia gli incantesimi della comunione e usa anche l’Arcano. La descrizione dice che il cuore sacrificato e divorato concede potere: questa pratica è così primordiale che il termine «incantesimo» sarebbe improprio.', highlighted: true }],
+    textSections: [{ title: 'Godwyn, Fortissax e Kristoff', text: 'Un cimitero di spade ad Altus ricorda la mattanza dei draghi antichi: Godwyn l’Aureo lottò fino all’ultimo e la sua impresa gli valse l’amicizia del temuto Fortissax. La guerra si concluse con un’alleanza fra Godwyn e i draghi antichi. Le ceneri di Kristoff descrivono il cavaliere di Leyndell come devoto agli antichi draghi, capaci di colpire con i fulmini. Dopo la Prima Difesa di Leyndell, la cattura di Godefroy l’Innestato gli valse l’onore della sepoltura nell’Albero Madre. Il culto dei draghi nacque da questa alleanza?' }, { title: 'Le sentinelle draconiche', text: 'Le armi delle sentinelle draconiche sono composte di scaglie, ossa e denti dei draghi antichi. La loro descrizione conferma che il fulmine dei draghi antichi è particolarmente efficace contro i draghi moderni.' }, { title: 'Sigillo della comunione draconica', text: 'Il sigillo trovato nella Tomba dell’eroe degli Acriti potenzia gli incantesimi della comunione e usa anche l’Arcano. La descrizione dice che il cuore sacrificato e divorato concede potere: questa pratica è così primordiale che il termine «incantesimo» sarebbe improprio.' }],
     imageUrl: './concepts/drago-smarag.png', imageAlt: 'Smarag, drago a due ali ricoperto di scintipietra, soffia una fiamma magica azzurra', imagePosition: '50% 40%',
     gallery: [{ imageUrl: './concepts/grasso-antidrago.png', imageAlt: 'Grasso solidificato preparato con una miscela di pietra ghiaiosa', caption: 'Grasso antidrago · le scaglie perdute feriscono i discendenti' }],
     evidence: ['I draghi moderni discendono dai draghi antichi.', 'Nel passaggio fra le stirpi hanno perduto le scaglie di pietra.', 'Smarag è un drago moderno infuso di scintipietra.', 'Smarag soffia fiamme magiche.'],
@@ -2108,9 +2108,10 @@ const conceptArchive: LoreConcept[] = [
     category: 'Personaggio', state: 'osservato', liveReadStatus: 'da-leggere',
     summary: 'Esploratrice al servizio di Lady Tanith, incaricata di reclutare Senzaluce per la famiglia di Villa Vulcano.',
     body: 'Rya serve Lady Tanith e cerca Senzaluce dal cuore saldo per la famiglia di Villa Vulcano. La sua postura curva resta un tratto inspiegato. Porta un medaglione di grande importanza con il ritratto di una donna straniera; per l’oggetto e il suo ladro vedi Mercante di gamberi.',
+    textSections: [{ title: 'Rumori oltre le pareti', text: 'Dopo il primo incarico a Villa Vulcano, Rya dice di sentire oltre i muri strani rumori simili a un respiro o allo strisciare di scaglie. Subito si corregge, attribuendoli alla stanchezza.', highlighted: true }],
     imageUrl: './concepts/rya.png', imageAlt: 'Rya in abito verde, con pelle chiarissima e postura curva', imagePosition: '50% 20%',
     evidence: ['Serve Lady Tanith di Villa Vulcano.', 'Recluta Senzaluce per una famiglia di campioni.', 'Attribuisce grande importanza al medaglione rubato.'],
-    questions: ['Che cosa chiederà la famiglia di Villa Vulcano?', 'Chi rappresenta la donna sul medaglione?', 'Qual è la vera natura di Rya?'],
+    questions: ['Che cosa produce i rumori oltre i muri della villa?', 'Chi rappresenta la donna sul medaglione?', 'Qual è la vera natura di Rya?'],
     tags: ['Rya', 'Lady Tanith', 'Villa Vulcano', 'Altopiano di Altus', 'medaglione rubato'], position: { x: 80, y: 96 },
   },
   {
@@ -2143,7 +2144,7 @@ const conceptArchive: LoreConcept[] = [
     liveReadStatus: 'da-leggere',
     summary: 'Presagi umanoidi coperti di corna, molte delle quali mozzate, vestiti di stracci ma ornati d’oro.',
     body: '“Incubi di Red” è il nome dato a questi Presagi. Le corna crescono su molte parti del corpo e sono state mozzate. Indossano vesti povere, simili a stracci da schiavi, ma conservano ornamenti dorati.',
-    textSections: [{ title: 'Le corna dei Presagi', text: 'La Grande Mannaia degli Ammazzapresagi è composta da corna di Presagio amputate. Gli Incubi di Red sono Presagi e le loro corna mozzate mostrano le conseguenze di questa pratica.', highlighted: true }],
+    textSections: [{ title: 'Le corna dei Presagi', text: 'La Grande Mannaia degli Ammazzapresagi è composta da corna di Presagio amputate. Gli Incubi di Red sono Presagi e le loro corna mozzate mostrano le conseguenze di questa pratica.' }],
     imageUrl: './concepts/incubi-di-red.jpg',
     imageAlt: 'Creatura umanoide massiccia con corna mozzate, stracci e ornamenti dorati',
     imagePosition: '50% 25%',
@@ -2173,7 +2174,7 @@ const conceptArchive: LoreConcept[] = [
     category: 'Tema', state: 'osservato', liveReadStatus: 'da-leggere',
     summary: 'Corruzione legata agli effetti della Morte: deforma i corpi e ha infine ucciso sia D sia Rogier.',
     body: 'Il morbo contamina Rogier dopo il contatto con il cadavere sotto Grantempesta; la Vitalità governa la resistenza ai suoi effetti. Dopo essersi sentito scivolare in un sonno profondo e senza fondo, Rogier viene ritrovato morto. Anche D muore trafitto dallo stesso morbo. Una pustola di carne viene attribuita al Principe della Morte, un tempo Godwyn: il Primo Morto fra i semidei, sepolto fra le radici dell’Albero Madre sotto la capitale.',
-    textSections: [{ title: 'Il morbo colpisce Red', text: 'Quando Red subisce il morbo mortale, muore all’istante trafitta da rami e spine: l’effetto richiama ciò che avevamo visto accadere a Rogier sotto Grantempesta.', highlighted: true }],
+    textSections: [{ title: 'Il morbo colpisce Red', text: 'Quando Red subisce il morbo mortale, muore all’istante trafitta da rami e spine: l’effetto richiama ciò che avevamo visto accadere a Rogier sotto Grantempesta.' }],
     imageUrl: './concepts/pustola-principe-morte.png', imageAlt: 'Pustola scura e deformata attribuita al Principe della Morte',
     evidence: ['Il cadavere sotto Grantempesta mostra gli effetti del morbo.', 'Rogier è morto dopo essere stato sopraffatto dalla contaminazione.', 'D è stato trovato morto, trafitto dal morbo.', 'La pustola del Principe della Morte aumenta la resistenza agli effetti della Morte.', 'Godwyn viene chiamato Primo Morto e Principe della Morte.'],
     questions: ['Il cadavere sotto Grantempesta appartiene a Godwyn o è soltanto una reliquia della congiura?', 'Come si diffonde il morbo mortale?', 'Perché Godwyn sarebbe sepolto fra le radici dell’Albero Madre?'],
@@ -2267,7 +2268,7 @@ const conceptArchive: LoreConcept[] = [
     category: 'Personaggio', state: 'osservato', liveReadStatus: 'da-leggere',
     summary: 'Campione dai capelli rossi, padre di Ranni, Radahn e Rykard con Rennala; in seguito divenne secondo marito di Marika e secondo Elden Lord.',
     body: 'Campione dai capelli rossi, combatté Rennala e poi la sposò; da loro nacquero Ranni, Radahn e Rykard. Al matrimonio ordinò ai precettori magici cariani di coprirsi la bocca con una maschera cucita da filo d’oro, imponendo segretezza assoluta sui loro affari. Dopo l’esilio di Godfrey lasciò Caria, divenne consorte di Marika e secondo Elden Lord. L’Icona di Radagon conferma il volto e soprattutto i capelli rossi; racconta inoltre la sua aspirazione alla completezza, perseguita studiando stregonerie con Rennala e incantesimi con Marika. Il Sigillo di Radagon conserva invece il reticolo già confrontato con la statua maschile osservata in chiesa.',
-    textSections: [{ title: 'Combattimenti rituali', text: 'Il Talismano della spada rituale racconta che i combattimenti in onore dell’Albero Madre erano già scomparsi all’epoca del re consorte Radagon; le arene sopravvivono in ogni terra.' }, { title: 'Fondamentalismo e completezza', text: 'Il Sigillo dell’Ordine Aureo usa fede e intelligenza per gli incantesimi fondamentalisti, mentre l’Arco a puleggia collega quella scuola a matematica e meccanica. Questa unione di studio e fede si collega alla completezza cercata da Radagon secondo la sua Icona.', highlighted: true }],
+    textSections: [{ title: 'Combattimenti rituali', text: 'Il Talismano della spada rituale racconta che i combattimenti in onore dell’Albero Madre erano già scomparsi all’epoca del re consorte Radagon; le arene sopravvivono in ogni terra.' }, { title: 'Fondamentalismo e completezza', text: 'Il Sigillo dell’Ordine Aureo usa fede e intelligenza per gli incantesimi fondamentalisti, mentre l’Arco a puleggia collega quella scuola a matematica e meccanica. Questa unione di studio e fede si collega alla completezza cercata da Radagon secondo la sua Icona.' }],
     imageUrl: './concepts/statua-chiesa-maschile.webp',
     imageAlt: 'Statua maschile osservata in una chiesa e attribuita forse a Radagon o Godfrey',
     gallery: [
@@ -2657,7 +2658,7 @@ const conceptArchive: LoreConcept[] = [
     imageUrl: './concepts/altus-panorama.webp', imageAlt: 'Panorama dorato dell’Altopiano di Altus',
     body: 'La leggidita sul ponte crollato parla di rovine d’oro a est e del sacrilegio del serpente a ovest, attribuendo il dolore che attende a una maledizione di Marika. A est si trova la capitale, a ovest il Monte Gelmir: il nesso è una pista da verificare. La Spada aurea del troll fu data ai giganti minori che combatterono per l’Albero Madre nella guerra contro i Giganti; ora essi hanno perso la ragione e le lame hanno perso la doratura. Il Talismano Granscudo racconta che i cavalieri di Leyndell imitavano le Sentinelle dell’Albero e ponevano lo scudo prima della spada per proteggere ciò che lo merita.',
     textSections: [
-      { title: 'I profumieri della capitale', text: 'Un tempo i profumieri di Leyndell erano speziali rispettati, considerati benedetti. Durante la Disgregazione furono arruolati e sostituirono gli aromi curativi con veleni ed esplosivi. L’arte, prima gelosamente custodita nella capitale, si diffuse nell’Interregno: le bottiglie da profumo sono necessarie per fabbricare i loro preparati.', highlighted: true },
+      { title: 'I profumieri della capitale', text: 'Un tempo i profumieri di Leyndell erano speziali rispettati, considerati benedetti. Durante la Disgregazione furono arruolati e sostituirono gli aromi curativi con veleni ed esplosivi. L’arte, prima gelosamente custodita nella capitale, si diffuse nell’Interregno: le bottiglie da profumo sono necessarie per fabbricare i loro preparati.' },
     ],
     evidence: ['La leggidita nomina rovine d’oro, un serpente e la maledizione di Marika.', 'Giganti minori combatterono per l’Albero Madre.', 'I cavalieri di Leyndell prendevano a modello le Sentinelle.'], questions: ['Il serpente indica qualcosa sul Monte Gelmir?', 'Che cosa significa la maledizione?'], tags: ['Altus', 'leggidita', 'Leyndell', 'Gelmir', 'serpente', 'giganti', 'Sentinelle'], position: { x: 10, y: 93 },
   },
@@ -2665,22 +2666,35 @@ const conceptArchive: LoreConcept[] = [
     id: 'monte-gelmir', name: 'Monte Gelmir e Villa Vulcano', eyebrow: 'La guerra sul monte', category: 'Luogo', state: 'osservato', liveReadStatus: 'da-leggere',
     summary: 'Sul Monte Gelmir le truppe della capitale affrontano le macchine che difendono il monte e Villa Vulcano.',
     body: 'Sul Monte Gelmir osserviamo i soldati della capitale combattere contro soldati marionetta, vergini di ferro dei torturatori e altri meccanismi schierati a difesa del monte e di Villa Vulcano. Non abbiamo visto un vero esercito di soldati fra i difensori. Patches ci ha avvertito che a Villa Vulcano i Senzaluce vengono cacciati come animali.',
+    textSections: [{ title: 'La famiglia della villa', text: 'Lady Tanith guida una famiglia di ribelli che rifiuta la Grazia e combatte l’Albero Madre dando la caccia ad altri Senzaluce. Nella villa Red incontra Tanith, Rya, Diallos e Bernahl; un passaggio segreto sembra condurre oltre le stanze accessibili. Lo spirito nel corridoio racconta del serpente e di Rykard: vedi il fascicolo del pretore.', highlighted: true }],
     imageUrl: './concepts/monte-gelmir.webp', imageAlt: 'Monte Gelmir e Villa Vulcano nel paesaggio vulcanico',
     evidence: ['I soldati della capitale combattono sul Monte Gelmir.', 'Le difese comprendono marionette, vergini di ferro e altri meccanismi.', 'Patches avverte che a Villa Vulcano si dà la caccia ai Senzaluce.'],
     questions: ['Che cosa cerca la capitale sul monte?', 'Chi controlla le macchine di Villa Vulcano?'], tags: ['Monte Gelmir', 'Villa Vulcano', 'Leyndell', 'marionette', 'vergini di ferro', 'Patches'], position: { x: 30, y: 95 },
   },
+  {
+    id: 'tanith', name: 'Lady Tanith', eyebrow: 'Signora di Villa Vulcano', category: 'Personaggio', state: 'osservato', liveReadStatus: 'da-leggere',
+    summary: 'Padrona di Villa Vulcano, guida una famiglia di ribelli che si oppone all’Albero Madre e alle Due Dita.',
+    body: 'Tanith invita i Senzaluce a rifiutare il peso della Grazia e i dogmi delle Dita per unirsi alla guerra contro l’Albero Madre. Consegna la chiave del salotto e affida ai nuovi membri lettere con incarichi di caccia. Chi rifiuta di uccidere i propri simili deve lasciare la villa: per lei il cammino del campione richiede mani sporche e una strada macchiata.',
+    imageUrl: './concepts/tanith.webp', imageAlt: 'Lady Tanith seduta sul trono di Villa Vulcano',
+    evidence: ['Guida Villa Vulcano.', 'Invita i Senzaluce a ribellarsi all’Albero Madre.', 'Assegna incarichi di caccia ai propri simili.'], questions: ['Qual è il legame di Tanith con Rykard?', 'Quale scopo persegue la ribellione?'], tags: ['Tanith', 'Villa Vulcano', 'ribelli', 'Albero Madre', 'Grazia'], position: { x: 70, y: 95.4 },
+  },
+  {
+    id: 'rykard', name: 'Pretore Rykard', eyebrow: 'Il signore e il serpente', category: 'Personaggio', state: 'osservato', liveReadStatus: 'da-leggere',
+    summary: 'Figlio di Rennala e Radagon e signore di Villa Vulcano: uno spirito racconta che si è dato a un grande serpente.',
+    body: 'Rykard è figlio di Rennala e Radagon e fratello di Ranni e Radahn. Il set dei cavalieri del Gelmir, un tempo fedeli al pretore, porta un cimiero di piume rosse che celebra la discendenza da Radagon; per ora non abbiamo incontrato questi cavalieri vivi. Rykard riportò in uso gli antichi malefici del Gelmir come stregonerie di magma: Proiettile magmatico è la prima stregoneria di fuoco trovata da Red.',
+    textSections: [{ title: 'La supplica dello spirito', text: 'Uno spirito nel corridoio dice che Rykard si è dato al grande serpente e ne è stato divorato. Le sue ambizioni blasfeme, un tempo degne di un sovrano, sarebbero precipitate in una voracità degradante. Lo spirito chiede a Red di uccidere il serpente e dice di aver lasciato una lancia ammazza-serpenti nella camera del lord.' }],
+    evidence: ['È figlio di Rennala e Radagon.', 'I cavalieri del Gelmir gli erano fedeli.', 'Rinnovò gli antichi malefici del Gelmir come stregonerie di magma.', 'Uno spirito racconta che si è dato al serpente.'], questions: ['Che cosa rimane delle ambizioni di Rykard?', 'Dove conduce il passaggio segreto della villa?'], tags: ['Rykard', 'Radagon', 'Rennala', 'Gelmir', 'Villa Vulcano', 'serpente', 'magma'], position: { x: 90, y: 93.6 },
+  },
+  {
+    id: 'bernahl', name: 'Bernahl il ribelle', eyebrow: 'Cacciatore di Senzaluce', category: 'Personaggio', state: 'osservato', liveReadStatus: 'da-leggere',
+    summary: 'Ribelle di Villa Vulcano che avverte Red del peso della caccia ai propri simili e insegna arti di guerra.',
+    body: 'Bernahl descrive Villa Vulcano come un covo di ribelli che disprezzano la Grazia e uccidono altri Senzaluce. Avverte Red che quella strada è blasfema e porta a una morte miserabile. Dopo il primo incarico si presenta di nuovo come ribelle e offre le arti di guerra della loro caccia. Per lui i ribelli diventano predatori per sottrarre potere ai propri simili e innalzare la bandiera della rivolta.',
+    evidence: ['È un ribelle di Villa Vulcano.', 'Descrive la caccia ai Senzaluce come una via blasfema.', 'Insegna arti di guerra dopo il primo incarico.'], questions: ['Che cosa ha portato Bernahl a scegliere la ribellione?'], tags: ['Bernahl', 'Villa Vulcano', 'ribelli', 'Grazia', 'arti di guerra'], position: { x: 10, y: 88 },
+  },
 ]
 
-const currentEpisodeConceptIds = new Set<string>([
-  'assassine-neri-coltelli', 'albero-madre', 'godrick-innestato', 'mangiasterco', 'draghi-antichi', 'morbo-mortale',
-  'grazia', 'melina', 'sellia',
-  'regina-marika', 'spiriti', 'corhyn', 'ordine-aureo', 'bestia-meteoritica', 'patches', 'incubi-di-red', 'radagon', 'altus-indizi-aurei', 'monte-gelmir', 'gideon-ofnir',
-])
-const currentEpisodeUpdatedConceptIds = new Set<string>([
-  'assassine-neri-coltelli', 'albero-madre', 'godrick-innestato', 'mangiasterco', 'draghi-antichi', 'morbo-mortale',
-  'grazia', 'melina', 'sellia',
-  'regina-marika', 'spiriti', 'corhyn', 'ordine-aureo', 'bestia-meteoritica', 'patches', 'incubi-di-red', 'radagon', 'altus-indizi-aurei', 'gideon-ofnir',
-])
+const currentEpisodeConceptIds = new Set<string>(['gurranq', 'mangiasterco', 'diallos', 'rya', 'monte-gelmir', 'tanith', 'rykard', 'bernahl'])
+const currentEpisodeUpdatedConceptIds = new Set<string>(['gurranq', 'mangiasterco', 'diallos', 'rya', 'monte-gelmir'])
 
 export const concepts: LoreConcept[] = conceptArchive.map((concept) => ({
   ...concept,
@@ -2691,6 +2705,11 @@ export const concepts: LoreConcept[] = conceptArchive.map((concept) => ({
 }))
 
 export const connections: LoreConnection[] = [
+  { id: 'gelmir-tanith', from: 'monte-gelmir', to: 'tanith', label: 'padrona della villa', note: 'Tanith guida la famiglia di Villa Vulcano.', kind: 'traccia' },
+  { id: 'gelmir-rykard', from: 'monte-gelmir', to: 'rykard', label: 'signore del Gelmir', note: 'I cavalieri del Gelmir erano fedeli al pretore Rykard.', kind: 'traccia' },
+  { id: 'tanith-bernahl', from: 'tanith', to: 'bernahl', label: 'ribelli della villa', note: 'Bernahl è uno dei ribelli della famiglia di Villa Vulcano.', kind: 'traccia' },
+  { id: 'rykard-radagon', from: 'rykard', to: 'radagon', label: 'padre e figlio', note: 'Il cimiero dei cavalieri del Gelmir celebra la discendenza di Rykard da Radagon.', kind: 'traccia' },
+  { id: 'rykard-rennala', from: 'rykard', to: 'rennala', label: 'madre e figlio', note: 'Rykard è figlio della regina Rennala e fratello di Ranni e Radahn.', kind: 'traccia' },
   { id: 'dominula-apostolo', from: 'dominula', to: 'apostolo-sacriderma', label: 'rito in suo onore', note: 'Le celebranti pregano verso l’Apostolo e celebrano un rito macabro in suo onore.', kind: 'traccia' },
   { id: 'apostolo-maliketh', from: 'apostolo-sacriderma', to: 'maliketh-lama-nera', label: 'fiamma e morte', note: 'La fiamma nera perse il vero potere quando Maliketh sigillò la Morte Fatidica.', kind: 'traccia' },
   { id: 'altus-leyndell', from: 'altus-indizi-aurei', to: 'leyndell', label: 'verso est', note: 'La leggidita indica rovine d’oro a est; la capitale si trova in quella direzione.', kind: 'ipotesi' },

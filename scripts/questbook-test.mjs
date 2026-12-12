@@ -16,25 +16,25 @@ try {
   await page.getByRole('heading', { name: 'I offer you an accord', exact: true }).waitFor()
   assert.deepEqual(await page.locator('.quest-index-link').evaluateAll(links => links.map(link => link.dataset.questId)), [
     'melina', 'big-boys', 'varre', 'boc', 'alexander', 'sellen', 'blaidd', 'rogier', 'fia', 'roderika',
-    'd', 'kenneth', 'gurranq', 'edgar-irina', 'nepheli', 'diallos', 'patches', 'yura', 'hyetta', 'thops', 'rya', 'ehi-cuggi', 'valchiria', 'terra-promessa', 'cogito-ergo-sum', 'maledire-il-mondo',
+    'd', 'kenneth', 'gurranq', 'edgar-irina', 'nepheli', 'diallos', 'patches', 'yura', 'hyetta', 'thops', 'rya', 'ehi-cuggi', 'valchiria', 'terra-promessa', 'cogito-ergo-sum', 'maledire-il-mondo', 'recusants',
   ])
-  assert.equal(await page.locator('.quest-index-link.is-aggiornata').count(), 4)
+  assert.equal(await page.locator('.quest-index-link.is-aggiornata').count(), 5)
   assert.equal(await page.locator('.quest-index-link.is-nuova').count(), 1)
-  assert.equal(await page.locator('.quest-index-update--aggiornata').count(), 4)
+  assert.equal(await page.locator('.quest-index-update--aggiornata').count(), 5)
   assert.equal(await page.locator('.quest-index-update--nuova').count(), 1)
   assert.deepEqual(await page.locator('.quest-index-update--advice').evaluateAll(badges => badges.map(badge => ({
     id: badge.closest('.quest-index-link')?.dataset.questId,
     label: badge.textContent,
   }))), [
     { id: 'nepheli', label: 'CONSIGLI' },
-    { id: 'diallos', label: 'CONSIGLI' },
     { id: 'hyetta', label: 'CONSIGLI' },
     { id: 'valchiria', label: 'CONSIGLI' },
     { id: 'terra-promessa', label: 'CONSIGLI' },
     { id: 'cogito-ergo-sum', label: 'CONSIGLI' },
+    { id: 'maledire-il-mondo', label: 'CONSIGLI' },
   ])
   assert.equal(await page.getByRole('searchbox', { name: 'Cerca una quest' }).isDisabled(), false)
-  assert.match(await page.locator('.questbook-count').textContent(), /19 in corso/)
+  assert.match(await page.locator('.questbook-count').textContent(), /20 in corso/)
   assert.equal(await page.locator('.quest-next-step').count(), 0)
   assert.equal(await page.locator('.quest-status').textContent(), 'Terminata')
   assert.match(await page.locator('.quest-whereabouts').textContent(), /Leyndell.*Albero Madre/is)
@@ -127,7 +127,7 @@ try {
   await page.locator('.quest-portrait img').evaluate(image => image.decode())
 
   const newQuests = [
-    { id: 'alexander', title: 'Amico Vaso', lastSeen: 'Sopra Vasburgo, Liurnia', destination: 'Monte infuocato a nord', step: /festival.*incrina.*resti.*vasi d’olio.*rafforzare/is, links: 3, image: true },
+    { id: 'alexander', title: 'Amico Vaso', lastSeen: 'Sopra Vasburgo, Liurnia', destination: 'Monte Gelmir, nella zona di lava sotto Villa Vulcano', step: /festival.*incrina.*resti.*vasi d’olio.*rafforzare/is, links: 3, image: true },
     { id: 'sellen', title: 'Maestra di stelle', lastSeen: 'Sepolcride centrale', destination: 'Non ancora nota', step: /seconda figura identica a Sellen.*fantoccio.*Seluvis/is, links: 3, image: true },
     { id: 'blaidd', title: 'Era delle Stelle', lastSeen: 'Altare della Luna, Liurnia', destination: 'Non ancora nota', step: /tesoro di Nokron.*sentiero oscuro.*statuetta.*Torre di Studio.*corpo.*Marchio.*Seluvis.*Ainsel.*Ombre funeste.*Nokstella.*sembianze di Blaidd.*Anello della Luna Nera.*bara.*Astel.*ascensore.*Anello della Luna Nera.*boss finale.*Blaidd.*Spadone reale/is, links: 19, image: true, gallery: 13, status: 'Terminata' },
     { id: 'rogier', title: 'Beata ignoranza', lastSeen: 'Tavola Rotonda', destination: 'Non ancora nota', step: /Grafopugnale Nero.*Principessa Lunare Ranni.*corpo abbandonato.*morte di Rogier.*fratello minore/is, links: 11, image: true, status: 'Terminata' },
@@ -138,19 +138,18 @@ try {
     { id: 'gurranq', title: 'Consumare la morte', lastSeen: 'Santuario Ferino, Dracotumulo', destination: 'Santuario Ferino', step: /occhio per trovare le radici mortali.*Sigillo artiglio.*piaga delle radici/is, links: 5, image: true },
     { id: 'edgar-irina', title: 'Insurrezione', lastSeen: 'Capanna del Vendicatore, Liurnia', destination: 'Non ancora nota', step: /Irina morta.*Edgar il Vendicatore.*Uva di Shabriri/is, links: 5, image: true, gallery: 2, status: 'Terminata' },
     { id: 'nepheli', title: 'Via col vento', lastSeen: 'Tavola Rotonda', destination: 'Non ancora nota', step: /Gideon.*padre adottivo.*pozione.*Seluvis.*massacro.*Re Falco/is, links: 7, image: true, gallery: 1 },
-    { id: 'diallos', title: 'Vocazione', lastSeen: 'Città del Cancello dell’Accademia, Liurnia', destination: 'Non ancora nota', step: /Lanya.*giuramento degli Hoslow.*ribelli.*vendicarla/is, links: 1, image: true },
+    { id: 'diallos', title: 'Vocazione', lastSeen: 'Villa Vulcano, Monte Gelmir', destination: 'Non ancora nota', step: /Lanya.*giuramento degli Hoslow.*ribelli.*vendicarla/is, links: 1, image: true },
     { id: 'patches', title: 'Con amici come questi', lastSeen: 'Monte Gelmir', destination: 'Non ancora nota', step: /trappola di trasferimento.*pietre arcobaleno.*calcio.*Villa Vulcano/is, links: 1, image: true },
     { id: 'yura', title: 'Il cacciatore solitario', lastSeen: 'Seconda Chiesa di Marika, Altus', destination: 'Non ancora nota', step: /Nerijus.*Montecorvo.*Eleonora.*Seconda Chiesa/is, links: 1, image: true, status: 'Terminata' },
     { id: 'hyetta', title: 'Grant Us Eyes', lastSeen: 'Ponte della Città del Cancello, Liurnia Lacustre', destination: 'Non ancora nota', step: /bulbi oculari.*Rovine Purificate.*occhi umani.*disgusto/is, links: 5, image: true, gallery: 2 },
     { id: 'thops', title: 'Un maestro senza allievo', lastSeen: 'Accademia di Raya Lucaria', destination: 'Non ancora nota', step: /seconda chiave.*lacrime.*Barriera di Thops.*nuova Epitome/is, links: 4, image: true, gallery: 1, status: 'Terminata' },
-    { id: 'rya', title: 'Family’s complicated', lastSeen: 'Centro di Liurnia Lacustre', destination: 'Altopiano di Altus', step: /medaglione.*Mercante di gamberi.*Villa Vulcano.*Due vie verso Altus/is, links: 4, image: true, gallery: 1 },
+    { id: 'rya', title: 'Family’s complicated', lastSeen: 'Villa Vulcano, Monte Gelmir', destination: 'Villa Vulcano', step: /medaglione.*Mercante di gamberi.*Villa Vulcano.*Due vie verso Altus/is, links: 4, image: true, gallery: 1 },
     { id: 'ehi-cuggi', title: 'EHI CUGGI', lastSeen: 'Vasburgo, Liurnia Lacustre', destination: 'Non ancora nota', step: /Potentato.*assoluzione|assoluzione/is, links: 4, image: true },
     { id: 'valchiria', title: 'Valchiria', lastSeen: 'Collina prospiciente l’Albero Madre, a nord delle Rovine di Lux', destination: 'A nord, oltre l’Albero Madre', step: /Gowry.*uomini-insetto.*O’Neil.*ago d’oro puro.*divinità esterne.*Cimelio.*neonata.*confine.*evoc/is, links: 6, image: true, gallery: 2 },
     { id: 'terra-promessa', title: 'Terra Promessa', lastSeen: 'Grotta a ovest delle Rovine di Laskyar', destination: 'Albero Sacro di Miquella', step: /Albus.*Ensha.*Latenna.*Castel Sol.*Lobo/is, links: 4, image: true, gallery: 1 },
   ]
   const trainerAdviceByQuest = {
     nepheli: /dopo la capitale/i,
-    diallos: /Villa Vulcano.*invito di Rya/i,
     valchiria: /Castello nella palude/i,
     hyetta: /Consegnale l’occhio di Vyke/i,
     'terra-promessa': /dopo la capitale/i,
@@ -172,7 +171,7 @@ try {
     }
     assert.equal(await page.locator('.quest-status').textContent(), quest.status || 'In corso')
     if (['sellen', 'kenneth', 'nepheli'].includes(quest.id)) assert.match(await page.locator('.quest-next-step').textContent(), /Pista da verificare/)
-    if (['blaidd', 'rogier', 'roderika', 'edgar-irina', 'patches', 'thops', 'yura'].includes(quest.id)) {
+    if (['blaidd', 'rogier', 'roderika', 'edgar-irina', 'patches', 'thops', 'yura', 'diallos', 'rya'].includes(quest.id)) {
       assert.equal(await page.locator('.quest-next-step').count(), 0, 'No invented follow-up for an unknown destination')
     }
     if (trainerAdviceByQuest[quest.id]) {
@@ -189,9 +188,7 @@ try {
     if (quest.id === 'd') assert.equal(await page.locator('.quest-next-step').count(), 0, 'Nessun prossimo passo inventato per D')
     if (quest.id === 'fia') assert.match(await page.locator('.quest-next-step').textContent(), /Riferire alla Tavola Rotonda/i)
     if (quest.id === 'gurranq') assert.match(await page.locator('.quest-next-step').textContent(), /radici mortali/)
-    if (quest.id === 'diallos') assert.match(await page.locator('.quest-next-step').textContent(), /dimora nascosta dei ribelli/)
     if (quest.id === 'hyetta') assert.match(await page.locator('.quest-next-step').textContent(), /dialogo.*ultima posizione/i)
-    if (quest.id === 'rya') assert.match(await page.locator('.quest-next-step').textContent(), /Cercare Rya.*Villa Vulcano/i)
     if (quest.id === 'ehi-cuggi') assert.match(await page.locator('.quest-next-step').textContent(), /mani.*Potentato|Potentato/i)
     if (quest.id === 'valchiria') assert.match(await page.locator('.quest-next-step').textContent(), /Cercare nuovi indizi.*Malenia/is)
     if (quest.id === 'edgar-irina') {
@@ -210,8 +207,14 @@ try {
   await page.locator('[data-quest-id="maledire-il-mondo"]').click()
   await page.getByRole('heading', { name: 'Maledire il mondo', exact: true }).waitFor()
   assert.match(await page.locator('.quest-history').textContent(), /Mangiasterco.*maledizione.*Roderika.*spiriti.*semenzaio/is)
-  assert.equal(await page.locator('.quest-next-step').count(), 0)
+  assert.match(await page.locator('.quest-next-step').textContent(), /fogne.*capitale/i)
+  await page.getByRole('button', { name: /Consiglio di Trainer/ }).click()
+  assert.match(await page.locator('.quest-trainer-copy').textContent(), /pozzi.*capitale/i)
   await page.locator('.quest-portrait img').evaluate(image => image.decode())
+  await page.locator('[data-quest-id="recusants"]').click()
+  await page.getByRole('heading', { name: 'Recusants', exact: true }).waitFor()
+  assert.match(await page.locator('.quest-history').textContent(), /Tanith.*primo incarico.*galleria segreta.*spirito.*serpente/is)
+  assert.match(await page.locator('.quest-next-step').textContent(), /camera del lord.*lancia/i)
   await page.getByRole('button', { name: 'Chiuse', exact: true }).click()
   assert.equal(await page.locator('.quest-index-link').count(), 7)
   assert.equal(await page.locator('[data-quest-id="blaidd"]').count(), 1)
@@ -221,7 +224,7 @@ try {
   assert.equal(await page.locator('[data-quest-id="thops"]').count(), 1)
   assert.equal(await page.locator('[data-quest-id="ehi-cuggi"]').count(), 0, 'EHI CUGGI was absolved and reopened')
   await page.getByRole('button', { name: 'In corso', exact: true }).click()
-  assert.equal(await page.locator('.quest-index-link').count(), 19)
+  assert.equal(await page.locator('.quest-index-link').count(), 20)
   assert.equal(await page.locator('[data-quest-id="edgar-irina"]').count(), 0)
   await page.getByRole('button', { name: 'Chiuse', exact: true }).click()
   await page.locator('[data-quest-id="edgar-irina"]').click()
@@ -249,7 +252,7 @@ try {
   await page.setViewportSize({ width: 375, height: 812 })
   await page.goto(`${baseUrl}#/questbook`, { waitUntil: 'networkidle' })
   await page.locator('.quest-index').waitFor()
-  assert.equal(await page.locator('.quest-index-link.is-aggiornata').count(), 4)
+  assert.equal(await page.locator('.quest-index-link.is-aggiornata').count(), 5)
   assert.equal(await page.locator('.quest-index-link.is-nuova').count(), 1)
   assert.equal(await page.locator('.quest-index-update--advice').count(), 6)
   assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth))
@@ -275,7 +278,7 @@ try {
   await page.locator('a.nav-tab[href="#/build"]').click()
   await page.locator('.build-lab').waitFor()
   await page.locator('a.nav-tab[href="#/board"]').click()
-  assert.equal(await page.getByRole('button', { name: '20 da leggere', exact: true }).isDisabled(), false)
+  assert.equal(await page.getByRole('button', { name: '8 da leggere', exact: true }).isDisabled(), false)
   assert.deepEqual(errors, [])
   await page.close()
 
@@ -370,7 +373,7 @@ try {
   await fixturePage.goto('http://127.0.0.1:4187/#/questbook/non-esiste')
   await fixturePage.getByRole('heading', { name: 'Quest non trovata' }).waitFor()
   assert.deepEqual(errors, [])
-  console.log('Questbook passed: nineteen active quests, seven complete, five quest updates, six Trainer hints, persistent Big Boys tracker, responsive navigation, filters, deep links, photos, mobile and large text.')
+  console.log('Questbook passed: twenty active quests, seven complete, six quest updates, six Trainer hints, persistent Big Boys tracker, responsive navigation, filters, deep links, photos, mobile and large text.')
 } finally {
   await browser.close()
   await fixtureServer?.close()
