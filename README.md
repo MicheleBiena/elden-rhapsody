@@ -39,6 +39,10 @@ identità, lore e ipotesi sulla lavagna;
 azioni compiute, posizioni e prossimi passi nel Questbook. Quando un fatto è già
 spiegato altrove, il testo rimanda alla scheda dedicata.
 
+La revisione delle vecchie piste aggiorna anche Ranni e la Runa della Morte, le
+principesse cariane, il ritorno delle anime, Mohg e le Dita Sanguinanti. Restano
+aperte le domande che gli appunti della run non hanno ancora risolto.
+
 ### Questbook
 
 Il Questbook è il diario della partita. Per ogni incarico registra soltanto i

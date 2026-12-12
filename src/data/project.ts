@@ -30,7 +30,8 @@ const conceptArchive: LoreConcept[] = [
     liveReadStatus: 'gia-letto',
     summary:
       'Congiura in cui un frammento della Runa della Morte fu impresso nelle lame delle Assassine dei Neri Coltelli e Godwyn fu il primo semidio a morire.',
-    body: 'Nell’Età dell’Oro dell’Albero Madre un frammento della Runa della Morte venne rubato e Godwyn l’Aureo divenne il primo semidio ucciso. Rogier considera la congiura il catalizzatore dello Shattering; in seguito comparvero le radici mortali. Per esecutrici e rito vedi Assassine dei Neri Coltelli; per la mandante indicata dal Grafopugnale vedi Ranni e Stregone Rogier.',
+    body: 'Nell’Età dell’Oro dell’Albero Madre un frammento della Runa della Morte venne rubato e Godwyn l’Aureo divenne il primo semidio ucciso. Ranni rivela di aver sottratto il frammento per liberarsi del controllo delle Due Dita e della propria carne empirea. Rogier considera la congiura il catalizzatore dello Shattering; in seguito comparvero le radici mortali. Per esecutrici e rito vedi Assassine dei Neri Coltelli; per le ricerche sul Grafopugnale vedi Stregone Rogier.',
+    bodyHighlights: ['Ranni rivela di aver sottratto il frammento per liberarsi del controllo delle Due Dita e della propria carne empirea.'],
     imageUrl: './concepts/notte-neri-coltelli.webp',
     imageAlt: 'Godwyn l’Aureo circondato dagli assassini durante la Notte dei Neri Coltelli',
     evidence: [
@@ -41,7 +42,7 @@ const conceptArchive: LoreConcept[] = [
       'Le assassine erano donne discendenti della Città Eterna, celate da mantelli che ingannavano lo sguardo.',
       'Secondo l’esame di Rogier, il rito conserva il nome di Ranni.',
     ],
-    questions: ['Chi rubò materialmente il frammento a Maliketh?', 'Qual era il movente di Ranni?', 'Quale verità completa nasconde la congiura?'],
+    questions: ['Quale ruolo ebbero le Assassine nella congiura?', 'Quale verità completa nasconde la congiura?'],
     tags: ['story trailer', 'Godwyn', 'assassinio', 'radici mortali', 'Assassine dei Neri Coltelli', 'Ranni'],
     position: { x: 63, y: 7 },
   },
@@ -50,12 +51,13 @@ const conceptArchive: LoreConcept[] = [
     name: 'Runa della Morte',
     eyebrow: 'Indizio ancora oscuro',
     category: 'Indizio',
-    state: 'da-verificare',
+    state: 'osservato',
     liveReadStatus: 'gia-letto',
     summary: 'Un suo frammento venne sottratto a Maliketh, la Lama Nera, e impiegato nella congiura che uccise Godwyn.',
-    body: 'Qualcuno sottrasse un frammento della Runa della Morte a Maliketh, la Lama Nera. Il Grafopugnale Nero mostra che un rito specifico ne impresse il potere nelle lame delle assassine; Rogier sostiene che l’impronta conservi le tracce di chi officiò il rito.',
+    body: 'Ranni rivela di aver sottratto un frammento della Runa della Morte a Maliketh, la Lama Nera. Il Grafopugnale Nero mostra che un rito specifico ne impresse il potere nelle lame delle assassine; Rogier sostiene che l’impronta conservi le tracce di chi officiò il rito.',
+    bodyHighlights: ['Ranni rivela di aver sottratto un frammento della Runa della Morte a Maliketh, la Lama Nera.'],
     evidence: ['Un frammento venne rubato a Maliketh, la Lama Nera.', 'La congiura lo lega alla prima morte registrata di un semidio.', 'Un rito ne impresse il potere nelle lame delle assassine.'],
-    questions: ['Che cos’è esattamente?', 'Chi rubò materialmente il frammento?', 'Perché Maliketh viene chiamato Lama Nera?'],
+    questions: ['Che cos’è esattamente la Runa della Morte?', 'Perché Maliketh viene chiamato Lama Nera?'],
     imageUrl: './concepts/radice-mortale.png',
     imageAlt: 'Una radice mortale nera e contorta, manifestazione della Morte rubata',
     tags: ['runa', 'morte', 'mistero'],
@@ -92,7 +94,7 @@ const conceptArchive: LoreConcept[] = [
       },
     ],
     evidence: ['Il gruppo era composto interamente da donne.', 'Discendevano dalla Città Eterna.', 'Indossavano armature d’argento e mantelli che confondevano la vista.', 'Le loro lame erano intrise del potere della Runa della Morte.'],
-    questions: ['Chi rubò il frammento a Maliketh?', 'Perché le assassine parteciparono alla congiura?', 'Che rapporto avevano con Ranni?'],
+    questions: ['Perché le assassine parteciparono alla congiura?', 'Che rapporto avevano con Ranni?'],
     tags: ['Assassine dei Neri Coltelli', 'Città Eterna', 'Runa della Morte', 'Grafopugnale Nero', 'D'],
     position: { x: 10, y: 96 },
   },
@@ -407,7 +409,8 @@ const conceptArchive: LoreConcept[] = [
     liveReadStatus: 'da-leggere',
     summary:
       'Esiliati dall’Interregno e poi richiamati dalla luce dorata, seguono la Grazia alla ricerca dell’Elden Ring.',
-    body: 'I Senzaluce sono morti che ancora vivono, richiamati nell’Interregno dalla Grazia. Gli echi di Marika descrivono guerrieri privati dell’oro negli occhi, esiliati con Godfrey e destinati a tornare dopo la morte verso l’Elden Ring: l’identificazione con i Senzaluce è forte, ma non ancora esplicita. Le Vergini delle Dita trasformano per loro le rune in forza.',
+    body: 'I Senzaluce sono morti che ancora vivono, richiamati nell’Interregno dalla Grazia. Gli echi di Marika descrivono i guerrieri di Godfrey privati della Grazia, esiliati e richiamati dopo la morte verso l’Elden Ring. Le Vergini delle Dita trasformano per loro le rune in forza.',
+    bodyHighlights: ['Gli echi di Marika descrivono i guerrieri di Godfrey privati della Grazia, esiliati e richiamati dopo la morte verso l’Elden Ring.'],
     imageUrl: './concepts/senzaluce.jpg',
     imageAlt: 'Un Senzaluce davanti a una figura illuminata in un ambiente sotterraneo',
     evidence: [
@@ -421,7 +424,6 @@ const conceptArchive: LoreConcept[] = [
     ],
     questions: [
       'In che senso sono morti che ancora vivono?',
-      'I Senzaluce sono i guerrieri di Godfrey ai quali parla Marika?',
       'Perché una nave rimase indietro?',
     ],
     tags: ['Senzaluce', 'Interregno', 'Grazia', 'Elden Ring', 'esilio', 'Marika', 'Godfrey'],
@@ -1020,17 +1022,17 @@ const conceptArchive: LoreConcept[] = [
     name: 'Spiriti',
     eyebrow: 'Eroi che non ritornano',
     category: 'Tema',
-    state: 'da-verificare',
+    state: 'osservato',
     liveReadStatus: 'da-leggere',
     summary:
       'Spiriti di eroi che, secondo le descrizioni raccolte, non ritornano all’Albero Madre.',
-    body: 'Le ceneri descrivono gli spiriti evocabili come eroi che non ritornano all’Albero Madre. La formulazione fa nascere una domanda: il ritorno all’albero potrebbe essere il destino normale dei morti, mentre questi spiriti ne restano esclusi.',
+    body: 'Le ceneri descrivono gli spiriti evocabili come eroi che non ritornano all’Albero Madre. La maledizione del semenzaio rivela che le anime dei morti possono tornare all’Albero Madre e che la maledizione impedisce loro questo ritorno.',
+    bodyHighlights: ['La maledizione del semenzaio rivela che le anime dei morti possono tornare all’Albero Madre e che la maledizione impedisce loro questo ritorno.'],
     textSections: [{ title: 'Oleg, cavaliere esiliato', text: 'Le ceneri trovate nella Tomba dell’eroe degli Acriti chiamano Oleg una delle due Ali della Tempesta. Dopo l’esilio attirò l’attenzione di Morgott, il Lord Benedetto dalla Grazia e sovrano di Leyndell. Red, chiedi a Gideon Ofnir che cosa sa di Morgott: stiamo per raggiungerlo.' }],
     imageUrl: './concepts/spiriti.jpg',
     imageAlt: 'Tre figure spettrali rappresentano differenti evocazioni spirituali',
     evidence: ['Le descrizioni affermano che questi eroi non ritornano all’Albero Madre.'],
     questions: [
-      'I morti normalmente ritornano in spirito all’Albero Madre?',
       'Perché alcuni eroi restano evocabili?',
     ],
     tags: ['spiriti', 'ceneri', 'Albero Madre', 'morte'],
@@ -1902,10 +1904,11 @@ const conceptArchive: LoreConcept[] = [
     id: 'margit', name: 'Margit il Presagio', eyebrow: 'Guardiano di Grantempesta',
     category: 'Personaggio', state: 'osservato', liveReadStatus: 'da-leggere',
     summary: 'Figura a guardia di Grantempesta che ostacola i Senzaluce resi audaci dalla fiamma dell’ambizione.',
-    body: 'Margit ostacola i Senzaluce resi audaci dalla “fiamma dell’ambizione” e associa la propria minaccia alla notte. Il significato del titolo di Presagio e l’autorità che rappresenta restano ignoti.',
+    body: 'Margit ostacola i Senzaluce resi audaci dalla “fiamma dell’ambizione” e associa la propria minaccia alla notte. Come gli Incubi di Red, è un Presagio: la Grande Mannaia degli Ammazzapresagi rivela che i Presagi hanno corna. Resta da capire quale autorità rappresenti a Grantempesta.',
+    bodyHighlights: ['Come gli Incubi di Red, è un Presagio: la Grande Mannaia degli Ammazzapresagi rivela che i Presagi hanno corna.'],
     imageUrl: './concepts/margit.png', imageAlt: 'Margit con corna sul volto, mantello e un grande bastone', imagePosition: '50% 20%',
     evidence: ['Riconosce i Senzaluce e la ricerca dell’Elden Ring.', 'Vuole frenare la fiamma dell’ambizione.', 'È posto a guardia di Grantempesta.'],
-    questions: ['Che cosa significa Presagio?', 'Per conto di chi difende l’accesso?', 'Che cosa intende con la minaccia della notte?'],
+    questions: ['Per conto di chi difende l’accesso?', 'Che cosa intende con la minaccia della notte?'],
     tags: ['Margit', 'Presagio', 'Grantempesta', 'ambizione', 'Senzaluce'], position: { x: 30, y: 95.5 },
   },
   {
@@ -1920,12 +1923,13 @@ const conceptArchive: LoreConcept[] = [
   },
   {
     id: 'principesse-cariane', name: 'Principesse cariane', eyebrow: 'Indizio da una tecnica',
-    category: 'Tema', state: 'da-verificare', liveReadStatus: 'da-leggere',
-    summary: 'Citate nella descrizione di Spinning Weapon come utilizzatrici di una tecnica difensiva che fa levitare e ruotare un’arma.',
-    body: 'Il nome emerge da Spinning Weapon, proposta nel negozio di Rogier. L’arma sospesa ruota violentemente e infligge colpi successivi a chi entra in contatto con essa. Per ora non conosciamo le identità delle principesse né il significato preciso dell’appellativo “cariane”. Non ci sono elementi per identificarle con le streghe già conosciute.',
-    evidence: ['La descrizione attribuisce loro una tecnica difensiva.', 'La tecnica combina levitazione e rotazione dell’arma.'],
-    questions: ['Chi sono le principesse cariane?', 'Che cosa indica il nome cariano?'],
-    tags: ['principesse cariane', 'Rogier', 'Spinning Weapon', 'tecnica difensiva'], position: { x: 70, y: 95.5 },
+    category: 'Tema', state: 'osservato', liveReadStatus: 'da-leggere',
+    summary: 'Principesse della casa reale di Caria, citate nella descrizione di una tecnica difensiva che fa levitare e ruotare un’arma.',
+    body: 'Il nome emerge da Spinning Weapon, proposta nel negozio di Rogier. L’arma sospesa ruota violentemente e infligge colpi successivi a chi entra in contatto con essa. Ora conosciamo la casa reale di Caria: Rennala ne è la regina e sua figlia Ranni è una principessa cariana. La descrizione non specifica quali principesse usassero la tecnica.',
+    bodyHighlights: ['Ora conosciamo la casa reale di Caria: Rennala ne è la regina e sua figlia Ranni è una principessa cariana.'],
+    evidence: ['La descrizione attribuisce alle principesse cariane una tecnica difensiva.', 'La tecnica combina levitazione e rotazione dell’arma.', 'Ranni è figlia della regina cariana Rennala.'],
+    questions: ['Quali principesse usavano la tecnica?'],
+    tags: ['principesse cariane', 'Rennala', 'Ranni', 'Rogier', 'Spinning Weapon', 'tecnica difensiva'], position: { x: 70, y: 95.5 },
   },
   {
     id: 'progenie-innestata', name: 'Progenie innestata', eyebrow: 'Corpo composto da molte membra',
@@ -1984,11 +1988,11 @@ const conceptArchive: LoreConcept[] = [
     category: 'Personaggio', state: 'osservato', liveReadStatus: 'da-leggere',
     summary: 'Guerriero solitario che dà la caccia alle Dita Sanguinanti e ammonisce a non esitare contro di loro.',
     body: 'Yura indossa un grande cappello di ferro e impugna una lama insolitamente lunga. Si definisce cacciatore di Dita Sanguinanti: Senzaluce soggiogati da un sangue corrotto, fanatici che perseguitano i propri simili. Secondo lui la loro follia ha cancellato ogni possibile fratellanza, perciò invita a non lasciare che l’emozione trattenga la lama. Yura considera Eleonora, il Dito Sanguinante Viola, la più letale dei suoi avversari. Anche nella sua devozione al sangue, la riconosce come una fiera cavaliera.',
-    textSections: [{ title: 'Eleonora', text: 'Ferito mortalmente alla Seconda Chiesa di Marika, Yura supplica Eleonora di non cedere più al sangue corrotto. La sua spada gemella, forgiata nella Terra dei Giunchi, conserva la fama di una maestria simile a un turbine, ora macchiata dal sangue maledetto. La Lacrima di cristallo purificante contrasta il rito del sangue di Mohg.' }],
+    textSections: [{ title: 'Eleonora', text: 'Ferito mortalmente alla Seconda Chiesa di Marika, Yura supplica Eleonora di non cedere più al sangue corrotto. La sua spada gemella, forgiata nella Terra dei Giunchi, conserva la fama di una maestria simile a un turbine, ora macchiata dal sangue maledetto. La Lacrima di cristallo purificante contrasta il rito del sangue di Mohg.' }, { title: 'Il sangue di Mohg', text: 'Varré ci ha mostrato un legame diretto fra le Dita Sanguinanti e Mohg: il suo rito di iniziazione usa il sangue del Lord del Sangue e trasforma il dito offerto. Yura dà la caccia alle Dita Sanguinanti.', highlighted: true }],
     imageUrl: './concepts/yura.jpg', imageAlt: 'Yura con il grande cappello di ferro e una lunga lama', imagePosition: '22% 50%',
     externalLinks: [{ label: 'Scheda wiki di Yura', url: 'https://eldenring.wiki.fextralife.com/Bloody_Finger_Hunter_Yura' }],
     evidence: ['Si presenta come cacciatore di Dita Sanguinanti.', 'Interviene nello scontro contro Nerijus.', 'Descrive le Dita Sanguinanti come Senzaluce corrotti che cacciano i propri simili.'],
-    questions: ['Chi sono le Dita Sanguinanti?', 'Da dove nasce il sangue che le soggioga?', 'Perché Yura ha scelto di cacciarle?'],
+    questions: ['Perché Yura ha scelto di cacciare le Dita Sanguinanti?', 'Che cosa spinse Eleonora a cedere al sangue?'],
     tags: ['Yura', 'Dita Sanguinanti', 'Nerijus', 'invasione', 'sangue'], position: { x: 90, y: 97 },
   },
   {
@@ -2172,11 +2176,12 @@ const conceptArchive: LoreConcept[] = [
   {
     id: 'morbo-mortale', name: 'Morbo mortale', eyebrow: 'Tracce della Prima Morte',
     category: 'Tema', state: 'osservato', liveReadStatus: 'da-leggere',
-    summary: 'Corruzione legata agli effetti della Morte: deforma i corpi e ha infine ucciso sia D sia Rogier.',
-    body: 'Il morbo contamina Rogier dopo il contatto con il cadavere sotto Grantempesta; la Vitalità governa la resistenza ai suoi effetti. Dopo essersi sentito scivolare in un sonno profondo e senza fondo, Rogier viene ritrovato morto. Anche D muore trafitto dallo stesso morbo. Una pustola di carne viene attribuita al Principe della Morte, un tempo Godwyn: il Primo Morto fra i semidei, sepolto fra le radici dell’Albero Madre sotto la capitale.',
+    summary: 'Corruzione legata agli effetti della Morte: contamina Rogier e trafigge il corpo di D, ucciso da Fia.',
+    body: 'Il morbo contamina Rogier dopo il contatto con il cadavere sotto Grantempesta; la Vitalità governa la resistenza ai suoi effetti. Dopo essersi sentito scivolare in un sonno profondo e senza fondo, Rogier viene ritrovato morto. Fia rivendica l’uccisione di D, trovato morto e trafitto dal morbo. Una pustola di carne viene attribuita al Principe della Morte, un tempo Godwyn: il Primo Morto fra i semidei, sepolto fra le radici dell’Albero Madre sotto la capitale.',
+    bodyHighlights: ['Fia rivendica l’uccisione di D, trovato morto e trafitto dal morbo.'],
     textSections: [{ title: 'Il morbo colpisce Red', text: 'Quando Red subisce il morbo mortale, muore all’istante trafitta da rami e spine: l’effetto richiama ciò che avevamo visto accadere a Rogier sotto Grantempesta.' }],
     imageUrl: './concepts/pustola-principe-morte.png', imageAlt: 'Pustola scura e deformata attribuita al Principe della Morte',
-    evidence: ['Il cadavere sotto Grantempesta mostra gli effetti del morbo.', 'Rogier è morto dopo essere stato sopraffatto dalla contaminazione.', 'D è stato trovato morto, trafitto dal morbo.', 'La pustola del Principe della Morte aumenta la resistenza agli effetti della Morte.', 'Godwyn viene chiamato Primo Morto e Principe della Morte.'],
+    evidence: ['Il cadavere sotto Grantempesta mostra gli effetti del morbo.', 'Rogier è morto dopo essere stato sopraffatto dalla contaminazione.', 'D è stato trovato morto, trafitto dal morbo; Fia rivendica il gesto.', 'La pustola del Principe della Morte aumenta la resistenza agli effetti della Morte.', 'Godwyn viene chiamato Primo Morto e Principe della Morte.'],
     questions: ['Il cadavere sotto Grantempesta appartiene a Godwyn o è soltanto una reliquia della congiura?', 'Come si diffonde il morbo mortale?', 'Perché Godwyn sarebbe sepolto fra le radici dell’Albero Madre?'],
     tags: ['morbo mortale', 'Godwyn', 'Principe della Morte', 'Vitalità', 'Grantempesta', 'Albero Madre', 'Rogier', 'D'], position: { x: 10, y: 97 },
   },
@@ -2294,7 +2299,7 @@ const conceptArchive: LoreConcept[] = [
       { title: 'Il dialogo alla guglia', text: "I take it thou'st noticed?\n\nI shouldn't be surprised.\nI thought I might expound a little further...\nUpon the order I envision.\n\nMine will be an order not of gold,\nbut the stars and moon of the chill night.\n\nI would keep them far\nfrom the earth beneath our feet.\nAs it is now, life,\nand souls,\nand order\nare bound tightly together,\nbut I would have them at great remove.\n\nAnd have the certainties of\nsight, emotion, faith, and touch...\nAll become impossibilities.\n\nWhich is why I would abandon this soil,\nwith mine order.\n\nWouldst thou come to me,\neven now,\nmy one and only lord?" },
     ],
     evidence: ['Ranni si era presentata con il nome della sua mentore, Renna.', 'Ha abbandonato il proprio corpo fisico e vive in una bambola.', 'La strega delle nevi le insegnò il freddo e il timore della Luna Nera.', 'Ha ricevuto la lama di Nokron ed è partita sul proprio sentiero oscuro.', 'Il corpo sulla Torre Divina ha capelli rossi e porta il Marchio della Morte.'],
-    questions: ['Dove conduce il sentiero oscuro di Ranni?', 'Quali altri aspetti definiscono un Empireo?', 'Perché la strega delle nevi le insegnò a temere la Luna Nera?', 'Qual era il suo movente nella congiura?'],
+    questions: ['Dove conduce il sentiero oscuro di Ranni?', 'Quali altri aspetti definiscono un Empireo?', 'Perché la strega delle nevi le insegnò a temere la Luna Nera?'],
     imageUrl: './concepts/strega-sconosciuta.webp',
     imagePosition: '50% 20%',
     imageAlt: 'Ranni nella sua forma di bambola, sotto un grande cappello da strega',
@@ -2584,12 +2589,13 @@ const conceptArchive: LoreConcept[] = [
     state: 'osservato',
     liveReadStatus: 'da-leggere',
     summary: 'Lama nata da un cadavere e intrisa di sangue: prova dell’alto tradimento della Città Eterna e simbolo della sua caduta.',
-    body: 'Il tesoro nascosto di Nokron è una lama detta nata da un cadavere: un feticcio intriso di sangue, prova dell’alto tradimento della Città Eterna e simbolo della sua caduta. Non può essere impugnata da chi non ha un fato, ma si dice possa ferire la Volontà Superiore e i suoi vassalli. Ipotesi di Trainer: Ranni potrebbe volerla usare contro le Due Dita, vassalli della Volontà Superiore, e la descrizione suggerisce che la lama sia in grado di farlo.',
+    body: 'Il tesoro nascosto di Nokron è una lama detta nata da un cadavere: un feticcio intriso di sangue, prova dell’alto tradimento della Città Eterna e simbolo della sua caduta. Non può essere impugnata da chi non ha un fato, ma si dice possa ferire la Volontà Superiore e i suoi vassalli. Red ha consegnato la lama a Ranni, che in seguito ha dichiarato di voler uccidere le Due Dita.',
+    bodyHighlights: ['Red ha consegnato la lama a Ranni, che in seguito ha dichiarato di voler uccidere le Due Dita.'],
     imageUrl: './concepts/tesoro-di-nokron.png',
     imageAlt: 'La lama del tesoro di Nokron, un feticcio scuro e insanguinato',
     imagePosition: '50% 50%',
     evidence: ['È una lama nata da un cadavere.', 'È intrisa di sangue.', 'È prova dell’alto tradimento della Città Eterna e ne simboleggia la caduta.', 'Non può essere impugnata da chi non ha un fato.', 'Si dice possa ferire la Volontà Superiore e i suoi vassalli.'],
-    questions: ['Da quale cadavere è nata la lama?', 'In che cosa consistette il tradimento della Città Eterna?', 'Ranni vuole davvero colpire le Due Dita?'],
+    questions: ['Da quale cadavere è nata la lama?', 'In che cosa consistette il tradimento della Città Eterna?'],
     tags: ['Tesoro di Nokron', 'lama', 'Città Eterna', 'Volontà Superiore', 'Due Dita', 'tradimento', 'Ranni', 'fato'],
     position: { x: 90, y: 95 },
   },
@@ -2648,7 +2654,7 @@ const conceptArchive: LoreConcept[] = [
   {
     id: 'apostolo-sacriderma', name: 'Apostolo Sacriderma', eyebrow: 'Fiamma nera', category: 'Personaggio', state: 'osservato', liveReadStatus: 'da-leggere',
     summary: 'Un Apostolo Sacriderma affrontato a Dominula impugna una lama gemella dalla forma inquietante.',
-    body: 'L’Apostolo indossa una veste floscia, dall’aspetto fatto di lembi di pelle. Il nome Sacriderma fa pensare a pelle umana o divina, ma la sua provenienza non è confermata. Il Godskin Peeler combina una falce con una punta spiraliforme pensata per perforare la carne. La Fiamma nera purificante racconta che la fiamma nera poteva un tempo uccidere gli dèi, ma perse il suo vero potere quando Maliketh sigillò la Morte Fatidica.',
+    body: 'L’Apostolo indossa una veste floscia formata da lembi di pelle, umana o divina, come suggerisce il nome Sacriderma. Il Godskin Peeler combina una falce con una punta spiraliforme pensata per perforare la carne. La Fiamma nera purificante racconta che la fiamma nera poteva un tempo uccidere gli dèi, ma perse il suo vero potere quando Maliketh sigillò la Morte Fatidica.',
     imageUrl: 'https://static.wikia.nocookie.net/eldenring/images/b/b5/ER_Godskin_Apostle_Dominula.jpeg/revision/latest?cb=20230319221945', imageAlt: 'Apostolo Sacriderma nel villaggio di Dominula',
     evidence: ['Indossa una veste floscia simile a lembi di pelle.', 'La sua lama gemella ha una falce e una punta a spirale.', 'La fiamma nera perse il vero potere dopo il sigillo della Morte Fatidica.'], questions: ['Chi sono gli Apostoli Sacriderma?', 'Di chi è la pelle della veste?', 'Quale rapporto hanno con gli dèi?'], tags: ['Sacriderma', 'Dominula', 'fiamma nera', 'Maliketh', 'Morte Fatidica'], position: { x: 70, y: 93 },
   },
@@ -2695,8 +2701,8 @@ const conceptArchive: LoreConcept[] = [
   },
 ]
 
-const currentEpisodeConceptIds = new Set<string>(['gurranq', 'mangiasterco', 'diallos', 'rya', 'monte-gelmir', 'tanith', 'rykard', 'bernahl'])
-const currentEpisodeUpdatedConceptIds = new Set<string>(['gurranq', 'mangiasterco', 'diallos', 'rya', 'monte-gelmir'])
+const currentEpisodeConceptIds = new Set<string>(['gurranq', 'mangiasterco', 'diallos', 'rya', 'monte-gelmir', 'tanith', 'rykard', 'bernahl', 'runa-della-morte', 'notte-neri-coltelli', 'senzaluce', 'spiriti', 'principesse-cariane', 'yura', 'morbo-mortale', 'tesoro-di-nokron', 'margit'])
+const currentEpisodeUpdatedConceptIds = new Set<string>(['gurranq', 'mangiasterco', 'diallos', 'rya', 'monte-gelmir', 'runa-della-morte', 'notte-neri-coltelli', 'senzaluce', 'spiriti', 'principesse-cariane', 'yura', 'morbo-mortale', 'tesoro-di-nokron', 'margit'])
 
 export const concepts: LoreConcept[] = conceptArchive.map((concept) => ({
   ...concept,
@@ -2924,8 +2930,8 @@ export const connections: LoreConnection[] = [
     note: 'Margit e gli Incubi di Red sono Presagi e mostrano corna sul corpo.', kind: 'traccia',
   },
   {
-    id: 'profezia-miquella', from: 'profezia-leggidita', to: 'miquella', label: 'favore promesso',
-    note: 'La Leggidita afferma che un oggetto ancora ignoto potrebbe concedere il favore di Miquella.', kind: 'traccia',
+    id: 'profezia-miquella', from: 'profezia-leggidita', to: 'miquella', label: 'favore e medaglione',
+    note: 'La Leggidita collega il favore di Miquella all’oggetto custodito dal grande vaso: Albus, travestito, conservava metà del medaglione diretto alla terra di Miquella.', kind: 'traccia',
   },
   {
     id: 'profezia-gideon', from: 'profezia-leggidita', to: 'gideon-ofnir', label: 'il massacro',
@@ -2948,8 +2954,8 @@ export const connections: LoreConnection[] = [
     note: 'Le quattro ali e le quattro zampe del drago morto a Leyndell lo distinguono dai draghi moderni incontrati, ma la sua natura resta da confermare.', kind: 'ipotesi',
   },
   {
-    id: 'cavalieri-cariani-principesse', from: 'cavalieri-cariani', to: 'principesse-cariane', label: 'stessa casa reale?',
-    note: 'Principesse e cavalieri condividono il nome cariano; potrebbero appartenere alla stessa corte, ma non conosciamo ancora la sua struttura.', kind: 'ipotesi',
+    id: 'cavalieri-cariani-principesse', from: 'cavalieri-cariani', to: 'principesse-cariane', label: 'casa reale di Caria',
+    note: 'I Cavalieri cariani servono la casa reale di Caria. Ranni è figlia della regina Rennala e principessa cariana.', kind: 'traccia',
   },
   {
     id: 'cavalieri-cariani-scintipietra', from: 'cavalieri-cariani', to: 'scintipietra', label: 'spade catalizzatrici',
@@ -3016,8 +3022,8 @@ export const connections: LoreConnection[] = [
     note: 'Durante lo Shattering l’Accademia dichiarò di non voler intervenire e chiuse i propri cancelli con sigilli respingenti.', kind: 'traccia',
   },
   {
-    id: 'yura-lord-sangue', from: 'yura', to: 'lord-del-sangue', label: 'lessico del sangue?',
-    note: 'Le Dita Sanguinanti cacciate da Yura e il culto del Lord del Sangue condividono lo stesso lessico. Un rapporto diretto non è ancora confermato.', kind: 'ipotesi',
+    id: 'yura-lord-sangue', from: 'yura', to: 'lord-del-sangue', label: 'Dita Sanguinanti e Mohg',
+    note: 'Yura caccia le Dita Sanguinanti. Varré ci ha iniziati come Dito Sanguinante usando il sangue di Mohg, Lord del Sangue.', kind: 'traccia',
   },
   {
     id: 'rogier-d-ricerca-morte', from: 'rogier', to: 'd-cacciatore', label: 'vecchi compagni',
@@ -3128,7 +3134,7 @@ export const connections: LoreConnection[] = [
     from: 'notte-neri-coltelli',
     to: 'guerra-shattering',
     label: 'antefatto narrato',
-    note: 'Lo story trailer presenta la Notte prima della guerra; questo filo indica la sequenza narrativa, non un nesso causale confermato.',
+    note: 'La Notte dei Neri Coltelli precede lo Shattering; Rogier considera la congiura il catalizzatore della frantumazione.',
     kind: 'traccia',
   },
   {
@@ -3383,9 +3389,9 @@ export const connections: LoreConnection[] = [
     id: 'spiriti-albero-madre',
     from: 'spiriti',
     to: 'albero-madre',
-    label: 'non ritornano',
-    note: 'Poiché le descrizioni specificano che questi spiriti non ritornano all’Albero Madre, ipotizziamo che il ritorno sia il destino normale di altri morti.',
-    kind: 'ipotesi',
+    label: 'ritorno delle anime',
+    note: 'Le ceneri parlano di eroi che non ritornano all’Albero Madre. La maledizione del semenzaio impedisce alle anime delle vittime di tornare all’albero.',
+    kind: 'traccia',
   },
   {
     id: 'roderika-godrick',
@@ -3743,9 +3749,9 @@ export const connections: LoreConnection[] = [
     id: 'godfrey-senzaluce-ritorno',
     from: 'godfrey',
     to: 'senzaluce',
-    label: 'guerrieri esiliati?',
-    note: 'La Grazia sottratta, l’esilio, la morte e il successivo richiamo rendono molto probabile che i guerrieri di Godfrey siano i Senzaluce, ma manca ancora una conferma esplicita.',
-    kind: 'ipotesi',
+    label: 'guerrieri esiliati',
+    note: 'Marika privò Godfrey e i suoi guerrieri della Grazia, li esiliò e promise di richiamarli dopo la morte: sono i Senzaluce tornati nell’Interregno.',
+    kind: 'traccia',
   },
   {
     id: 'chanting-dames-penisola',
@@ -3948,8 +3954,8 @@ export const connections: LoreConnection[] = [
     note: 'Dopo la cacciata di Godfrey, Radagon tornò alla capitale e ne occupò il posto come secondo Elden Lord.', kind: 'traccia',
   },
   {
-    id: 'rennala-principesse-cariane', from: 'rennala', to: 'principesse-cariane', label: 'stessa casata?',
-    note: 'Rennala guida la famiglia reale di Caria e la tecnica cita principesse cariane; il titolo condiviso suggerisce una relazione, ma non ne conosciamo ancora identità e parentela.', kind: 'ipotesi',
+    id: 'rennala-principesse-cariane', from: 'rennala', to: 'principesse-cariane', label: 'famiglia reale cariana',
+    note: 'Rennala è la regina di Caria; sua figlia Ranni è una principessa cariana. La descrizione della tecnica non specifica quali principesse la usassero.', kind: 'traccia',
   },
   {
     id: 'maschere-accademia', from: 'maschere-scintipietra', to: 'accademia-raya-lucaria', label: 'riconoscimento degli studiosi',
@@ -3972,8 +3978,8 @@ export const connections: LoreConnection[] = [
     note: 'Un rito impresse nelle loro lame il potere del frammento sottratto a Maliketh.', kind: 'traccia',
   },
   {
-    id: 'ranni-notte-neri-coltelli', from: 'ranni-principessa-lunare', to: 'notte-neri-coltelli', label: 'nome nell’impronta',
-    note: 'Rogier legge nel Grafopugnale il nome di Ranni e la indica come artefice del rito.', kind: 'traccia',
+    id: 'ranni-notte-neri-coltelli', from: 'ranni-principessa-lunare', to: 'notte-neri-coltelli', label: 'congiura e runa rubata',
+    note: 'Rogier legge nel Grafopugnale il nome di Ranni; più tardi lei rivela di aver sottratto il frammento della Runa della Morte.', kind: 'traccia',
   },
   {
     id: 'rogier-ranni', from: 'rogier', to: 'ranni-principessa-lunare', label: 'cerca il marchio',
@@ -4084,8 +4090,8 @@ export const connections: LoreConnection[] = [
     note: 'La lama non può essere impugnata da chi non ha un fato, ma si dice possa ferire la Volontà Superiore e i suoi vassalli.', kind: 'traccia',
   },
   {
-    id: 'tesoro-ranni', from: 'tesoro-di-nokron', to: 'ranni-principessa-lunare', label: 'arma contro il fato?',
-    note: 'Trainer ipotizza che Ranni voglia colpire le Due Dita con questa lama; la descrizione afferma solo che può ferire la Volontà Superiore e i suoi vassalli.', kind: 'ipotesi',
+    id: 'tesoro-ranni', from: 'tesoro-di-nokron', to: 'ranni-principessa-lunare', label: 'lama consegnata',
+    note: 'Red ha consegnato a Ranni il tesoro di Nokron. Dopo averlo ricevuto, la principessa ha dichiarato di voler uccidere le Due Dita.', kind: 'traccia',
   },
   {
     id: 'ranni-studio-cariano', from: 'ranni-principessa-lunare', to: 'torre-studio-cariana', label: 'dono capovolto',
