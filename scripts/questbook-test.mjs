@@ -335,7 +335,7 @@ try {
   await fixturePage.locator('[data-quest-id="test-a"]').focus()
   await fixturePage.keyboard.press('Enter')
   await fixturePage.getByRole('heading', { name: 'Voce di prova A' }).waitFor()
-  assert.equal(await fixturePage.evaluate(() => document.activeElement.id), 'quest-page-title')
+  await fixturePage.waitForFunction(() => document.activeElement.id === 'quest-page-title')
   assert.match(await fixturePage.locator('.quest-next-step').textContent(), /Pista da verificare/)
   await fixturePage.locator('.quest-page img').evaluateAll(images => Promise.all(images.map(image => image.decode())))
   await fixturePage.getByRole('button', { name: 'Ingrandisci: Didascalia di prova' }).click()

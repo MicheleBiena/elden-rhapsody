@@ -317,7 +317,8 @@ try {
     assert.match(await page.locator('.dossier-detail-meta').textContent(), isNew ? /Nuova/ : /Aggiornata/)
     assert.equal(await page.locator('.dossier-text-section.is-highlighted').count(), isNew ? 0 : 1)
     if (id === 'rykard') assert.match(await page.locator('.dossier-detail').textContent(), /Rennala.*Radagon.*serpente.*lancia/is)
-    if (id === 'tanith') await page.locator('.dossier-detail-scroll > .dossier-image-open img').evaluate(image => image.decode())
+    if (['tanith', 'rykard', 'bernahl'].includes(id)) await page.locator('.dossier-detail-scroll > .dossier-image-open img').evaluate(image => image.decode())
+    if (id === 'bernahl') assert.equal(await page.locator('.dossier-detail-scroll > .dossier-image-open img').evaluate(image => getComputedStyle(image).objectPosition), '70% 58%')
     if (index < liveNotes.length - 1) await page.getByRole('button', { name: 'Appunto successivo', exact: true }).click()
   }
   await page.getByRole('button', { name: 'Esci dalla lettura live', exact: true }).click()

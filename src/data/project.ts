@@ -2681,15 +2681,17 @@ const conceptArchive: LoreConcept[] = [
   {
     id: 'rykard', name: 'Pretore Rykard', eyebrow: 'Il signore e il serpente', category: 'Personaggio', state: 'osservato', liveReadStatus: 'da-leggere',
     summary: 'Figlio di Rennala e Radagon e signore di Villa Vulcano: uno spirito racconta che si è dato a un grande serpente.',
+    imageUrl: './concepts/rykard-portrait.webp', imageAlt: 'Dipinto che raffigura il pretore Rykard', imagePosition: '50% 25%',
     body: 'Rykard è figlio di Rennala e Radagon e fratello di Ranni e Radahn. Il set dei cavalieri del Gelmir, un tempo fedeli al pretore, porta un cimiero di piume rosse che celebra la discendenza da Radagon; per ora non abbiamo incontrato questi cavalieri vivi. Rykard riportò in uso gli antichi malefici del Gelmir come stregonerie di magma: Proiettile magmatico è la prima stregoneria di fuoco trovata da Red.',
     textSections: [{ title: 'La supplica dello spirito', text: 'Uno spirito nel corridoio dice che Rykard si è dato al grande serpente e ne è stato divorato. Le sue ambizioni blasfeme, un tempo degne di un sovrano, sarebbero precipitate in una voracità degradante. Lo spirito chiede a Red di uccidere il serpente e dice di aver lasciato una lancia ammazza-serpenti nella camera del lord.' }],
-    evidence: ['È figlio di Rennala e Radagon.', 'I cavalieri del Gelmir gli erano fedeli.', 'Rinnovò gli antichi malefici del Gelmir come stregonerie di magma.', 'Uno spirito racconta che si è dato al serpente.'], questions: ['Che cosa rimane delle ambizioni di Rykard?', 'Dove conduce il passaggio segreto della villa?'], tags: ['Rykard', 'Radagon', 'Rennala', 'Gelmir', 'Villa Vulcano', 'serpente', 'magma'], position: { x: 90, y: 93.6 },
+    evidence: ['È figlio di Rennala e Radagon.', 'I cavalieri del Gelmir gli erano fedeli.', 'Rinnovò gli antichi malefici del Gelmir come stregonerie di magma.', 'Uno spirito racconta che si è dato al serpente.'], questions: ['Che cosa rimane delle ambizioni di Rykard?', 'Dove conduce il passaggio segreto della villa?'], tags: ['Rykard', 'Radagon', 'Rennala', 'Gelmir', 'Villa Vulcano', 'serpente', 'magma'], position: { x: 90, y: 93 },
   },
   {
     id: 'bernahl', name: 'Bernahl il ribelle', eyebrow: 'Cacciatore di Senzaluce', category: 'Personaggio', state: 'osservato', liveReadStatus: 'da-leggere',
     summary: 'Ribelle di Villa Vulcano che avverte Red del peso della caccia ai propri simili e insegna arti di guerra.',
+    imageUrl: './concepts/bernahl.webp', imageAlt: 'Bernahl seduto in armatura a Villa Vulcano', imagePosition: '70% 58%',
     body: 'Bernahl descrive Villa Vulcano come un covo di ribelli che disprezzano la Grazia e uccidono altri Senzaluce. Avverte Red che quella strada è blasfema e porta a una morte miserabile. Dopo il primo incarico si presenta di nuovo come ribelle e offre le arti di guerra della loro caccia. Per lui i ribelli diventano predatori per sottrarre potere ai propri simili e innalzare la bandiera della rivolta.',
-    evidence: ['È un ribelle di Villa Vulcano.', 'Descrive la caccia ai Senzaluce come una via blasfema.', 'Insegna arti di guerra dopo il primo incarico.'], questions: ['Che cosa ha portato Bernahl a scegliere la ribellione?'], tags: ['Bernahl', 'Villa Vulcano', 'ribelli', 'Grazia', 'arti di guerra'], position: { x: 10, y: 88 },
+    evidence: ['È un ribelle di Villa Vulcano.', 'Descrive la caccia ai Senzaluce come una via blasfema.', 'Insegna arti di guerra dopo il primo incarico.'], questions: ['Che cosa ha portato Bernahl a scegliere la ribellione?'], tags: ['Bernahl', 'Villa Vulcano', 'ribelli', 'Grazia', 'arti di guerra'], position: { x: 10, y: 87.6 },
   },
 ]
 

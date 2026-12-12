@@ -187,6 +187,7 @@ nelle schede del sito.
 La scheda di Astel include l’immagine della [belva meteoritica](https://i.ytimg.com/vi/kxb6Yw8JKr8/maxresdefault.jpg) e un’[analisi dei giocatori sulle forme meteoritiche](https://i.redd.it/thq87lqbaxn81.png), entrambe fornite per la run.
 L’immagine del Monte Gelmir proviene dalla [fonte indicata per la run](https://static.wikia.nocookie.net/eldenring/images/a/a8/ER_Mt_Gelmir.png/revision/latest?cb=20230717135942).
 Il ritratto di Tanith proviene dalla [fonte indicata per la run](https://image.thenerdstash.com/2022/05/elden-ring-throne-of-volcano-manor-main-min-e1652246309719.jpg).
+Le immagini di [Rykard](https://preview.redd.it/rykard-is-blonde-in-his-portrait-v0-q26fft46974e1.png?width=353&format=png&auto=webp&s=a6aecf58cc4acd61d4e4e9b0149c890c7e4814b4) e [Bernahl](https://cdn.mos.cms.futurecdn.net/v2/t:0,l:320,cw:1920,ch:1440,q:80,w:1920/PE25tCXMjauJrTtPWGtmrY.jpg) sono quelle fornite per la run.
 
 Il dizionario degli identificativi usato dal Build Lab è generato dai dati di
 [ClayAmore/ER-Save-Editor](https://github.com/ClayAmore/ER-Save-Editor), distribuiti

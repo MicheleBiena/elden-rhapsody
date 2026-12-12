@@ -235,8 +235,8 @@ await assertBoardZonesSpanCanvas(page)
 assert.equal(await page.locator('.thread-layer g').count(), 258)
 assert.equal(await page.locator('.thread-layer line').count(), 516)
 assert.equal(await page.locator('.relation-list button').count(), 258)
-assert.equal(await page.locator('.concept-image:not(.concept-image--placeholder)').count(), 130)
-assert.equal(await page.locator('.concept-image--placeholder').count(), 7)
+assert.equal(await page.locator('.concept-image:not(.concept-image--placeholder)').count(), 132)
+assert.equal(await page.locator('.concept-image--placeholder').count(), 5)
 assert.deepEqual(
   await page.locator('.concept-card:has(.concept-image--placeholder) h2').allTextContents(),
   [
@@ -245,8 +245,6 @@ assert.deepEqual(
     'Profezia della Leggidita',
     'Principesse cariane',
     'Signore della Morte',
-    'Pretore Rykard',
-    'Bernahl il ribelle',
   ],
 )
 await page.locator('.concept-card img').evaluateAll((images) => {
