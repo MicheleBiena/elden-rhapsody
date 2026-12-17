@@ -9,7 +9,7 @@ try {
   page.on('pageerror', error => errors.push(error.message))
   await page.goto(`${baseUrl}#/board`, { waitUntil: 'domcontentloaded' })
   await page.evaluate(() => document.fonts.ready)
-  assert.equal(await page.locator('#dossier-page-title').textContent(), 'Monte Gelmir e Villa Vulcano')
+  assert.equal(await page.locator('#dossier-page-title').textContent(), 'Liurnia e Maniero Cariano')
   await page.locator('.dossier-rail button').nth(2).click()
   assert.equal(await page.locator('#dossier-page-title').textContent(), 'Sepolcride')
   assert.equal(await page.locator('.dossier-note').count(), 9)
@@ -17,7 +17,7 @@ try {
   assert.equal(await page.locator('#dossier-detail-title').textContent(), 'Kalé')
   assert.equal(await page.locator('.urgent-reminder').count(), 0)
   const groupButtons = page.locator('.dossier-rail button')
-  assert.equal(await groupButtons.count(), 16)
+  assert.equal(await groupButtons.count(), 17)
   await groupButtons.nth(3).click()
   assert.equal(await page.locator('#dossier-page-title').textContent(), 'Stregoneria')
   await page.getByRole('button', { name: 'Apri Iji', exact: true }).click()
@@ -38,7 +38,7 @@ try {
   assert.match(await page.locator('.dossier-text-section').nth(1).textContent(), /quella terra, un tempo benedetta/i)
   assert.equal(await page.locator('.dossier-external-links a').getAttribute('href'), 'https://www.youtube.com/watch?v=GnnvyQn9EPo')
   const allIds = new Set()
-  for (let index = 0; index < 16; index++) {
+  for (let index = 0; index < 17; index++) {
     await groupButtons.nth(index).click()
     await page.waitForFunction(index => document.querySelectorAll('.dossier-rail button')[index]?.getAttribute('aria-current') === 'true', index)
     const cards = await page.locator('.dossier-note').evaluateAll(elements => elements.map(element => {
@@ -50,7 +50,7 @@ try {
       assert.equal(cards[a].x < cards[b].right && cards[a].right > cards[b].x && cards[a].y < cards[b].bottom && cards[a].bottom > cards[b].y, false, `Cards overlap: ${cards[a].id}, ${cards[b].id}`)
     }
   }
-  assert.equal(allIds.size, 137)
+  assert.equal(allIds.size, 139)
 
   await groupButtons.nth(13).click()
   await page.getByRole('button', { name: 'Apri Dominula, villaggio dei mulini', exact: true }).click()
@@ -80,7 +80,7 @@ try {
   assert.equal(await page.locator('.dossier-note').count(), 9)
   assert.equal(await page.locator('.dossier-note.is-unread').count(), 1)
   await page.getByRole('button', { name: 'Apri Patches', exact: true }).click()
-  assert.doesNotMatch(await page.locator('.dossier-detail-meta').textContent(), /Nuova|Aggiornata/)
+  assert.match(await page.locator('.dossier-detail-meta').textContent(), /Aggiornata/)
   assert.match(await page.locator('.dossier-detail').textContent(), /mercante.*ingann/is)
   await page.getByRole('button', { name: 'Apri Yura', exact: true }).click()
   assert.match(await page.locator('.dossier-detail').textContent(), /Dita Sanguinanti/i)
@@ -95,7 +95,7 @@ try {
 
   await groupButtons.nth(3).click()
   assert.equal(await page.locator('.dossier-note').count(), 19)
-  assert.equal(await page.locator('.dossier-note.is-unread').count(), 1)
+  assert.equal(await page.locator('.dossier-note.is-unread').count(), 0)
   await page.getByRole('button', { name: 'Apri Accademia di Raya Lucaria', exact: true }).click()
   assert.match(await page.locator('.dossier-detail').textContent(), /neutralità.*sigilli.*Chiave di scintipietra/is)
   assert.equal(await page.locator('.live-update-highlight').count(), 0)
@@ -162,7 +162,7 @@ try {
 
   await groupButtons.nth(4).click()
   assert.equal(await page.locator('.dossier-note').count(), 12)
-  assert.equal(await page.locator('.dossier-note.is-unread').count(), 1)
+  assert.equal(await page.locator('.dossier-note.is-unread').count(), 3)
   await page.getByRole('button', { name: 'Apri Torre di Studio Cariana', exact: true }).click()
   assert.match(await page.locator('.dossier-detail').textContent(), /globo celeste.*capovolge.*Torre Divina.*fiamme nere/is)
   assert.equal(await page.locator('.live-update-highlight').count(), 0)
@@ -184,7 +184,7 @@ try {
 
   await groupButtons.nth(7).click()
   assert.equal(await page.locator('.dossier-note').count(), 12)
-  assert.equal(await page.locator('.dossier-note.is-unread').count(), 0)
+  assert.equal(await page.locator('.dossier-note.is-unread').count(), 1)
   await page.getByRole('button', { name: 'Apri Festival di Radahn', exact: true }).click()
   assert.match(await page.locator('.dossier-detail').textContent(), /Jerren.*nove campioni.*Dune Gementi.*Nokron/is)
   assert.equal(await page.locator('.dossier-gallery').count(), 1)
@@ -227,7 +227,7 @@ try {
   assert.match(await page.locator('.dossier-detail').textContent(), /schiavi.*esplorare la Città Eterna.*falco capovolto.*fiamma spettrale/is)
   await page.getByRole('button', { name: 'Apri Tesoro di Nokron', exact: true }).click()
   assert.match(await page.locator('.dossier-detail').textContent(), /lama nata da un cadavere.*alto tradimento.*Volontà Superiore.*Due Dita/is)
-  assert.match(await page.locator('.dossier-detail-meta').textContent(), /Aggiornata/)
+  assert.doesNotMatch(await page.locator('.dossier-detail-meta').textContent(), /Aggiornata/)
   await page.getByRole('button', { name: 'Apri Soldato Draconico di Nokstella', exact: true }).click()
   assert.equal(await page.locator('.dossier-text-section').count(), 2)
   assert.match(await page.locator('.dossier-detail').textContent(), /quattro ali.*fulmini.*congelare/is)
@@ -246,7 +246,7 @@ try {
 
   await groupButtons.nth(11).click()
   assert.equal(await page.locator('.dossier-note').count(), 16)
-  assert.equal(await page.locator('.dossier-note.is-unread').count(), 3)
+  assert.equal(await page.locator('.dossier-note.is-unread').count(), 0)
   await page.getByRole('button', { name: 'Apri Divinità esterne', exact: true }).click()
   assert.match(await page.locator('.dossier-detail').textContent(), /Dea della Marcescenza.*Dio Serpente.*Monte Gelmir.*sacrifici/is)
   assert.doesNotMatch(await page.locator('.dossier-detail-meta').textContent(), /Nuova/)
@@ -309,22 +309,17 @@ try {
   await page.waitForFunction(() => document.querySelector('#dossier-page-title').textContent === 'Castel Morne')
   assert.equal(await page.locator('#dossier-detail-title').textContent(), 'Progenie')
 
-  const liveNotes = ['notte-neri-coltelli', 'runa-della-morte', 'senzaluce', 'mangiasterco', 'yura', 'principesse-cariane', 'rya', 'tesoro-di-nokron', 'diallos', 'spiriti', 'morbo-mortale', 'gurranq', 'margit', 'monte-gelmir', 'tanith', 'rykard', 'bernahl']
-  await page.getByRole('button', { name: '17 da leggere', exact: true }).click()
+  const liveNotes = ['patches', 'cacciatore-globi-cinerei', 'rya', 'incubi-di-red', 'progenie', 'millicent', 'crogiolo-primordiale', 'tavola-rotonda', 'diallos', 'fia', 'altus-indizi-aurei', 'caverna-del-savio', 'castellombroso', 'tanith', 'bernahl']
+  await page.getByRole('button', { name: '15 da leggere', exact: true }).click()
   for (const [index, id] of liveNotes.entries()) {
     await page.waitForURL(new RegExp(`#/board/${id}$`))
-    const isNew = ['tanith', 'rykard', 'bernahl'].includes(id)
+    const isNew = ['castellombroso', 'caverna-del-savio'].includes(id)
     assert.match(await page.locator('.dossier-detail-meta').textContent(), isNew ? /Nuova/ : /Aggiornata/)
     const highlights = await page.locator('.dossier-text-section.is-highlighted').count() + await page.locator('.live-update-highlight').count()
     assert.equal(highlights, isNew ? 0 : 1, `${id}: solo le informazioni da leggere sono evidenziate`)
-    if (id === 'runa-della-morte') assert.match(await page.locator('.dossier-detail').textContent(), /Ranni.*sottratto.*Maliketh/is)
-    if (id === 'principesse-cariane') assert.match(await page.locator('.dossier-detail').textContent(), /Rennala.*Ranni.*principessa cariana/is)
-    if (id === 'spiriti') assert.match(await page.locator('.dossier-detail').textContent(), /semenzaio.*anime.*Albero Madre/is)
-    if (id === 'tesoro-di-nokron') assert.match(await page.locator('.dossier-detail').textContent(), /consegnato.*Ranni.*uccidere le Due Dita/is)
-    if (id === 'morbo-mortale') assert.match(await page.locator('.dossier-detail').textContent(), /Fia rivendica.*uccisione di D/is)
-    if (id === 'rykard') assert.match(await page.locator('.dossier-detail').textContent(), /Rennala.*Radagon.*serpente.*lancia/is)
-    if (['tanith', 'rykard', 'bernahl'].includes(id)) await page.locator('.dossier-detail-scroll > .dossier-image-open img').evaluate(image => image.decode())
-    if (id === 'bernahl') assert.equal(await page.locator('.dossier-detail-scroll > .dossier-image-open img').evaluate(image => getComputedStyle(image).objectPosition), '70% 58%')
+    if (id === 'rya') assert.match(await page.locator('.dossier-detail').textContent(), /Zorayas.*serpente|serpente.*Zorayas/is)
+    if (id === 'castellombroso') assert.match(await page.locator('.dossier-detail').textContent(), /Marais.*Malenia.*Elemer/is)
+    if (id === 'caverna-del-savio') assert.match(await page.locator('.dossier-detail').textContent(), /Montecorvo.*Garris.*veli/is)
     if (index < liveNotes.length - 1) await page.getByRole('button', { name: 'Appunto successivo', exact: true }).click()
   }
   await page.getByRole('button', { name: 'Esci dalla lettura live', exact: true }).click()
@@ -349,7 +344,7 @@ try {
   assert.match(await page.locator('.dossier-detail').textContent(), /seconda Sellen/i)
   assert.equal(await page.locator('.live-update-highlight').count(), 0)
   await page.getByRole('button', { name: 'Solo da leggere', exact: true }).click()
-  assert.equal(await page.locator('.dossier-note').count(), 1)
+  assert.equal(await page.locator('.dossier-note').count(), 0)
   await page.getByRole('button', { name: 'Solo da leggere', exact: true }).click()
   assert.equal(await page.locator('.dossier-note').count(), 19)
   await page.getByRole('searchbox').fill('nessun-risultato-inesistente')
@@ -417,9 +412,9 @@ try {
   await page.evaluate(() => localStorage.removeItem('elden-rhapsody:board-positions-v8'))
   await page.evaluate(() => localStorage.removeItem('elden-rhapsody:board-positions-v7'))
   await page.getByRole('button', { name: 'Lavagna completa', exact: true }).click()
-  assert.equal(await page.locator('.concept-card').count(), 137)
+  assert.equal(await page.locator('.concept-card').count(), 139)
   assert.equal(await page.evaluate(() => localStorage.getItem('elden-rhapsody:board-positions-v6')), oldPositions)
-  await page.waitForFunction(() => Object.keys(JSON.parse(localStorage.getItem('elden-rhapsody:board-positions-v21') || '{}')).length === 137)
+  await page.waitForFunction(() => Object.keys(JSON.parse(localStorage.getItem('elden-rhapsody:board-positions-v21') || '{}')).length === 139)
   const v10Positions = '{"elden-ring":{"x":22,"y":4.8},"godrick-innestato":{"x":40,"y":18}}'
   await page.evaluate(value => {
     localStorage.setItem('elden-rhapsody:board-positions-v10', value)
@@ -468,7 +463,7 @@ try {
   await page.getByRole('button', { name: 'Torna al fascicolo', exact: true }).click()
   await page.waitForURL(/#\/board$/)
   assert.deepEqual(errors, [])
-  console.log('Dossiers passed: 137 cards, 17 unread, overlap repair, dragging, keyboard, zoom, links, history, search, mobile and legacy migration.')
+  console.log('Dossiers passed: 139 cards, 15 unread, overlap repair, dragging, keyboard, zoom, links, history, search, mobile and legacy migration.')
 } finally {
   await browser.close()
 }

@@ -34,7 +34,7 @@ Gli approfondimenti editoriali esterni alla live sono riconoscibili dal tag
 **Approfondimento di Trainer**. Restano separati dalle osservazioni confermate e
 non anticipano la soluzione del mistero proposto.
 
-Il nuovo giro di lettura raccoglie gli sviluppi su Gurranq e Villa Vulcano, con i fascicoli di Tanith, Rykard e Bernahl. Le radici già trovate sono state consegnate; la ricerca delle altre resta nel Questbook. Le note mantengono una separazione netta:
+Il nuovo giro di lettura raccoglie le scoperte a Castellombroso e nella Caverna del Savio, gli sviluppi di Villa Vulcano e i legami fra la Progenie e il Crogiolo. Le note mantengono una separazione netta:
 identità, lore e ipotesi sulla lavagna;
 azioni compiute, posizioni e prossimi passi nel Questbook. Quando un fatto è già
 spiegato altrove, il testo rimanda alla scheda dedicata.

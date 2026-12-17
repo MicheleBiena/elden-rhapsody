@@ -19,14 +19,15 @@ try {
     'd', 'kenneth', 'gurranq', 'edgar-irina', 'nepheli', 'diallos', 'patches', 'yura', 'hyetta', 'thops', 'rya', 'ehi-cuggi', 'valchiria', 'terra-promessa', 'cogito-ergo-sum', 'maledire-il-mondo', 'recusants',
   ])
   assert.equal(await page.locator('.quest-index-link.is-aggiornata').count(), 5)
-  assert.equal(await page.locator('.quest-index-link.is-nuova').count(), 1)
+  assert.equal(await page.locator('.quest-index-link.is-nuova').count(), 0)
   assert.equal(await page.locator('.quest-index-update--aggiornata').count(), 5)
-  assert.equal(await page.locator('.quest-index-update--nuova').count(), 1)
+  assert.equal(await page.locator('.quest-index-update--nuova').count(), 0)
   assert.deepEqual(await page.locator('.quest-index-update--advice').evaluateAll(badges => badges.map(badge => ({
     id: badge.closest('.quest-index-link')?.dataset.questId,
     label: badge.textContent,
   }))), [
     { id: 'nepheli', label: 'CONSIGLI' },
+    { id: 'diallos', label: 'CONSIGLI' },
     { id: 'hyetta', label: 'CONSIGLI' },
     { id: 'valchiria', label: 'CONSIGLI' },
     { id: 'terra-promessa', label: 'CONSIGLI' },
@@ -139,18 +140,19 @@ try {
     { id: 'edgar-irina', title: 'Insurrezione', lastSeen: 'Capanna del Vendicatore, Liurnia', destination: 'Non ancora nota', step: /Irina morta.*Edgar il Vendicatore.*Uva di Shabriri/is, links: 5, image: true, gallery: 2, status: 'Terminata' },
     { id: 'nepheli', title: 'Via col vento', lastSeen: 'Tavola Rotonda', destination: 'Non ancora nota', step: /Gideon.*padre adottivo.*pozione.*Seluvis.*massacro.*Re Falco/is, links: 7, image: true, gallery: 1 },
     { id: 'diallos', title: 'Vocazione', lastSeen: 'Villa Vulcano, Monte Gelmir', destination: 'Non ancora nota', step: /Lanya.*giuramento degli Hoslow.*ribelli.*vendicarla/is, links: 1, image: true },
-    { id: 'patches', title: 'Con amici come questi', lastSeen: 'Monte Gelmir', destination: 'Non ancora nota', step: /trappola di trasferimento.*pietre arcobaleno.*calcio.*Villa Vulcano/is, links: 1, image: true },
+    { id: 'patches', title: 'Con amici come questi', lastSeen: 'Villa Vulcano, Monte Gelmir', destination: 'Non ancora nota', step: /trappola di trasferimento.*pietre arcobaleno.*calcio.*Villa Vulcano/is, links: 1, image: true },
     { id: 'yura', title: 'Il cacciatore solitario', lastSeen: 'Seconda Chiesa di Marika, Altus', destination: 'Non ancora nota', step: /Nerijus.*Montecorvo.*Eleonora.*Seconda Chiesa/is, links: 1, image: true, status: 'Terminata' },
     { id: 'hyetta', title: 'Grant Us Eyes', lastSeen: 'Ponte della Città del Cancello, Liurnia Lacustre', destination: 'Non ancora nota', step: /bulbi oculari.*Rovine Purificate.*occhi umani.*disgusto/is, links: 5, image: true, gallery: 2 },
     { id: 'thops', title: 'Un maestro senza allievo', lastSeen: 'Accademia di Raya Lucaria', destination: 'Non ancora nota', step: /seconda chiave.*lacrime.*Barriera di Thops.*nuova Epitome/is, links: 4, image: true, gallery: 1, status: 'Terminata' },
     { id: 'rya', title: 'Family’s complicated', lastSeen: 'Villa Vulcano, Monte Gelmir', destination: 'Villa Vulcano', step: /medaglione.*Mercante di gamberi.*Villa Vulcano.*Due vie verso Altus/is, links: 4, image: true, gallery: 1 },
     { id: 'ehi-cuggi', title: 'EHI CUGGI', lastSeen: 'Vasburgo, Liurnia Lacustre', destination: 'Non ancora nota', step: /Potentato.*assoluzione|assoluzione/is, links: 4, image: true },
-    { id: 'valchiria', title: 'Valchiria', lastSeen: 'Collina prospiciente l’Albero Madre, a nord delle Rovine di Lux', destination: 'A nord, oltre l’Albero Madre', step: /Gowry.*uomini-insetto.*O’Neil.*ago d’oro puro.*divinità esterne.*Cimelio.*neonata.*confine.*evoc/is, links: 6, image: true, gallery: 2 },
+    { id: 'valchiria', title: 'Valchiria', lastSeen: 'Collina prospiciente l’Albero Madre, a nord delle Rovine di Lux', destination: 'A nord, oltre l’Albero Madre', step: /Gowry.*uomini-insetto.*O’Neil.*ago d’oro puro.*divinità esterne.*Cimelio.*neonata.*confine.*evoc/is, links: 7, image: true, gallery: 2 },
     { id: 'terra-promessa', title: 'Terra Promessa', lastSeen: 'Grotta a ovest delle Rovine di Laskyar', destination: 'Albero Sacro di Miquella', step: /Albus.*Ensha.*Latenna.*Castel Sol.*Lobo/is, links: 4, image: true, gallery: 1 },
   ]
   const trainerAdviceByQuest = {
     nepheli: /dopo la capitale/i,
-    valchiria: /Castello nella palude/i,
+    diallos: /mani delicate/i,
+    valchiria: /Dominula/i,
     hyetta: /Consegnale l’occhio di Vyke/i,
     'terra-promessa': /dopo la capitale/i,
   }
@@ -171,7 +173,7 @@ try {
     }
     assert.equal(await page.locator('.quest-status').textContent(), quest.status || 'In corso')
     if (['sellen', 'kenneth', 'nepheli'].includes(quest.id)) assert.match(await page.locator('.quest-next-step').textContent(), /Pista da verificare/)
-    if (['blaidd', 'rogier', 'roderika', 'edgar-irina', 'patches', 'thops', 'yura', 'diallos', 'rya'].includes(quest.id)) {
+    if (['blaidd', 'rogier', 'roderika', 'edgar-irina', 'thops', 'yura'].includes(quest.id)) {
       assert.equal(await page.locator('.quest-next-step').count(), 0, 'No invented follow-up for an unknown destination')
     }
     if (trainerAdviceByQuest[quest.id]) {
@@ -190,7 +192,7 @@ try {
     if (quest.id === 'gurranq') assert.match(await page.locator('.quest-next-step').textContent(), /radici mortali/)
     if (quest.id === 'hyetta') assert.match(await page.locator('.quest-next-step').textContent(), /dialogo.*ultima posizione/i)
     if (quest.id === 'ehi-cuggi') assert.match(await page.locator('.quest-next-step').textContent(), /mani.*Potentato|Potentato/i)
-    if (quest.id === 'valchiria') assert.match(await page.locator('.quest-next-step').textContent(), /Cercare nuovi indizi.*Malenia/is)
+    if (quest.id === 'valchiria') assert.match(await page.locator('.quest-next-step').textContent(), /segno di evocazione.*boss già affrontato/is)
     if (quest.id === 'edgar-irina') {
       assert.match(await page.locator('.quest-summary').textContent(), /Edgar perde il senno.*uccidiamo/is)
       assert.match(await page.locator('.quest-history').textContent(), /capanna.*corpi.*Uva di Shabriri/is)
@@ -253,8 +255,8 @@ try {
   await page.goto(`${baseUrl}#/questbook`, { waitUntil: 'networkidle' })
   await page.locator('.quest-index').waitFor()
   assert.equal(await page.locator('.quest-index-link.is-aggiornata').count(), 5)
-  assert.equal(await page.locator('.quest-index-link.is-nuova').count(), 1)
-  assert.equal(await page.locator('.quest-index-update--advice').count(), 6)
+  assert.equal(await page.locator('.quest-index-link.is-nuova').count(), 0)
+  assert.equal(await page.locator('.quest-index-update--advice').count(), 7)
   assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth))
   await page.screenshot({ path: 'artifacts/questbook-updates-mobile.png', fullPage: true })
   await page.goto(`${baseUrl}#/questbook/big-boys`, { waitUntil: 'networkidle' })
@@ -278,7 +280,7 @@ try {
   await page.locator('a.nav-tab[href="#/build"]').click()
   await page.locator('.build-lab').waitFor()
   await page.locator('a.nav-tab[href="#/board"]').click()
-  assert.equal(await page.getByRole('button', { name: '17 da leggere', exact: true }).isDisabled(), false)
+  assert.equal(await page.getByRole('button', { name: '15 da leggere', exact: true }).isDisabled(), false)
   assert.deepEqual(errors, [])
   await page.close()
 
@@ -373,7 +375,7 @@ try {
   await fixturePage.goto('http://127.0.0.1:4187/#/questbook/non-esiste')
   await fixturePage.getByRole('heading', { name: 'Quest non trovata' }).waitFor()
   assert.deepEqual(errors, [])
-  console.log('Questbook passed: twenty active quests, seven complete, six quest updates, six Trainer hints, persistent Big Boys tracker, responsive navigation, filters, deep links, photos, mobile and large text.')
+  console.log('Questbook passed: twenty active quests, seven complete, five quest updates, seven Trainer hints, persistent Big Boys tracker, responsive navigation, filters, deep links, photos, mobile and large text.')
 } finally {
   await browser.close()
   await fixtureServer?.close()

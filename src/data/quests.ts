@@ -314,7 +314,6 @@ export const quests: QuestEntry[] = [
     npc: "Alexander Iron Fist",
     region: "Sepolcride, Caelid e Liurnia",
     status: "in-corso",
-    updateKind: "aggiornata",
     summary:
       "Un messaggio di Alexander vicino a Villa Vulcano guarda verso la lava più in basso: il vaso deve cercare ancora.",
     lastSeen: {
@@ -826,7 +825,6 @@ export const quests: QuestEntry[] = [
     npc: "Gurranq, bestia ecclesiastica",
     region: "Dracotumulo",
     status: "in-corso",
-    updateKind: "aggiornata",
     summary:
       "Abbiamo consegnato altre radici mortali a Gurranq. La sua fame lo ha reso aggressivo; calmato lo scontro, chiede ancora morte da consumare.",
     lastSeen: {
@@ -1000,10 +998,10 @@ export const quests: QuestEntry[] = [
     status: "in-corso",
     updateKind: "aggiornata",
     summary:
-      "A Villa Vulcano Diallos ha abbandonato la vendetta per Lanya e si è unito alla famiglia di Tanith, deciso a diventare un campione.",
+      "Diallos si pente di aver rinunciato alla vendetta e disonorato gli Hoslow senza ottenere nulla.",
     lastSeen: {
       location: "Villa Vulcano, Monte Gelmir",
-      note: "Diallos ci riconosce come compagni nella famiglia della villa.",
+      note: "Diallos dubita del cammino intrapreso e chiede tempo per riflettere.",
     },
     steps: [
       {
@@ -1015,7 +1013,10 @@ export const quests: QuestEntry[] = [
         text: "Nel centro di Liurnia Diallos chiama Lanya invano. Ci chiede dove si nascondano i ribelli che danno la caccia ai propri simili e che ritiene responsabili di ciò che è accaduto alla sua serva. Giura di vendicarla appellandosi al motto della sua casata.",
       },
       { title: "Il cammino di Tanith", text: "Ritroviamo Diallos a Villa Vulcano. Dice che la vendetta non è la risposta e che Tanith vede in lui la stoffa del campione; accetta che quella strada sia macchiata, nonostante il dolore per Lanya." },
+      { title: "Il rimorso", text: "Diallos ammette che, pur avendo sporcato le proprie mani, non ha ottenuto nulla. Si pente di aver rinunciato alla vendetta e di aver disonorato la sua casata." },
     ],
+    nextStep: { text: "Continuare gli incarichi di Villa Vulcano.", hypothetical: false },
+    trainerAdvice: "Se scompare Diallos, qualcuno aveva detto di cercare un uomo con mani delicate: ricordi?",
     portrait: {
       imageUrl: "./concepts/diallos.png",
       imageAlt: "Diallos con l’armatura decorata della casata Hoslow",
@@ -1029,10 +1030,11 @@ export const quests: QuestEntry[] = [
     npc: "Patches",
     region: "Sepolcride e Monte Gelmir",
     status: "in-corso",
-    summary: "Sul Monte Gelmir Patches ci inganna ancora, poi ci avverte di stare lontani da Villa Vulcano.",
+    updateKind: "aggiornata",
+    summary: "Patches è a Villa Vulcano: ci affida una caccia e sconfiggiamo Tragoth.",
     lastSeen: {
-      location: "Monte Gelmir",
-      note: "Torniamo da Patches dopo il calcio nel burrone e ascoltiamo il suo avvertimento.",
+      location: "Villa Vulcano, Monte Gelmir",
+      note: "Patches commercia nella villa e ci ha affidato un incarico.",
     },
     steps: [
       {
@@ -1052,7 +1054,9 @@ export const quests: QuestEntry[] = [
         text: "Torniamo da Patches dopo la trappola. Si mostra sorpreso di vederci vivi e tratta l’inganno come una lezione, poi riprende i suoi affari.",
       },
       { title: "Le pietre arcobaleno", text: "Sul Monte Gelmir seguiamo le pietre arcobaleno: Patches ci tira un calcio e ci fa cadere nel burrone. Torniamo da lui; si scusa, ci insegna il gesto «Calmati» e sostiene che a Villa Vulcano i Senzaluce vengano cacciati come animali." },
+      { title: "Un incarico per Patches", text: "Ritroviamo Patches a Villa Vulcano. Ci consegna una lettera con un incarico di caccia: sconfiggiamo Tragoth." },
     ],
+    nextStep: { text: "Confermare a Patches di aver battuto Tragoth.", hypothetical: false },
     portrait: {
       imageUrl: "./concepts/patches.png",
       imageAlt: "Primo piano di Patches, mercante calvo dal volto segnato",
@@ -1212,14 +1216,14 @@ export const quests: QuestEntry[] = [
     status: "in-corso",
     updateKind: "aggiornata",
     summary:
-      "Ritroviamo Rya a Villa Vulcano. Dopo il primo incarico dice di sentire oltre le pareti un respiro o lo strisciare di scaglie.",
+      "Rya rivela la sua vera forma di donna serpente e il nome Zorayas. Tanith è sua madre adottiva.",
     lastSeen: {
       location: "Villa Vulcano, Monte Gelmir",
-      note: "Dopo il primo incarico ci parla di rumori insoliti oltre i muri.",
+      note: "Zorayas ci confida la propria identità; anche Tanith ci parla di lei.",
     },
     destination: {
       location: "Villa Vulcano",
-      note: "L’invito di Rya ci ha condotti alla famiglia di Lady Tanith.",
+      note: "Ritroviamo Rya nella villa dopo averla raggiunta senza il suo accompagnamento.",
     },
     steps: [
       {
@@ -1243,7 +1247,9 @@ export const quests: QuestEntry[] = [
         text: "Rya ci invita a raggiungere l’Altopiano di Altus. Oltre al Grande Montacarichi di Dectus, segnala un vecchio tunnel che attraversa la rupe alla base della valle.",
       },
       { title: "Di nuovo insieme alla villa", text: "Ritroviamo Rya a Villa Vulcano. Dopo il primo incarico confida di sentire oltre le pareti un respiro o uno strisciare di scaglie, poi attribuisce i rumori alla stanchezza." },
+      { title: "Il segreto di Zorayas", text: "Dopo il secondo incarico scopriamo la vera forma di Rya: è una donna serpente di nome Zorayas. Ci chiede di custodire il segreto. Tanith conferma di essere sua madre adottiva e ci chiede di essere gentili con lei." },
     ],
+    nextStep: { text: "Raccontare a Zorayas di aver parlato con sua madre Tanith.", hypothetical: false },
     portrait: {
       imageUrl: "./concepts/rya.png",
       imageAlt: "Rya in abito verde, con pelle chiarissima e postura curva",
@@ -1312,8 +1318,9 @@ export const quests: QuestEntry[] = [
     npc: "Gowry e Millicent",
     region: "Caelid e Altopiano di Altus",
     status: "in-corso",
-    summary: "A nord delle Rovine di Lux, Millicent racconta di seguire le tracce di Malenia, che pensa si trovi oltre l’Albero Madre.",
-    lastSeen: { location: "Collina prospiciente l’Albero Madre, a nord delle Rovine di Lux", note: "Millicent dice che la marcescenza si è quietata e vorrebbe incontrare Malenia." },
+    updateKind: "aggiornata",
+    summary: "Millicent riceve la protesi della valchiria e spera di tornare a combattere con la spada.",
+    lastSeen: { location: "Collina prospiciente l’Albero Madre, a nord delle Rovine di Lux", note: "Consegniamo a Millicent la protesi aurea trovata a Castellombroso." },
     destination: { location: "A nord, oltre l’Albero Madre", note: "Millicent pensa che Malenia si trovi nelle terre oltre l’albero." },
     steps: [
       {
@@ -1349,9 +1356,10 @@ export const quests: QuestEntry[] = [
         text: "Durante uno scontro con un boss al confine dell’Altopiano di Altus evochiamo Millicent, che combatte al nostro fianco. La sua presenza conferma che il viaggio l’ha portata verso questa regione.",
       },
       { title: "Sulle tracce di Malenia", text: "A nord delle Rovine di Lux ritroviamo Millicent. La marcescenza è quieta; segue il percorso di Malenia dopo lo scontro con Radahn e vorrebbe incontrarla. Pensa che sia a nord, oltre l’Albero Madre." },
+      { title: "La protesi della valchiria", text: "A Castellombroso troviamo la protesi aurea della valchiria e la consegniamo a Millicent. Lei spera di poter tornare a impugnare una spada e aiutarci in battaglia." },
     ],
-    nextStep: { text: "Cercare nuovi indizi su dove sia andata Malenia.", hypothetical: true },
-    trainerAdvice: "Castello nella palude.",
+    nextStep: { text: "Cercare il segno di evocazione di Millicent per un boss già affrontato.", hypothetical: false },
+    trainerAdvice: "Dominula.",
     portrait: {
       imageUrl: "./quests/millicent.png",
       imageAlt: "Millicent accasciata nella chiesa, debilitata dalla marcescenza scarlatta",
@@ -1371,7 +1379,7 @@ export const quests: QuestEntry[] = [
         imagePosition: "50% 50%",
       },
     ],
-    linkedConceptIds: ["millicent", "marcescenza", "palude-aeonia", "sellia", "comandante-oneil", "cavalieri-marcescenti"],
+    linkedConceptIds: ["millicent", "marcescenza", "palude-aeonia", "sellia", "comandante-oneil", "cavalieri-marcescenti", "castellombroso"],
   },
   {
     id: "terra-promessa",
@@ -1414,7 +1422,7 @@ export const quests: QuestEntry[] = [
     linkedConceptIds: ["goldmask", "corhyn", "leyndell"],
   },
   {
-    id: "maledire-il-mondo", title: "Maledire il mondo", npc: "Mangiasterco", region: "Tavola Rotonda e Leyndell", status: "in-corso", updateKind: "aggiornata",
+    id: "maledire-il-mondo", title: "Maledire il mondo", npc: "Mangiasterco", region: "Tavola Rotonda e Leyndell", status: "in-corso",
     summary: "Il Mangiasterco riconosce la maledizione del semenzaio e ci chiede di liberare il suo corpo nelle fogne sotto la capitale.",
     lastSeen: { location: "Tavola Rotonda", note: "La sua forma rossa ci consegna la chiave e indica il corpo imprigionato nelle fogne." },
     destination: { location: "Prigione nelle fogne sotto Leyndell", note: "Il Mangiasterco dice che il suo corpo fisico è incatenato lì." },
@@ -1430,8 +1438,8 @@ export const quests: QuestEntry[] = [
     linkedConceptIds: ["mangiasterco", "roderika", "spiriti", "tavola-rotonda"],
   },
   {
-    id: "recusants", title: "Recusants", npc: "Lady Tanith e i ribelli", region: "Villa Vulcano, Monte Gelmir", status: "in-corso", updateKind: "nuova",
-    summary: "Ci uniamo alla famiglia di Villa Vulcano e completiamo il primo incarico di caccia. Uno spirito ci chiede di uccidere il grande serpente che ha divorato Rykard.",
+    id: "recusants", title: "Recusants", npc: "Lady Tanith e i ribelli", region: "Villa Vulcano, Monte Gelmir", status: "in-corso", updateKind: "aggiornata",
+    summary: "Completiamo il secondo incarico per Villa Vulcano. Tanith parla di Rykard e Bernahl ci affida una nuova caccia.",
     lastSeen: { location: "Villa Vulcano, Monte Gelmir", note: "Tanith, Rya, Diallos e Bernahl sono alla villa." },
     destination: { location: "Camera del lord, Villa Vulcano", note: "Lo spirito dice di avervi lasciato una lancia ammazza-serpenti." },
     steps: [
@@ -1439,8 +1447,9 @@ export const quests: QuestEntry[] = [
       { title: "Il primo incarico", text: "Leggiamo la lettera della villa e portiamo a termine il primo incarico di assassinio. Tanith ci accoglie come membri a pieno titolo e ci ricompensa con la stregoneria Proiettile magmatico. Bernahl si presenta come ribelle e ci offre arti di guerra." },
       { title: "Oltre le pareti", text: "Scopriamo una galleria segreta che sembra condurre nelle zone proibite della villa. Rya ci parla di rumori di respiro o di scaglie oltre i muri." },
       { title: "La supplica dello spirito", text: "Uno spirito nel corridoio ci chiede di uccidere il grande serpente che ha divorato il pretore Rykard. Dice di aver lasciato una lancia ammazza-serpenti nella camera del lord e vuole risparmiare ulteriore disonore alle ambizioni di Rykard." },
+      { title: "Il secondo incarico", text: "Invadiamo Rileigh e lo sconfiggiamo per conto della villa, ottenendo la Fiala di Crepus. Tanith ci ricompensa con la Lama osso di serpe e rivela che Rykard guida la ribellione. Bernahl ci consegna una lettera per cacciare alcuni dei primi Senzaluce della Tavola Rotonda." },
     ],
-    nextStep: { text: "Completare altri incarichi.", hypothetical: false },
+    nextStep: { text: "Completare altri incarichi e continuare a parlare con Zorayas.", hypothetical: false },
     portrait: { imageUrl: "./concepts/tanith.webp", imageAlt: "Lady Tanith nella sala di Villa Vulcano" },
     linkedConceptIds: ["monte-gelmir", "tanith", "rykard", "bernahl", "rya", "diallos"],
   },
