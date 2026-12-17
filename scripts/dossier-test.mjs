@@ -17,7 +17,7 @@ try {
   assert.equal(await page.locator('#dossier-detail-title').textContent(), 'Kalé')
   assert.equal(await page.locator('.urgent-reminder').count(), 0)
   const groupButtons = page.locator('.dossier-rail button')
-  assert.equal(await groupButtons.count(), 17)
+  assert.equal(await groupButtons.count(), 16)
   await groupButtons.nth(3).click()
   assert.equal(await page.locator('#dossier-page-title').textContent(), 'Stregoneria')
   await page.getByRole('button', { name: 'Apri Iji', exact: true }).click()
@@ -38,7 +38,7 @@ try {
   assert.match(await page.locator('.dossier-text-section').nth(1).textContent(), /quella terra, un tempo benedetta/i)
   assert.equal(await page.locator('.dossier-external-links a').getAttribute('href'), 'https://www.youtube.com/watch?v=GnnvyQn9EPo')
   const allIds = new Set()
-  for (let index = 0; index < 17; index++) {
+  for (let index = 0; index < 16; index++) {
     await groupButtons.nth(index).click()
     await page.waitForFunction(index => document.querySelectorAll('.dossier-rail button')[index]?.getAttribute('aria-current') === 'true', index)
     const cards = await page.locator('.dossier-note').evaluateAll(elements => elements.map(element => {
@@ -53,6 +53,9 @@ try {
   assert.equal(allIds.size, 138)
 
   await groupButtons.nth(13).click()
+  assert.equal(await page.locator('#dossier-page-title').textContent(), 'Altopiano di Altus')
+  await page.getByRole('button', { name: 'Apri Castellombroso', exact: true }).click()
+  assert.match(await page.locator('.dossier-detail').textContent(), /Marais.*Malenia.*Elemer/is)
   await page.getByRole('button', { name: 'Apri Dominula, villaggio dei mulini', exact: true }).click()
   assert.match(await page.locator('.dossier-detail').textContent(), /pregano.*Sacriderma.*scuoiano.*nobili.*rito macabro.*Marika/is)
   await page.locator('.dossier-detail-scroll > .dossier-image-open img').evaluate(image => image.decode())
