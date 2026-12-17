@@ -79,6 +79,11 @@ const conceptArchive: LoreConcept[] = [
     }],
     textSections: [
       {
+        title: 'Il Velo coprente',
+        text: 'Il Velo coprente è ricavato dai brandelli dei veli usati dalle assassine per nascondersi durante la Notte dei Neri Coltelli.',
+        highlighted: true,
+      },
+      {
         title: 'Alecto e Tiche',
         text: 'Le ceneri di Tiche raccontano che fu una delle assassine che intrisero i pugnali della Runa della Morte e uccisero Godwyn l’Aureo. Figlia di Alecto, capo dei Neri Coltelli, Tiche morì proteggendo la madre durante la fuga dalla capitale.',
       },
@@ -2106,12 +2111,12 @@ const conceptArchive: LoreConcept[] = [
     tags: ['Serosh', 'Godfrey', 'Radahn', 'armatura', 'stirpe aurea', 'leone', 'consigliere'], position: { x: 50, y: 96 },
   },
   {
-    id: 'rya', name: 'Rya', eyebrow: 'Esploratrice dalla postura insolita',
+    id: 'rya', name: 'Zorayas', eyebrow: 'Esploratrice di Villa Vulcano',
     category: 'Personaggio', state: 'osservato', liveReadStatus: 'da-leggere',
     summary: 'Esploratrice al servizio di Lady Tanith, incaricata di reclutare Senzaluce per la famiglia di Villa Vulcano.',
     body: 'Rya serve Lady Tanith e cerca Senzaluce dal cuore saldo per la famiglia di Villa Vulcano. Porta un medaglione di grande importanza con il ritratto di una donna straniera; per l’oggetto e il suo ladro vedi Mercante di gamberi.',
     textSections: [{ title: 'Zorayas', text: 'Rya rivela di essere una donna serpente e di chiamarsi Zorayas. Tanith è sua madre adottiva; le è stato detto che nacque per grazia di un re glorioso. È fiera del proprio aspetto, ma lo cela quando recluta Senzaluce per evitare la crudeltà altrui. Chiede a Red di custodire il suo segreto.', highlighted: true }, { title: 'Rumori oltre le pareti', text: 'Dopo il primo incarico a Villa Vulcano, Rya dice di sentire oltre i muri strani rumori simili a un respiro o allo strisciare di scaglie. Subito si corregge, attribuendoli alla stanchezza.' }],
-    imageUrl: './concepts/rya.png', imageAlt: 'Rya in abito verde, con pelle chiarissima e postura curva', imagePosition: '50% 20%',
+    imageUrl: './concepts/zorayas.jpg', imageAlt: 'Fan art di Zorayas nella sua forma serpentina con mantello verde', imagePosition: '50% 38%',
     evidence: ['Serve Lady Tanith di Villa Vulcano.', 'Recluta Senzaluce per una famiglia di campioni.', 'Attribuisce grande importanza al medaglione rubato.'],
     questions: ['Che cosa produce i rumori oltre i muri della villa?', 'Chi rappresenta la donna sul medaglione?', 'Chi è il re glorioso nominato da Zorayas?'],
     tags: ['Rya', 'Lady Tanith', 'Villa Vulcano', 'Altopiano di Altus', 'medaglione rubato'], position: { x: 80, y: 96 },
@@ -2701,22 +2706,16 @@ const conceptArchive: LoreConcept[] = [
   {
     id: 'castellombroso', name: 'Castellombroso', eyebrow: 'I Marais e la valchiria', category: 'Luogo', state: 'osservato', liveReadStatus: 'da-leggere',
     summary: 'La dimora dei Marais custodiva la protesi della valchiria e la spada sottratta da Elemer delle Spine.',
+    imageUrl: './concepts/castellombroso.jpg', imageAlt: 'Il ritratto di Malenia nel salone di Castellombroso', imagePosition: '50% 35%',
     body: 'La casata Marais governava Castellombroso ed era una famiglia di carnefici. Il signore Maleigh Marais abbracciava la protesi aurea della valchiria con un solo braccio, sostenendo di sentire la presenza della propria dea. Nel salone si trova un ritratto di Malenia e nel castello sono presenti cavalieri marcescenti. Uno spirito condanna la casata per essersi invaghita della «arpia mutilata» e racconta che il colpevole prese il castello e la spada di famiglia.',
     textSections: [{ title: 'Elemer delle Spine', text: 'Elemer, il Cacciatore di Globi Cinerei, sottrasse la Spada del boia dei Marais al momento della propria imminente esecuzione. Impresse nella lama le arti di Eochaid, terra di asceti fieramente solitari da cui proviene anche il suo grande scudo avvolto di spine.' }],
     evidence: ['Maleigh Marais venerava la valchiria e ne custodiva la protesi.', 'Il castello ospita un ritratto di Malenia e cavalieri marcescenti.', 'Elemer si impossessò della spada dei Marais.'],
-    questions: ['Che cosa accadde fra i Marais e Malenia?'], tags: ['Castellombroso', 'Marais', 'Malenia', 'Elemer', 'Eochaid', 'protesi'], position: { x: 90, y: 88 },
-  },
-  {
-    id: 'caverna-del-savio', name: 'Caverna del Savio', eyebrow: 'Assassini e necromanzia', category: 'Luogo', state: 'osservato', liveReadStatus: 'da-leggere',
-    summary: 'Gli oggetti della caverna raccontano gli assassini di Montecorvo, il necromante Garris e i veli dei Neri Coltelli.',
-    body: 'Le Grinfie rapaci e le Piume nere appartengono agli assassini di Montecorvo, che usano oggetti rituali per assumere le sembianze dei necrorapaci. La maschera scheletrica, stretta sul volto, preserva i loro istinti umani. Il necromante e saggio eretico Garris impugnava Capifamiglia: le tre teste bronzee sembrano raffigurare sua moglie e i suoi due figli.',
-    textSections: [{ title: 'Un velo e un lume', text: 'Il Velo coprente è ricavato dai veli usati dagli assassini per nascondersi durante la Notte dei Neri Coltelli. Lo Scudo a mandorla del lume reca un lume acceso, presagio di un peccato cardinale e simbolo dichiarato illegale.' }],
-    evidence: ['Gli assassini di Montecorvo imitano i necrorapaci.', 'Garris usava un’arma con tre teste bronzee.', 'Il velo risale alla Notte dei Neri Coltelli.'], questions: ['Che cosa rappresenta il lume acceso?'], tags: ['Caverna del Savio', 'Montecorvo', 'necrorapaci', 'Garris', 'Neri Coltelli', 'lume'], position: { x: 70, y: 88 },
+    questions: ['Che cosa accadde fra i Marais e Malenia?'], tags: ['Castellombroso', 'Marais', 'Malenia', 'Elemer', 'Eochaid', 'protesi'], position: { x: 50, y: 84.4 },
   },
 ]
 
-const currentEpisodeConceptIds = new Set<string>(['progenie', 'crogiolo-primordiale', 'fia', 'altus-indizi-aurei', 'incubi-di-red', 'millicent', 'diallos', 'patches', 'tanith', 'bernahl', 'tavola-rotonda', 'rya', 'cacciatore-globi-cinerei', 'castellombroso', 'caverna-del-savio'])
-const currentEpisodeUpdatedConceptIds = new Set<string>(['progenie', 'crogiolo-primordiale', 'fia', 'altus-indizi-aurei', 'incubi-di-red', 'millicent', 'diallos', 'patches', 'tanith', 'bernahl', 'tavola-rotonda', 'rya', 'cacciatore-globi-cinerei'])
+const currentEpisodeConceptIds = new Set<string>(['progenie', 'crogiolo-primordiale', 'fia', 'altus-indizi-aurei', 'incubi-di-red', 'millicent', 'diallos', 'patches', 'tanith', 'bernahl', 'tavola-rotonda', 'rya', 'cacciatore-globi-cinerei', 'castellombroso', 'assassine-neri-coltelli'])
+const currentEpisodeUpdatedConceptIds = new Set<string>(['progenie', 'crogiolo-primordiale', 'fia', 'altus-indizi-aurei', 'incubi-di-red', 'millicent', 'diallos', 'patches', 'tanith', 'bernahl', 'tavola-rotonda', 'rya', 'cacciatore-globi-cinerei', 'assassine-neri-coltelli'])
 
 export const concepts: LoreConcept[] = conceptArchive.map((concept) => ({
   ...concept,
@@ -2730,7 +2729,6 @@ export const connections: LoreConnection[] = [
   { id: 'castellombroso-elemer', from: 'castellombroso', to: 'cacciatore-globi-cinerei', label: 'spada dei Marais', note: 'Elemer sottrasse la spada della casata Marais.', kind: 'traccia' },
   { id: 'castellombroso-millicent', from: 'castellombroso', to: 'millicent', label: 'protesi della valchiria', note: 'La protesi trovata al castello è stata donata a Millicent.', kind: 'traccia' },
   { id: 'progenie-crogiolo', from: 'progenie', to: 'crogiolo-primordiale', label: 'contatto con il Crogiolo', note: 'La Progenie è ritenuta una punizione per il contatto con il Crogiolo.', kind: 'traccia' },
-  { id: 'savio-neri-coltelli', from: 'caverna-del-savio', to: 'notte-neri-coltelli', label: 'velo degli assassini', note: 'Il Velo coprente proviene dai veli usati nella Notte dei Neri Coltelli.', kind: 'traccia' },
   { id: 'gelmir-tanith', from: 'monte-gelmir', to: 'tanith', label: 'padrona della villa', note: 'Tanith guida la famiglia di Villa Vulcano.', kind: 'traccia' },
   { id: 'gelmir-rykard', from: 'monte-gelmir', to: 'rykard', label: 'signore del Gelmir', note: 'I cavalieri del Gelmir erano fedeli al pretore Rykard.', kind: 'traccia' },
   { id: 'tanith-bernahl', from: 'tanith', to: 'bernahl', label: 'ribelli della villa', note: 'Bernahl è uno dei ribelli della famiglia di Villa Vulcano.', kind: 'traccia' },

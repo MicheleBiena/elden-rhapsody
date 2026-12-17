@@ -50,7 +50,7 @@ try {
       assert.equal(cards[a].x < cards[b].right && cards[a].right > cards[b].x && cards[a].y < cards[b].bottom && cards[a].bottom > cards[b].y, false, `Cards overlap: ${cards[a].id}, ${cards[b].id}`)
     }
   }
-  assert.equal(allIds.size, 139)
+  assert.equal(allIds.size, 138)
 
   await groupButtons.nth(13).click()
   await page.getByRole('button', { name: 'Apri Dominula, villaggio dei mulini', exact: true }).click()
@@ -177,7 +177,7 @@ try {
   assert.match(await page.locator('.dossier-detail').textContent(), /Barriera di Thops.*devia.*nuova Epitome/is)
   assert.equal(await page.locator('.live-update-highlight').count(), 0)
   await page.locator('.dossier-detail-scroll > .dossier-image-open img.concept-image').evaluate(image => image.decode())
-  await page.getByRole('button', { name: 'Apri Rya', exact: true }).click()
+  await page.getByRole('button', { name: 'Apri Zorayas', exact: true }).click()
   assert.match(await page.locator('.dossier-detail').textContent(), /Lady Tanith.*Villa Vulcano.*medaglione/is)
   await page.getByRole('button', { name: 'Apri Mercante di gamberi', exact: true }).click()
   assert.match(await page.locator('.dossier-detail').textContent(), /medaglione.*donna.*paese straniero/is)
@@ -309,17 +309,17 @@ try {
   await page.waitForFunction(() => document.querySelector('#dossier-page-title').textContent === 'Castel Morne')
   assert.equal(await page.locator('#dossier-detail-title').textContent(), 'Progenie')
 
-  const liveNotes = ['patches', 'cacciatore-globi-cinerei', 'rya', 'incubi-di-red', 'progenie', 'millicent', 'crogiolo-primordiale', 'tavola-rotonda', 'diallos', 'fia', 'altus-indizi-aurei', 'caverna-del-savio', 'castellombroso', 'tanith', 'bernahl']
+  const liveNotes = ['assassine-neri-coltelli', 'patches', 'cacciatore-globi-cinerei', 'rya', 'incubi-di-red', 'progenie', 'millicent', 'crogiolo-primordiale', 'tavola-rotonda', 'diallos', 'fia', 'altus-indizi-aurei', 'castellombroso', 'tanith', 'bernahl']
   await page.getByRole('button', { name: '15 da leggere', exact: true }).click()
   for (const [index, id] of liveNotes.entries()) {
     await page.waitForURL(new RegExp(`#/board/${id}$`))
-    const isNew = ['castellombroso', 'caverna-del-savio'].includes(id)
+    const isNew = id === 'castellombroso'
     assert.match(await page.locator('.dossier-detail-meta').textContent(), isNew ? /Nuova/ : /Aggiornata/)
     const highlights = await page.locator('.dossier-text-section.is-highlighted').count() + await page.locator('.live-update-highlight').count()
     assert.equal(highlights, isNew ? 0 : 1, `${id}: solo le informazioni da leggere sono evidenziate`)
     if (id === 'rya') assert.match(await page.locator('.dossier-detail').textContent(), /Zorayas.*serpente|serpente.*Zorayas/is)
     if (id === 'castellombroso') assert.match(await page.locator('.dossier-detail').textContent(), /Marais.*Malenia.*Elemer/is)
-    if (id === 'caverna-del-savio') assert.match(await page.locator('.dossier-detail').textContent(), /Montecorvo.*Garris.*veli/is)
+    if (id === 'assassine-neri-coltelli') assert.match(await page.locator('.dossier-detail').textContent(), /Velo coprente.*veli.*Notte dei Neri Coltelli/is)
     if (index < liveNotes.length - 1) await page.getByRole('button', { name: 'Appunto successivo', exact: true }).click()
   }
   await page.getByRole('button', { name: 'Esci dalla lettura live', exact: true }).click()
@@ -412,9 +412,9 @@ try {
   await page.evaluate(() => localStorage.removeItem('elden-rhapsody:board-positions-v8'))
   await page.evaluate(() => localStorage.removeItem('elden-rhapsody:board-positions-v7'))
   await page.getByRole('button', { name: 'Lavagna completa', exact: true }).click()
-  assert.equal(await page.locator('.concept-card').count(), 139)
+  assert.equal(await page.locator('.concept-card').count(), 138)
   assert.equal(await page.evaluate(() => localStorage.getItem('elden-rhapsody:board-positions-v6')), oldPositions)
-  await page.waitForFunction(() => Object.keys(JSON.parse(localStorage.getItem('elden-rhapsody:board-positions-v21') || '{}')).length === 139)
+  await page.waitForFunction(() => Object.keys(JSON.parse(localStorage.getItem('elden-rhapsody:board-positions-v21') || '{}')).length === 138)
   const v10Positions = '{"elden-ring":{"x":22,"y":4.8},"godrick-innestato":{"x":40,"y":18}}'
   await page.evaluate(value => {
     localStorage.setItem('elden-rhapsody:board-positions-v10', value)
@@ -463,7 +463,7 @@ try {
   await page.getByRole('button', { name: 'Torna al fascicolo', exact: true }).click()
   await page.waitForURL(/#\/board$/)
   assert.deepEqual(errors, [])
-  console.log('Dossiers passed: 139 cards, 15 unread, overlap repair, dragging, keyboard, zoom, links, history, search, mobile and legacy migration.')
+  console.log('Dossiers passed: 138 cards, 15 unread, overlap repair, dragging, keyboard, zoom, links, history, search, mobile and legacy migration.')
 } finally {
   await browser.close()
 }

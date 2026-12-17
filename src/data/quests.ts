@@ -1211,7 +1211,7 @@ export const quests: QuestEntry[] = [
   {
     id: "rya",
     title: "Family’s complicated",
-    npc: "Rya l’esploratrice",
+    npc: "Zorayas (Rya)",
     region: "Liurnia Lacustre e Villa Vulcano",
     status: "in-corso",
     updateKind: "aggiornata",
@@ -1251,9 +1251,9 @@ export const quests: QuestEntry[] = [
     ],
     nextStep: { text: "Raccontare a Zorayas di aver parlato con sua madre Tanith.", hypothetical: false },
     portrait: {
-      imageUrl: "./concepts/rya.png",
-      imageAlt: "Rya in abito verde, con pelle chiarissima e postura curva",
-      imagePosition: "50% 20%",
+      imageUrl: "./concepts/zorayas.jpg",
+      imageAlt: "Fan art di Zorayas nella sua forma serpentina con mantello verde",
+      imagePosition: "50% 38%",
     },
     gallery: [
       {
