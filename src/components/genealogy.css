@@ -1,0 +1,10 @@
+.genealogy { margin: 1.5rem 0; padding: 1rem; border: 1px solid #aa8b50; background: #e8dbb655; }
+.genealogy > h3 { margin-top: 0; }
+.genealogy-branches { display: grid; gap: .75rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); }
+.genealogy-branch { min-width: 0; padding: .8rem; border: 1px solid #a48b60; background: #f8efd866; }
+.genealogy-branch h4 { margin: 0 0 .7rem; }
+.genealogy-branch h4 span { font-weight: normal; font-size: .85em; }
+.genealogy-people { display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem; }
+.genealogy-person { padding: .3rem .55rem; border: 1px solid #886d3c; border-radius: .2rem; background: #f8efd8; text-align: center; }
+.genealogy-relation { margin: .55rem 0 !important; color: #65491f; text-align: center; font-size: .86em; }
+.genealogy-children { border-top: 1px solid #a48b60; padding-top: .55rem; }

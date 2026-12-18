@@ -11,6 +11,7 @@ import { ConceptImage } from './ConceptImage'
 import { HighlightedText } from './HighlightedText'
 import { ImageLightbox } from './ImageLightbox'
 import { KeywordText } from './KeywordText'
+import { Genealogy } from './Genealogy'
 
 const sceneWidth = 880
 const cardHeight = 262
@@ -309,6 +310,7 @@ export function DossierBoard({ activeConceptId, onOpenConcept, onCloseConcept, q
                 <p className="dossier-state">{selectedConcept.id === 'elden-ring' ? 'Punto di partenza del gioco' : stateLabels[selectedConcept.state]}</p>
                 <p className="dossier-summary"><KeywordText text={selectedConcept.summary} keyword={normalizedQuery} /></p>
                 <p><HighlightedText text={selectedConcept.body} keyword={normalizedQuery} highlights={selectedConcept.liveUpdateKind === 'aggiornata' ? selectedConcept.bodyHighlights : undefined} /></p>
+                {selectedConcept.id === 'albero-genealogico-aureo' && <Genealogy />}
                 {selectedConcept.gallery?.filter(item => isSafeContentUrl(item.imageUrl)).map(item => <figure className="dossier-gallery" key={item.imageUrl}><button type="button" className="image-open-button dossier-gallery-open" aria-label={`Ingrandisci: ${item.caption || item.imageAlt}`} onClick={() => setPhoto(item)}><img src={item.imageUrl} alt={item.imageAlt} loading="lazy" decoding="async" referrerPolicy="no-referrer" /><span className="image-open-button__icon"><Expand aria-hidden="true" /></span></button><figcaption><KeywordText text={item.caption} keyword={normalizedQuery} /></figcaption></figure>)}
                 {selectedConcept.textSections?.map(section => {
                   const isCurrentUpdate = selectedConcept.liveUpdateKind === 'aggiornata' && section.highlighted

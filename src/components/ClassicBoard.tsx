@@ -28,6 +28,7 @@ import { ConceptImage } from './ConceptImage'
 import { HighlightedText } from './HighlightedText'
 import { ImageLightbox } from './ImageLightbox'
 import { KeywordText } from './KeywordText'
+import { Genealogy } from './Genealogy'
 
 const legacyBoardHeight = 3600
 const previousBoardHeight = 4400
@@ -1292,6 +1293,7 @@ function ConceptDialog({
           <h2 id="concept-dialog-title"><KeywordText text={concept.name} keyword={keyword} /></h2>
           <p className="dialog-lede"><KeywordText text={concept.summary} keyword={keyword} /></p>
           <p><HighlightedText text={concept.body} keyword={keyword} highlights={concept.liveUpdateKind === 'aggiornata' ? concept.bodyHighlights : undefined} /></p>
+          {concept.id === 'albero-genealogico-aureo' && <Genealogy />}
 
           {concept.textSections?.map((section) => {
             const isCurrentUpdate = concept.liveUpdateKind === 'aggiornata' && section.highlighted
