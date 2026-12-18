@@ -8,3 +8,4 @@ artifacts/
 *.zip
 *.tsbuildinfo
 PROJECT-LEFTOFF.local.md
+.editorial-local/

@@ -83,7 +83,7 @@ Gli ID devono corrispondere a schede già presenti nella lavagna, non ai loro ti
 
 1. Esegui `npm run dev` e apri il Questbook per controllare il risultato.
 2. Esegui `npm run build`: verifica anche eventuali errori nella struttura delle voci.
-3. Fai commit e push su `main`: GitHub Actions ricostruisce e pubblica il sito.
+3. Solo con autorizzazione esplicita dell'autore, fai commit e push su `main`: GitHub Actions ricostruisce e pubblica il sito. Il [protocollo editoriale](docs/editorial/WORKFLOW.md) descrive approvazioni e verifiche.
 
 Nota per chi mantiene i test: `scripts/questbook-test.mjs` controlla anche l’elenco delle quest pubblicate. Quando cambia la lista, aggiorna quelle aspettative. Il diario vuoto viene verificato separatamente con dati di prova.
 

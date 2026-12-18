@@ -5,8 +5,9 @@ Durante le live nomi, dialoghi, oggetti e ipotesi si accumulano in fretta; quest
 sito serve a rimetterli in ordine senza anticipare ciò che il gioco non ha ancora
 mostrato.
 
-Non è una wiki e non prova a ricostruire il gioco a posteriori. Se un'informazione
-non è comparsa durante la run, qui non dovrebbe esserci.
+Non è una wiki e non prova a ricostruire il gioco a posteriori. Le informazioni non
+ancora emerse nella run entrano soltanto quando l'autore ne autorizza esplicitamente
+l'anticipazione.
 
 [Apri Elden Rhapsody](https://michelebiena.github.io/elden-rhapsody/#/board)
 
@@ -151,6 +152,93 @@ Il progetto usa React, TypeScript e Vite.
 npm install
 npm run dev
 ```
+
+### Lookup editoriale locale
+
+I due comandi leggono i dati esistenti in memoria, senza server, rete o modifiche ai cataloghi. Accettano più ricerche, ciascuna fra virgolette se contiene spazi:
+
+Su PowerShell in questo ambiente usare `npm.cmd`: il wrapper `npm.ps1` può intercettare opzioni come `--limit` e `--json` invece di inoltrarle. Negli altri ambienti si può usare `npm` al posto di `npm.cmd`.
+
+```bash
+npm.cmd run editorial:lookup -- "Millicent" "Gowry" "Caelid" --limit 3
+npm.cmd run editorial:lookup -- "valchiria" --full
+npm.cmd run editorial:lookup -- "valchiria" --full --author --json
+npm.cmd run editorial:item -- "Velo coprente" "Protesi della valchiria" --full
+npm.cmd run editorial:item -- "Bloodhound's Fang" --limit 3
+npm.cmd run editorial:item -- 6010 --category talismans --json
+npm.cmd run test:editorial
+```
+
+Entrambi supportano `--limit` (da 1 a 50 risultati per ricerca, predefinito 8), `--full`, `--json` e `--help`. Con `npm.cmd run --silent` il JSON non è preceduto dall'intestazione di npm. I risultati indicano totale, ambiguità e troncamento; nessuna corrispondenza produce una lista vuota. Argomenti o categorie non validi terminano con errore.
+
+Il lookup dei fascicoli cerca anche nelle quest e restituisce collegamenti, immagini e fonte. I consigli di Trainer sono esclusi dalla ricerca e dai risultati predefiniti; `--full --author` li include solo come `authorOnly` nei dettagli delle quest. L'archivio post-run resta escluso.
+
+Il lookup oggetti accetta le categorie `weapons`, `armor`, `talismans`, `spells`, `goods` e, con i cataloghi locali, `magic`, `ashes_of_war`, `arts`. Senza `--category` ricerca in tutte. Se il catalogo FMG locale è disponibile usa i nomi ufficiali italiani e inglesi e i testi associati; `--lang it|en|both` seleziona le descrizioni dettagliate (`it` predefinito). Le varianti delle armi possono produrre più risultati. L'ID base segue la normalizzazione del Build Lab; `fmgId` e `buildLabId` restano distinti e quest'ultimo esiste solo per corrispondenze esatte di categoria e ID.
+
+Senza catalogo FMG il comando torna ai dati del Build Lab: nome prevalentemente italiano senza lingua certa per ogni voce, descrizioni limitate e nessun dizionario inglese completo. La ricerca inglese può usare il nome del file dell'icona, segnalato come `icon_filename`, che non è una traduzione ufficiale. Dati mancanti, ambiguità e provenienza sono indicati nell'output.
+
+### Cataloghi FMG locali e riservati
+
+`.editorial-local/` è ignorata da Git e non fa parte dell'app o della build. Contiene materiale potenzialmente spoiler: i risultati dei comandi seguenti sono destinati all'autore e l'esistenza di un record non significa che Red l'abbia scoperto. Non importare questi dati in `src/` o `public/`.
+
+Prerequisiti: archivi originali già estratti con UXM in `Game/msg/itait` e `Game/msg/engus`; WitchyBND 3.0.0.1. L'installazione Steam usata qui è `C:\Program Files (x86)\Steam\steamapps\common\ELDEN RING\Game\msg`. Il comando di acquisizione copia soltanto item/menu e varianti DLC, calcola SHA-256 e registra il build Steam in `.editorial-local/manifests/archives.json`. Non usa UXM e non modifica Steam. `ELDEN_GAME_MSG` e `ELDEN_STEAM_MANIFEST` consentono di indicare rispettivamente il percorso originale e il suo manifest Steam quando diversi.
+
+Per predisporre Witchy nella directory locale, copiare da `C:\WebProgramming\EldenRingTools\Witchy` i file `WitchyBND.exe`, `libzstd.dll`, `SharpShell.dll` e `appsettings.json` in `.editorial-local/tool/`; configurare la copia locale con `Offline: true`, `GitBackup: false`, `PauseOnError: false` ed `EndDelay: 0`. La versione verificata di Witchy scrive anche `AppData\Roaming\WitchyBND\appsettings.user.json`: in un sandbox può richiedere accesso a quel file. L'esecuzione usa `--passive --unpack --recursive` e opera sulle copie di lavoro, lasciando intatti i file in `raw/`.
+
+```powershell
+npm.cmd run editorial:acquire
+npm.cmd run editorial:extract
+npm.cmd run editorial:catalog
+npm.cmd run editorial:item -- "Valkyrie's Prosthesis" --full --lang both
+npm.cmd run editorial:entity -- "Shaded Castle" --lang both
+npm.cmd run editorial:dialogue -- "ago d'oro" --limit 3 --json
+npm.cmd run editorial:verify-local
+```
+
+`editorial:extract` e `editorial:catalog` usano le copie locali e non richiedono più gli archivi estratti in Steam. L'acquisizione non sovrascrive una copia con hash diverso: dopo un aggiornamento del gioco conservare separatamente il vecchio set locale e acquisirne uno nuovo. Il catalogo è rigenerabile dai file già estratti. Entità e dialoghi supportano ricerche multiple, `--limit`, `--full`, `--lang` e `--json`; in assenza dei cataloghi locali segnalano come prepararli.
+
+`manifests/fmg-inventory.json` registra tabelle, conteggi, ID, corrispondenze linguistiche e sovrapposizioni; `resources.json` collega i manifest alle risorse. I record conservano la provenienza per campo e lingua. La regola riproducibile adottata sceglie, per una stessa tabella, la copia nell'archivio più recente (`dlc02`, `dlc01`, base), quindi applica i livelli di tabella `_dlc02`, `_dlc01`, base in ordine crescente; testi vuoti, `%null%`, `[ERROR]` e `DLC dummy` non sovrascrivono valori utili. I conflitti effettivi sono registrati nel manifest. Questa precedenza è una scelta dell'importatore da rivalutare se i dati o il comportamento del gioco cambiano.
+
+Le tabelle `PlaceName` e `NpcName` non distinguono automaticamente personaggi, nemici e boss. I dialoghi mantengono tabella e ID, senza attribuzione automatica a NPC, sequenza o condizioni di quest. Le descrizioni, i dialoghi e i nomi locali possono contenere informazioni future.
+
+### Inventari locali dei luoghi
+
+I lookup sono **offline e in sola lettura**; mostrano oggetti potenzialmente ottenibili, non raccolte confermate. Gli inventari sono esplicitamente parziali o completi secondo la fonte e l'operatore, e non aggiornano fascicoli o quest:
+
+```powershell
+npm.cmd run editorial:location -- "Castellombroso" --limit 8
+npm.cmd run editorial:location -- "The Shaded Castle" --full --json
+npm.cmd run editorial:location-import -- .editorial-local/sessions/inventario.json
+npm.cmd run editorial:location-resolve -- place_name:6302700 "nome ambiguo" goods:8977
+npm.cmd run editorial:keyword -- goods:8977 "Valchiria" "Maleigh Marais" --approve --by Trainer
+```
+
+`editorial:location` accetta più luoghi, `--limit`, `--full` e `--json`. Se un nome corrisponde a più ID FMG e non ha un alias esplicitamente verificato, elenca i candidati senza sceglierne uno. Il riferimento a un'immagine remota non ne garantisce la disponibilità in rete.
+
+L'importazione è assistita, senza scraping. Un file locale può usare questa struttura; gli ID e la fonte qui sotto sono soltanto esempi di formato:
+
+```json
+{
+  "locationId": "place_name:6302700",
+  "locationType": "dungeon",
+  "coverage": "partial",
+  "aliases": [{ "value": "Castellombroso", "verified": true, "source": "author" }],
+  "source": { "id": "guida-esempio", "name": "Guida consultata", "kind": "external-location", "url": "https://example.com/", "consultedAt": "2026-01-01", "license": "da verificare", "informationType": "ottenimento" },
+  "items": [{ "name": "Nome dell'oggetto", "acquisitionType": "pickup", "conditions": [], "verificationStatus": "unverified" }]
+}
+```
+
+La fonte può anche avere `kind: "author"`. Il `locationType` è facoltativo e può essere `region`, `subregion`, `dungeon`, `location` o `unknown`: viene indicato dall'operatore, non dedotto. Gli oggetti possono specificare `itemKey` come `goods:8977` per una scelta verificata. Tipi supportati: `pickup`, `boss_reward`, `guaranteed_drop`, `random_drop`, `quest_reward`, `purchase`, `unknown`. Una corrispondenza parziale o multipla rimane irrisolta; il comando `location-resolve` registra una scelta esplicita senza dichiararla automaticamente scoperta o approvata dall'autore. Gli alias di oggetto verificati facoltativi sono un array locale in `.editorial-local/sources/item-aliases.json`, con `value`, `itemKey`, `verified: true` e `source`.
+
+Gli inventari vivono in `.editorial-local/cache/locations/`; l'importazione aggiorna soltanto il luogo specificato, unendo le voci e conservando le verifiche di livello superiore. La consultazione non contatta la rete e non scrive file. Per default, dopo 90 giorni la cache è segnalata `stale`, senza cancellazioni; `staleAfterDays` può essere impostato nell'importazione. Il registro condiviso è `.editorial-local/sources/registry.json` e punta ai manifest FMG esistenti. Eseguire importazioni in sequenza: non è previsto un coordinamento fra processi concorrenti.
+
+Le parole chiave sono annotazioni editoriali, non testi ufficiali. `editorial:keyword` salva una o due parole, lingua, autore, stato e SHA-256 della descrizione FMG. Se la descrizione cambia, il lookup mostra `stale` e conserva le parole per revisione. `--approve` registra un'approvazione esplicita; un'annotazione approvata non viene sostituita senza `--replace-approved`. Codex le propone quando necessarie; il comando non le genera da solo né in massa.
+
+### Protocollo editoriale
+
+Il punto di ingresso per Codex è [AGENTS.md](AGENTS.md). Workflow, decisioni, comandi e validazione sono descritti in [docs/editorial](docs/editorial/WORKFLOW.md); il protocollo prevale sugli appunti locali storici quando documenta decisioni più recenti.
+
+Per immagini editoriali certamente associate è possibile creare `.editorial-local/sources/editorial-images.json`, ad esempio `{"goods:8977":{"url":"./concepts/esempio.png","verified":true,"source":"author"}}`. Il resolver condiviso usa prima tale riferimento verificato, poi l'icona SaveForge del Build Lab, altrimenti segnala immagine mancante. Il placeholder Lucide non è contato come immagine. Le condizioni di licenza della fonte e dei singoli asset vanno verificate prima di un eventuale riutilizzo pubblico.
 
 Per controllare la build di produzione:
 

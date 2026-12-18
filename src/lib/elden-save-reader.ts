@@ -221,15 +221,30 @@ function getInventoryLayout(view: DataView, chrAsmOffset: number, slotEnd: numbe
   return { entries: [], endOffset: chrAsmOffset + 0x9070 }
 }
 
-function getIconUrl(category: Exclude<ItemCategory, 'spell'>, id: number): string | undefined {
+// Supplemental mapping verified against the pinned SaveForge key_items.go.
+const verifiedGoodsIcons: Record<string, string> = {
+  '8977': 'items/key_items/valkyries_prosthesis.png',
+}
+
+export function getIconUrl(category: ItemCategory | 'goods', id: number): string | undefined {
   const lookupId = category === 'weapon' ? Math.floor(id / 10_000) * 10_000 : id
   const group = category === 'weapon'
     ? names.icons.weapons
     : category === 'armor'
       ? names.icons.armor
-      : names.icons.talismans
+      : category === 'talisman'
+        ? names.icons.talismans
+        : category === 'goods'
+          ? verifiedGoodsIcons
+          : names.spellTypes[String(id)] === 'sorcery' ? names.icons.sorceries : names.icons.incantations
   const path = group[String(lookupId)]
   return path ? `${names.icons.baseUrl}${path}` : undefined
+}
+
+export function resolveItemImage(category: ItemCategory | 'goods', id: number, editorial?: { url: string; verified: boolean; source?: string }) {
+  if (editorial?.verified && editorial.url && editorial.source) return { url: editorial.url, source: 'editorial' as const, provenance: editorial.source, available: true }
+  const url = getIconUrl(category, id)
+  return url ? { url, source: 'saveforge' as const, available: true } : { url: null, source: null, available: false }
 }
 
 function getArmorSlot(id: number): ArmorSlot | undefined {
@@ -255,11 +270,6 @@ function withItemStats(item: BuildItem): BuildItem {
 function resolveSpell(id: number, quantity = 1, equipped = false): BuildItem | null {
   const spellType = names.spellTypes[String(id)]
   const name = names.goods[String(id)]
-  const iconPath = spellType === 'sorcery'
-    ? names.icons.sorceries[String(id)]
-    : spellType === 'incantation'
-      ? names.icons.incantations[String(id)]
-      : undefined
   return spellType && name
     ? withItemStats({
         id,
@@ -268,7 +278,7 @@ function resolveSpell(id: number, quantity = 1, equipped = false): BuildItem | n
         quantity,
         equipped,
         spellType,
-        iconUrl: iconPath ? `${names.icons.baseUrl}${iconPath}` : undefined,
+        iconUrl: getIconUrl('spell', id),
       })
     : null
 }
