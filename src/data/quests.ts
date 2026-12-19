@@ -1319,8 +1319,8 @@ export const quests: QuestEntry[] = [
     region: "Caelid e Altopiano di Altus",
     status: "in-corso",
     updateKind: "aggiornata",
-    summary: "Millicent riceve la protesi della valchiria e spera di tornare a combattere con la spada.",
-    lastSeen: { location: "Collina prospiciente l’Albero Madre, a nord delle Rovine di Lux", note: "Consegniamo a Millicent la protesi aurea trovata a Castellombroso." },
+    summary: "A Dominula Millicent ci racconta di aver ripreso a usare la spada grazie alla protesi e si offre di aiutarci in battaglia.",
+    lastSeen: { location: "Dominula, villaggio dei mulini", note: "Ritroviamo Millicent dove abbiamo sconfitto l’Apostolo Sacriderma." },
     destination: { location: "A nord, oltre l’Albero Madre", note: "Millicent pensa che Malenia si trovi nelle terre oltre l’albero." },
     steps: [
       {
@@ -1357,9 +1357,9 @@ export const quests: QuestEntry[] = [
       },
       { title: "Sulle tracce di Malenia", text: "A nord delle Rovine di Lux ritroviamo Millicent. La marcescenza è quieta; segue il percorso di Malenia dopo lo scontro con Radahn e vorrebbe incontrarla. Pensa che sia a nord, oltre l’Albero Madre." },
       { title: "La protesi della valchiria", text: "A Castellombroso troviamo la protesi aurea della valchiria e la consegniamo a Millicent. Lei spera di poter tornare a impugnare una spada e aiutarci in battaglia." },
+      { title: "Millicent a Dominula", text: "Ritroviamo Millicent dove abbiamo sconfitto l’Apostolo Sacriderma. La protesi le sembra parte di sé anche quando usa la spada; sicura della propria abilità, ci invita a chiamarla in battaglia, il solo modo in cui sente di poterci ringraziare." },
     ],
-    nextStep: { text: "Cercare il segno di evocazione di Millicent per un boss già affrontato.", hypothetical: false },
-    trainerAdvice: "Dominula.",
+    nextStep: { text: "Ritrovare Millicent durante il viaggio.", hypothetical: false },
     portrait: {
       imageUrl: "./quests/millicent.png",
       imageAlt: "Millicent accasciata nella chiesa, debilitata dalla marcescenza scarlatta",

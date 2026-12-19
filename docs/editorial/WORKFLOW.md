@@ -13,10 +13,12 @@ Non richiedere un formato completo: live, luoghi, boss, NPC, oggetti, dialoghi, 
 
 ## Dalla live alla proposta
 
+Per le conversazioni confermate applica l'assunzione sull'ascolto delle sequenze ordinarie e le relative eccezioni in [POLICY](POLICY.md). Distingui le assunzioni dalle conferme esplicite e chiedi conferma solo in presenza di un'incertezza narrativa significativa.
+
 1. Cerca fascicoli, quest e collegamenti pertinenti con il lookup; controlla la documentazione e le evidenze della run. La ricerca ordinaria esclude l'archivio post-run.
 2. Risolvi i luoghi nel catalogo bilingue e consulta gli inventari locali. Se la cache non basta, Codex consulta fonti accessibili, le confronta quando necessario e importa le informazioni con provenienza; l'autore non deve compilare JSON o cercare URL.
 3. Analizza le descrizioni ufficiali ancora non valutate e riusa i giudizi validi. Presenta candidati sintetici, condizioni e ambiguità; non chiamarli ritrovamenti.
-4. Usa quanto esplicitamente confermato dall'autore su ottenimenti, dialoghi ascoltati ed eventi. Registra evidenze con fonte e dettaglio; chiedi soltanto le conferme mancanti che cambiano la proposta.
+4. Usa quanto confermato dall'autore su ottenimenti, conversazioni ed eventi, applicando ai dialoghi ordinari della fase raggiunta l'assunzione e le eccezioni specificate in [POLICY](POLICY.md). Registra evidenze con fonte e dettaglio, distinguendo le assunzioni dalle conferme esplicite; chiedi soltanto quando resta un'incertezza narrativa significativa.
 5. Separa nuovi fascicoli, aggiornamenti coerenti di quelli esistenti, fili, avanzamenti del Questbook, teorie e informazioni già documentate. Non completare le lacune usando sviluppi futuri.
 6. Sottoponi la proposta all'approvazione, a meno che l'autore abbia già autorizzato esplicitamente quel perimetro. Una volta approvata, implementala, confronta il diff e usa la verifica proporzionata.
 

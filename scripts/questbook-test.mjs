@@ -29,7 +29,6 @@ try {
     { id: 'nepheli', label: 'CONSIGLI' },
     { id: 'diallos', label: 'CONSIGLI' },
     { id: 'hyetta', label: 'CONSIGLI' },
-    { id: 'valchiria', label: 'CONSIGLI' },
     { id: 'terra-promessa', label: 'CONSIGLI' },
     { id: 'cogito-ergo-sum', label: 'CONSIGLI' },
     { id: 'maledire-il-mondo', label: 'CONSIGLI' },
@@ -146,13 +145,12 @@ try {
     { id: 'thops', title: 'Un maestro senza allievo', lastSeen: 'Accademia di Raya Lucaria', destination: 'Non ancora nota', step: /seconda chiave.*lacrime.*Barriera di Thops.*nuova Epitome/is, links: 4, image: true, gallery: 1, status: 'Terminata' },
     { id: 'rya', title: 'Family’s complicated', lastSeen: 'Villa Vulcano, Monte Gelmir', destination: 'Villa Vulcano', step: /medaglione.*Mercante di gamberi.*Villa Vulcano.*Due vie verso Altus/is, links: 4, image: true, gallery: 1 },
     { id: 'ehi-cuggi', title: 'EHI CUGGI', lastSeen: 'Vasburgo, Liurnia Lacustre', destination: 'Non ancora nota', step: /Potentato.*assoluzione|assoluzione/is, links: 4, image: true },
-    { id: 'valchiria', title: 'Valchiria', lastSeen: 'Collina prospiciente l’Albero Madre, a nord delle Rovine di Lux', destination: 'A nord, oltre l’Albero Madre', step: /Gowry.*uomini-insetto.*O’Neil.*ago d’oro puro.*divinità esterne.*Cimelio.*neonata.*confine.*evoc/is, links: 7, image: true, gallery: 2 },
+    { id: 'valchiria', title: 'Valchiria', lastSeen: 'Dominula, villaggio dei mulini', destination: 'A nord, oltre l’Albero Madre', step: /Gowry.*uomini-insetto.*O’Neil.*ago d’oro puro.*divinità esterne.*Cimelio.*neonata.*confine.*evoc.*Dominula/is, links: 7, image: true, gallery: 2 },
     { id: 'terra-promessa', title: 'Terra Promessa', lastSeen: 'Grotta a ovest delle Rovine di Laskyar', destination: 'Albero Sacro di Miquella', step: /Albus.*Ensha.*Latenna.*Castel Sol.*Lobo/is, links: 4, image: true, gallery: 1 },
   ]
   const trainerAdviceByQuest = {
     nepheli: /dopo la capitale/i,
     diallos: /mani delicate/i,
-    valchiria: /Dominula/i,
     hyetta: /Consegnale l’occhio di Vyke/i,
     'terra-promessa': /dopo la capitale/i,
   }
@@ -192,7 +190,7 @@ try {
     if (quest.id === 'gurranq') assert.match(await page.locator('.quest-next-step').textContent(), /radici mortali/)
     if (quest.id === 'hyetta') assert.match(await page.locator('.quest-next-step').textContent(), /dialogo.*ultima posizione/i)
     if (quest.id === 'ehi-cuggi') assert.match(await page.locator('.quest-next-step').textContent(), /mani.*Potentato|Potentato/i)
-    if (quest.id === 'valchiria') assert.match(await page.locator('.quest-next-step').textContent(), /segno di evocazione.*boss già affrontato/is)
+    if (quest.id === 'valchiria') assert.match(await page.locator('.quest-next-step').textContent(), /Ritrovare Millicent durante il viaggio/i)
     if (quest.id === 'edgar-irina') {
       assert.match(await page.locator('.quest-summary').textContent(), /Edgar perde il senno.*uccidiamo/is)
       assert.match(await page.locator('.quest-history').textContent(), /capanna.*corpi.*Uva di Shabriri/is)
@@ -256,7 +254,7 @@ try {
   await page.locator('.quest-index').waitFor()
   assert.equal(await page.locator('.quest-index-link.is-aggiornata').count(), 5)
   assert.equal(await page.locator('.quest-index-link.is-nuova').count(), 0)
-  assert.equal(await page.locator('.quest-index-update--advice').count(), 7)
+  assert.equal(await page.locator('.quest-index-update--advice').count(), 6)
   assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth))
   await page.screenshot({ path: 'artifacts/questbook-updates-mobile.png', fullPage: true })
   await page.goto(`${baseUrl}#/questbook/big-boys`, { waitUntil: 'networkidle' })
@@ -280,7 +278,7 @@ try {
   await page.locator('a.nav-tab[href="#/build"]').click()
   await page.locator('.build-lab').waitFor()
   await page.locator('a.nav-tab[href="#/board"]').click()
-  assert.equal(await page.getByRole('button', { name: '15 da leggere', exact: true }).isDisabled(), false)
+  assert.equal(await page.getByRole('button', { name: '22 da leggere', exact: true }).isDisabled(), false)
   assert.deepEqual(errors, [])
   await page.close()
 
@@ -375,7 +373,7 @@ try {
   await fixturePage.goto('http://127.0.0.1:4187/#/questbook/non-esiste')
   await fixturePage.getByRole('heading', { name: 'Quest non trovata' }).waitFor()
   assert.deepEqual(errors, [])
-  console.log('Questbook passed: twenty active quests, seven complete, five quest updates, seven Trainer hints, persistent Big Boys tracker, responsive navigation, filters, deep links, photos, mobile and large text.')
+  console.log('Questbook passed: twenty active quests, seven complete, five quest updates, six Trainer hints, persistent Big Boys tracker, responsive navigation, filters, deep links, photos, mobile and large text.')
 } finally {
   await browser.close()
   await fixtureServer?.close()

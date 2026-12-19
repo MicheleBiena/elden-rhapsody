@@ -1,5 +1,9 @@
 # Confini editoriali e approvazioni
 
+Red usa i pronomi she/her: in italiano riferisciti a lei al femminile.
+
+Red è solita esaurire i dialoghi fino alla ripetizione dell'ultima battuta. Salvo indicazioni contrarie dell'autore, una conversazione confermata con un NPC consente di considerare ragionevolmente ascoltata l'intera sequenza ordinaria della fase raggiunta, inclusa la ripetizione finale. Non estendere automaticamente l'assunzione a opzioni facoltative, condizioni particolari, interazioni che richiedono un ricaricamento dell'area o fasi successive della quest. Chiedi conferma solo se rimane un'incertezza narrativa significativa.
+
 La run è la fonte della progressione; il gioco fornisce i testi ufficiali. Distingui fatti osservati da Red, possibilità di ottenimento, teorie di Red, interpretazioni dell'autore e anticipazioni esplicitamente autorizzate. Non convertire una teoria in un fatto né completare un ragionamento con conoscenze future. I collegamenti forniti da Trainer come informazioni da rivelare non vanno automaticamente declassati a ipotesi: trattali secondo quanto l'autore ha esplicitamente comunicato.
 
 L'accesso a un luogo non prova il possesso di tutti gli oggetti; la presenza di una battuta in FMG non prova che sia stata ascoltata. I dialoghi FMG non attribuiscono automaticamente NPC, condizioni, momento o sequenza: non dedurli dagli ID vicini. Usa resoconti, screenshot e timestamp; dichiara le ambiguità.

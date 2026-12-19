@@ -271,8 +271,8 @@ assert.match(await page.locator('.board-legend').textContent(), /Evento\s*4/)
 assert.match(await page.locator('.board-legend').textContent(), /Tema\s*32/)
 assert.match(await page.locator('.board-legend').textContent(), /Personaggio\s*67/)
 assert.match(await page.locator('.board-legend').textContent(), /Luogo\s*21/)
-assert.equal(await page.locator('.concept-card.is-read').count(), 123)
-assert.equal(await page.locator('.concept-card.is-unread').count(), 15)
+assert.equal(await page.locator('.concept-card.is-read').count(), 116)
+assert.equal(await page.locator('.concept-card.is-unread').count(), 22)
 assert.equal(
   await page
     .locator('.concept-card.is-read')
@@ -346,13 +346,13 @@ assert.match(
   (await page.locator('.concept-card.is-read').filter({ has: page.getByRole('heading', { name: 'Dracotumulo', exact: true }) }).textContent()) || '',
   /draghi.*marcescenza/is,
 )
-assert.equal(await page.locator('.concept-card.is-read').filter({ has: page.getByRole('heading', { name: 'Marcescenza', exact: true }) }).count(), 1)
+assert.equal(await page.locator('.concept-card.is-unread').filter({ has: page.getByRole('heading', { name: 'Marcescenza', exact: true }) }).count(), 1)
 assert.match(
-  (await page.locator('.concept-card.is-read').filter({ has: page.getByRole('heading', { name: 'Drago di Magma', exact: true }) }).textContent()) || '',
+  (await page.locator('.concept-card.is-unread').filter({ has: page.getByRole('heading', { name: 'Drago di Magma', exact: true }) }).textContent()) || '',
   /eroi.*comunione draconica/is,
 )
 assert.match(await page.locator('.board-live-note').textContent(), /138 appunti.*265 fili/is)
-assert.match(await page.locator('.board-legend').textContent(), /Da leggere\s*15/)
+assert.match(await page.locator('.board-legend').textContent(), /Da leggere\s*22/)
 
 await page.getByRole('button', { name: 'Apri la prima novità' }).click()
 await page.locator('.concept-dialog[open]').waitFor()
