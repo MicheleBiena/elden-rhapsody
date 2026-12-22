@@ -1188,7 +1188,7 @@ const conceptArchive: LoreConcept[] = [
     textSections: [{
       title: 'Talismano della scuola di pietra',
       text: 'Il Talismano della scuola di pietra raffigura una scuola di stregoni incisi, considerata un incubo dall’Accademia. Potenzia le stregonerie ed era nascosto dietro un muro illusorio.',
-    }, { title: 'La ricerca di Sellen', text: 'Sellen racconta di essere stata esiliata per aver cercato di riportare in vita la corrente originaria. Desidera una stregoneria libera dai divieti e chiede a Red di aiutarla a ritrovare il maestro Lusat. Dopo il ritorno all’Accademia viene trovata nella forma di un seme di stelle; non sappiamo come sia avvenuta la trasformazione.', highlighted: true }, { title: 'Wilhelm lo stregone errante', text: 'La veste trovata nel Villaggio secluso apparteneva a Wilhelm, uno dei primi Senzaluce alla Tavola Rotonda. Aveva attinto alla corrente originaria e venne indotto a scontrarsi con l’amico Vargram; si dice che poi fu imprigionato nella Rocca. Il testo inglese attribuisce alla guida la causa che lo condusse allo scontro.', highlighted: true }],
+    }, { title: 'La ricerca di Sellen', text: 'Sellen racconta di essere stata esiliata per aver cercato di riportare in vita la corrente originaria. Desidera una stregoneria libera dai divieti e chiede a Red di aiutarla a ritrovare il maestro Lusat. Dopo il ritorno all’Accademia viene trovata nella forma di un seme di stelle: il Talismano della scuola di pietra descrive la creazione di semi di stelle dagli stregoni come parte della ricerca della corrente originaria.', highlighted: true }, { title: 'Wilhelm lo stregone errante', text: 'La veste trovata nel Villaggio secluso apparteneva a Wilhelm, uno dei primi Senzaluce alla Tavola Rotonda. Aveva attinto alla corrente originaria e venne indotto a scontrarsi con l’amico Vargram; si dice che poi fu imprigionato nella Rocca. Il testo inglese attribuisce alla guida la causa che lo condusse allo scontro.', highlighted: true }],
     evidence: ['È una tradizione proibita della stregoneria di scintipietra.', 'L’Accademia considera queste scuole un incubo.', 'Gli stregoni vengono raccolti e fusi in semi di stelle.', 'Il relativo talismano aumenta la potenza delle stregonerie.'],
     questions: ['Che cosa sono davvero i semi di stelle?', 'Chi pratica ancora la Corrente Primeva?', 'Perché l’Accademia la teme?'],
     tags: ['Corrente Primeva', 'scintipietra', 'Talismano della scuola di pietra', 'semi di stelle', 'Accademia'],
@@ -1230,7 +1230,7 @@ const conceptArchive: LoreConcept[] = [
     summary:
       'Strega apostata di Raya Lucaria, allieva di Azur e ricercatrice della corrente originaria; dopo il ritorno all’Accademia assume la forma di un seme di stelle.',
     body: 'Sellen definisce la scintipietra “ambra del cosmo”, capace di conservare vita residua e vitalità stellare. Rivela che la maestra incontrata a Sepolcride è una proiezione e che il suo corpo è imprigionato nella Penisola del Pianto. Affida a Red la propria scintipietra primigenia, descritta come l’anima di uno stregone: Red la trapianta nel fantoccio trovato nel nascondiglio di Seluvis, dando a Sellen un nuovo corpo.',
-    textSections: [{ title: 'Il ritorno all’Accademia', text: 'Sellen vuole ristabilire la corrente originaria. Red la aiuta nello scontro contro Jerren e la ritrova a Raya Lucaria, dove Sellen afferma che i corpi dei maestri Azur e Lusat sono stati riaccolti. In seguito Red la trova trasformata in un seme di stelle. La causa della trasformazione resta ignota.', highlighted: true }],
+    textSections: [{ title: 'Il ritorno all’Accademia', text: 'Sellen vuole ristabilire la corrente originaria. Red la aiuta nello scontro contro Jerren e la ritrova a Raya Lucaria, dove Sellen afferma che i corpi dei maestri Azur e Lusat sono stati riaccolti. In seguito Red la trova trasformata in un seme di stelle: il Talismano della scuola di pietra collega la creazione di semi di stelle dalla fusione di stregoni alla ricerca della corrente originaria.', highlighted: true }],
     imageUrl: './concepts/sellen.png',
     imageAlt: 'La Strega Sellen mascherata nelle Rovine del Crocevia',
     gallery: [
@@ -1250,7 +1250,6 @@ const conceptArchive: LoreConcept[] = [
       'Seluvis conservava nel proprio nascondiglio un fantoccio con il suo aspetto.',
     ],
     questions: [
-      'Come e perché Sellen si è trasformata in un seme di stelle?',
       'Che cosa è accaduto ai maestri Azur e Lusat?',
       'Perché la prigioniera è bloccata da cristalli?',
     ],
@@ -2454,8 +2453,9 @@ const conceptArchive: LoreConcept[] = [
     summary: 'Stregone della Corrente Primeva che intravide qualcosa oltre la sapienza della pietra.',
     body: 'Il Bastone di scintipietra di Azur identifica il maestro come uno stregone della Corrente Primeva. Soltanto chi ha intravisto ciò che si trova oltre la sapienza della pietra può impugnarlo. Il bastone accelera ogni stregoneria consumando più PA: un compromesso estremo che riflette la ricerca di Azur.',
     textSections: [{ title: 'Il primo maestro di Sellen', text: 'Red incontra Azur oltre il Villaggio secluso. Sellen lo riconosce come uno dei fondatori della stregoneria di scintipietra e il suo primo maestro. La Cometa di Azur racconta che, scrutando la corrente originaria, vide tenebre: l’abisso lo sedusse e lo intimorì.', highlighted: true }],
-    imageUrl: './concepts/bastone-azur.png',
-    imageAlt: 'Bastone di Azur ricoperto da grandi cristalli verde-azzurri',
+    imageUrl: 'https://eldenring.wiki.gg/images/ER_NPC_Azur_%289.16%29.png?58bd52',
+    imageAlt: 'Lo stregone originario Azur',
+    gallery: [{ imageUrl: './concepts/bastone-azur.png', imageAlt: 'Bastone di Azur ricoperto da grandi cristalli verde-azzurri', caption: 'Bastone di scintipietra di Azur' }],
     evidence: ['Azur apparteneva alla Corrente Primeva.', 'Vide qualcosa oltre la sapienza della pietra.', 'Il suo bastone accelera le stregonerie aumentando il consumo di PA.'],
     questions: ['Che cosa significa la visione dell’abisso?', 'Perché la sua Epitome studia soprattutto le comete?'],
     tags: ['Azur', 'Corrente Primeva', 'Bastone di Azur', 'scintipietra', 'Karolos', 'comete'],
@@ -2465,6 +2465,7 @@ const conceptArchive: LoreConcept[] = [
     id: 'lusat', name: 'Lusat', eyebrow: 'Stregone originario di Sellia', category: 'Personaggio', state: 'osservato', liveReadStatus: 'da-leggere',
     summary: 'Stregone originario cercato per Sellen e ritrovato dietro un sigillo nel Ritiro di Sellia.',
     body: 'Sellen racconta che Lusat, come Azur, fu bandito dall’Accademia e le serve per ristabilire la corrente originaria. Red lo trova nel Ritiro di Sellia e riceve la stregoneria Stelle della rovina. La sua descrizione dice che Lusat, scrutando la corrente, vide gli ultimi istanti di un grande ammasso stellare: la visione lo sconvolse.',
+    imageUrl: 'https://eldenring.wiki.gg/images/ER_NPC_Lusat_%289.16%29.png?51b37c', imageAlt: 'Lo stregone originario Lusat',
     evidence: ['Sellen lo indica come fondatore della stregoneria di scintipietra.', 'Fu bandito dall’Accademia.', 'Red lo ha incontrato nel Ritiro di Sellia.', 'Stelle della rovina descrive la visione di un ammasso stellare al suo termine.'],
     questions: ['Che cosa ha comportato per Lusat la sua visione?', 'Che cosa è accaduto al suo corpo dopo il ritorno di Sellen all’Accademia?'],
     tags: ['Lusat', 'Sellia', 'corrente originaria', 'Sellen', 'stelle'], position: { x: 70, y: 87.5 },

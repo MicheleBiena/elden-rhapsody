@@ -387,7 +387,7 @@ export const quests: QuestEntry[] = [
       { title: "Azur e la corrente originaria", text: "Incontriamo lo stregone originario Azur sul Monte Gelmir. Sellen lo riconosce come suo primo maestro e ci chiede aiuto per ristabilire la corrente originaria della stregoneria." },
       { title: "La ricerca di Lusat", text: "Sellen ci affida una chiave per cercare Lusat. Nel Ritiro di Sellia oltrepassiamo il sigillo, troviamo lo stregone e riceviamo Stelle della rovina." },
       { title: "La scintipietra primigenia", text: "Sellen spiega che la maestra alle Rovine del Crocevia è una proiezione: il suo corpo è imprigionato nella Penisola del Pianto. Ci affida la sua scintipietra primigenia, che trapiantiamo nel fantoccio del nascondiglio di Seluvis, restituendole un corpo." },
-      { title: "Il ritorno all’Accademia", text: "A Raya Lucaria scegliamo di aiutare Sellen contro Jerren. Ritroviamo la maestra all’Accademia; in seguito appare trasformata in un seme di stelle. Non sappiamo come sia avvenuto." },
+      { title: "Il ritorno all’Accademia", text: "A Raya Lucaria scegliamo di aiutare Sellen contro Jerren. Ritroviamo la maestra all’Accademia; in seguito appare trasformata in un seme di stelle. Il Talismano della scuola di pietra collega la creazione di semi di stelle alla ricerca della corrente originaria." },
     ],
     nextStep: {
       text: "Rivisitare i luoghi dove si trovavano Azur e Lusat.",

@@ -237,15 +237,14 @@ await assertBoardZonesSpanCanvas(page)
 assert.equal(await page.locator('.thread-layer g').count(), 265)
 assert.equal(await page.locator('.thread-layer line').count(), 530)
 assert.equal(await page.locator('.relation-list button').count(), 265)
-assert.equal(await page.locator('.concept-image:not(.concept-image--placeholder)').count(), 133)
-assert.equal(await page.locator('.concept-image--placeholder').count(), 6)
+assert.equal(await page.locator('.concept-image:not(.concept-image--placeholder)').count(), 134)
+assert.equal(await page.locator('.concept-image--placeholder').count(), 5)
 assert.deepEqual(
   await page.locator('.concept-card:has(.concept-image--placeholder) h2').allTextContents(),
   [
     'Albero genealogico aureo',
     'Volontà Superiore',
     'Profezia della Leggidita',
-    'Lusat',
     'Principesse cariane',
     'Signore della Morte',
   ],
