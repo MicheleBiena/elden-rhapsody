@@ -41,7 +41,7 @@ await page.getByRole('button', { name: 'Lavagna completa', exact: true }).click(
 assert.equal(await page.locator('.urgent-reminder').count(), 0)
 assert.equal(new URL(page.url()).hash, '#/board')
 assert.equal(await page.locator('h1').textContent(), 'Lavagna completa')
-assert.equal(await page.locator('.concept-card').count(), 138)
+assert.equal(await page.locator('.concept-card').count(), 139)
 assert.deepEqual(
   await page.locator('.concept-card h2').allTextContents(),
   [
@@ -98,6 +98,7 @@ assert.deepEqual(
     'Maschere di scintipietra',
     'Cristalliani',
     'Azur',
+    'Lusat',
     'Thops',
     'Zorayas',
     '“Incubi di Red”',
@@ -237,13 +238,14 @@ assert.equal(await page.locator('.thread-layer g').count(), 265)
 assert.equal(await page.locator('.thread-layer line').count(), 530)
 assert.equal(await page.locator('.relation-list button').count(), 265)
 assert.equal(await page.locator('.concept-image:not(.concept-image--placeholder)').count(), 133)
-assert.equal(await page.locator('.concept-image--placeholder').count(), 5)
+assert.equal(await page.locator('.concept-image--placeholder').count(), 6)
 assert.deepEqual(
   await page.locator('.concept-card:has(.concept-image--placeholder) h2').allTextContents(),
   [
     'Albero genealogico aureo',
     'Volontà Superiore',
     'Profezia della Leggidita',
+    'Lusat',
     'Principesse cariane',
     'Signore della Morte',
   ],
@@ -269,10 +271,10 @@ assert.deepEqual(
 )
 assert.match(await page.locator('.board-legend').textContent(), /Evento\s*4/)
 assert.match(await page.locator('.board-legend').textContent(), /Tema\s*32/)
-assert.match(await page.locator('.board-legend').textContent(), /Personaggio\s*67/)
+assert.match(await page.locator('.board-legend').textContent(), /Personaggio\s*68/)
 assert.match(await page.locator('.board-legend').textContent(), /Luogo\s*21/)
-assert.equal(await page.locator('.concept-card.is-read').count(), 116)
-assert.equal(await page.locator('.concept-card.is-unread').count(), 22)
+assert.equal(await page.locator('.concept-card.is-read').count(), 108)
+assert.equal(await page.locator('.concept-card.is-unread').count(), 31)
 assert.equal(
   await page
     .locator('.concept-card.is-read')
@@ -331,11 +333,11 @@ assert.match(
   /Trainer.*nascita perpetua.*marcescenza.*fuoco eterno/is,
 )
 assert.match(
-  (await page.locator('.concept-card.is-read').filter({ has: page.getByRole('heading', { name: 'Maschere di scintipietra', exact: true }) }).textContent()) || '',
+  (await page.locator('.concept-card.is-unread').filter({ has: page.getByRole('heading', { name: 'Maschere di scintipietra', exact: true }) }).textContent()) || '',
   /Haima.*conflitti/i,
 )
 assert.match(
-  (await page.locator('.concept-card.is-read').filter({ has: page.getByRole('heading', { name: 'Cristalliani', exact: true }) }).textContent()) || '',
+  (await page.locator('.concept-card.is-unread').filter({ has: page.getByRole('heading', { name: 'Cristalliani', exact: true }) }).textContent()) || '',
   /inorganici.*viventi/is,
 )
 assert.match(
@@ -351,8 +353,8 @@ assert.match(
   (await page.locator('.concept-card.is-unread').filter({ has: page.getByRole('heading', { name: 'Drago di Magma', exact: true }) }).textContent()) || '',
   /eroi.*comunione draconica/is,
 )
-assert.match(await page.locator('.board-live-note').textContent(), /138 appunti.*265 fili/is)
-assert.match(await page.locator('.board-legend').textContent(), /Da leggere\s*22/)
+assert.match(await page.locator('.board-live-note').textContent(), /139 appunti.*265 fili/is)
+assert.match(await page.locator('.board-legend').textContent(), /Da leggere\s*31/)
 
 await page.getByRole('button', { name: 'Apri la prima novità' }).click()
 await page.locator('.concept-dialog[open]').waitFor()
@@ -636,7 +638,7 @@ assert.equal(
   await migratedBoard.evaluate(() =>
     Object.keys(JSON.parse(localStorage.getItem('elden-rhapsody:board-positions-v21') || '{}')).length,
   ),
-  138,
+  139,
 )
 await migratedBoard.close()
 

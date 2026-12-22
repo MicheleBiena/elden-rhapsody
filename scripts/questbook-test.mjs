@@ -18,9 +18,9 @@ try {
     'melina', 'big-boys', 'varre', 'boc', 'alexander', 'sellen', 'blaidd', 'rogier', 'fia', 'roderika',
     'd', 'kenneth', 'gurranq', 'edgar-irina', 'nepheli', 'diallos', 'patches', 'yura', 'hyetta', 'thops', 'rya', 'ehi-cuggi', 'valchiria', 'terra-promessa', 'cogito-ergo-sum', 'maledire-il-mondo', 'recusants',
   ])
-  assert.equal(await page.locator('.quest-index-link.is-aggiornata').count(), 5)
+  assert.equal(await page.locator('.quest-index-link.is-aggiornata').count(), 7)
   assert.equal(await page.locator('.quest-index-link.is-nuova').count(), 0)
-  assert.equal(await page.locator('.quest-index-update--aggiornata').count(), 5)
+  assert.equal(await page.locator('.quest-index-update--aggiornata').count(), 7)
   assert.equal(await page.locator('.quest-index-update--nuova').count(), 0)
   assert.deepEqual(await page.locator('.quest-index-update--advice').evaluateAll(badges => badges.map(badge => ({
     id: badge.closest('.quest-index-link')?.dataset.questId,
@@ -34,7 +34,7 @@ try {
     { id: 'maledire-il-mondo', label: 'CONSIGLI' },
   ])
   assert.equal(await page.getByRole('searchbox', { name: 'Cerca una quest' }).isDisabled(), false)
-  assert.match(await page.locator('.questbook-count').textContent(), /20 in corso/)
+  assert.match(await page.locator('.questbook-count').textContent(), /19 in corso/)
   assert.equal(await page.locator('.quest-next-step').count(), 0)
   assert.equal(await page.locator('.quest-status').textContent(), 'Terminata')
   assert.match(await page.locator('.quest-whereabouts').textContent(), /Leyndell.*Albero Madre/is)
@@ -120,15 +120,15 @@ try {
   await page.getByRole('searchbox').fill('')
   await page.locator('[data-quest-id="boc"]').click()
   await page.getByRole('heading', { name: 'Il vestito è un po’ antiquato…', exact: true }).waitFor()
-  assert.match(await page.locator('.quest-whereabouts').textContent(), /Rupe sul Lago.*Liurnia Lacustre/i)
+  assert.match(await page.locator('.quest-whereabouts').textContent(), /Leyndell.*capitale/i)
   assert.equal(await page.locator('.quest-next-step').count(), 0, 'Boc has no known follow-up yet')
-  assert.equal(await page.locator('.quest-history li').count(), 3)
+  assert.equal(await page.locator('.quest-history li').count(), 4)
   assert.match(await page.locator('.quest-history').textContent(), /ago e il filo.*consegniamo/s)
   await page.locator('.quest-portrait img').evaluate(image => image.decode())
 
   const newQuests = [
-    { id: 'alexander', title: 'Amico Vaso', lastSeen: 'Sopra Vasburgo, Liurnia', destination: 'Monte Gelmir, nella zona di lava sotto Villa Vulcano', step: /festival.*incrina.*resti.*vasi d’olio.*rafforzare/is, links: 3, image: true },
-    { id: 'sellen', title: 'Maestra di stelle', lastSeen: 'Sepolcride centrale', destination: 'Non ancora nota', step: /seconda figura identica a Sellen.*fantoccio.*Seluvis/is, links: 3, image: true },
+    { id: 'alexander', title: 'Amico Vaso', lastSeen: 'Lago di lava presso Forte Laiedd, Monte Gelmir', destination: 'Vette dei Giganti', step: /festival.*incrina.*resti.*vasi d’olio.*rafforzare.*lava/is, links: 3, image: true },
+    { id: 'sellen', title: 'Maestra di stelle', lastSeen: 'Accademia di Raya Lucaria, Liurnia', destination: 'Non ancora nota', step: /fantoccio.*Seluvis.*Azur.*Lusat.*scintipietra primigenia.*Jerren.*seme di stelle/is, links: 5, image: true, status: 'Terminata' },
     { id: 'blaidd', title: 'Era delle Stelle', lastSeen: 'Altare della Luna, Liurnia', destination: 'Non ancora nota', step: /tesoro di Nokron.*sentiero oscuro.*statuetta.*Torre di Studio.*corpo.*Marchio.*Seluvis.*Ainsel.*Ombre funeste.*Nokstella.*sembianze di Blaidd.*Anello della Luna Nera.*bara.*Astel.*ascensore.*Anello della Luna Nera.*boss finale.*Blaidd.*Spadone reale/is, links: 19, image: true, gallery: 13, status: 'Terminata' },
     { id: 'rogier', title: 'Beata ignoranza', lastSeen: 'Tavola Rotonda', destination: 'Non ancora nota', step: /Grafopugnale Nero.*Principessa Lunare Ranni.*corpo abbandonato.*morte di Rogier.*fratello minore/is, links: 11, image: true, status: 'Terminata' },
     { id: 'fia', title: 'Con la morte in seno', lastSeen: 'Tavola Rotonda', destination: 'Non ancora nota', step: /Grafopugnali.*Ramoscello sacrificale.*pugnale rovinato/is, links: 7, image: true, gallery: 1 },
@@ -170,7 +170,8 @@ try {
       assert.deepEqual(await page.locator('.quest-gallery img').evaluateAll(images => images.filter(image => image.naturalWidth === 0).map(image => image.alt)), [])
     }
     assert.equal(await page.locator('.quest-status').textContent(), quest.status || 'In corso')
-    if (['sellen', 'kenneth', 'nepheli'].includes(quest.id)) assert.match(await page.locator('.quest-next-step').textContent(), /Pista da verificare/)
+    if (['kenneth', 'nepheli'].includes(quest.id)) assert.match(await page.locator('.quest-next-step').textContent(), /Pista da verificare/)
+    if (quest.id === 'sellen') assert.match(await page.locator('.quest-next-step').textContent(), /Rivisitare.*Azur e Lusat/i)
     if (['blaidd', 'rogier', 'roderika', 'edgar-irina', 'thops', 'yura'].includes(quest.id)) {
       assert.equal(await page.locator('.quest-next-step').count(), 0, 'No invented follow-up for an unknown destination')
     }
@@ -216,7 +217,7 @@ try {
   assert.match(await page.locator('.quest-history').textContent(), /Tanith.*primo incarico.*galleria segreta.*spirito.*serpente/is)
   assert.match(await page.locator('.quest-next-step').textContent(), /Completare altri incarichi/i)
   await page.getByRole('button', { name: 'Chiuse', exact: true }).click()
-  assert.equal(await page.locator('.quest-index-link').count(), 7)
+  assert.equal(await page.locator('.quest-index-link').count(), 8)
   assert.equal(await page.locator('[data-quest-id="blaidd"]').count(), 1)
   assert.equal(await page.locator('[data-quest-id="rogier"]').count(), 1)
   assert.equal(await page.locator('[data-quest-id="roderika"]').count(), 1)
@@ -224,7 +225,7 @@ try {
   assert.equal(await page.locator('[data-quest-id="thops"]').count(), 1)
   assert.equal(await page.locator('[data-quest-id="ehi-cuggi"]').count(), 0, 'EHI CUGGI was absolved and reopened')
   await page.getByRole('button', { name: 'In corso', exact: true }).click()
-  assert.equal(await page.locator('.quest-index-link').count(), 20)
+  assert.equal(await page.locator('.quest-index-link').count(), 19)
   assert.equal(await page.locator('[data-quest-id="edgar-irina"]').count(), 0)
   await page.getByRole('button', { name: 'Chiuse', exact: true }).click()
   await page.locator('[data-quest-id="edgar-irina"]').click()
@@ -252,7 +253,7 @@ try {
   await page.setViewportSize({ width: 375, height: 812 })
   await page.goto(`${baseUrl}#/questbook`, { waitUntil: 'networkidle' })
   await page.locator('.quest-index').waitFor()
-  assert.equal(await page.locator('.quest-index-link.is-aggiornata').count(), 5)
+  assert.equal(await page.locator('.quest-index-link.is-aggiornata').count(), 7)
   assert.equal(await page.locator('.quest-index-link.is-nuova').count(), 0)
   assert.equal(await page.locator('.quest-index-update--advice').count(), 6)
   assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth))
@@ -278,7 +279,7 @@ try {
   await page.locator('a.nav-tab[href="#/build"]').click()
   await page.locator('.build-lab').waitFor()
   await page.locator('a.nav-tab[href="#/board"]').click()
-  assert.equal(await page.getByRole('button', { name: '22 da leggere', exact: true }).isDisabled(), false)
+  assert.equal(await page.getByRole('button', { name: '31 da leggere', exact: true }).isDisabled(), false)
   assert.deepEqual(errors, [])
   await page.close()
 
@@ -373,7 +374,7 @@ try {
   await fixturePage.goto('http://127.0.0.1:4187/#/questbook/non-esiste')
   await fixturePage.getByRole('heading', { name: 'Quest non trovata' }).waitFor()
   assert.deepEqual(errors, [])
-  console.log('Questbook passed: twenty active quests, seven complete, five quest updates, six Trainer hints, persistent Big Boys tracker, responsive navigation, filters, deep links, photos, mobile and large text.')
+  console.log('Questbook passed: nineteen active quests, eight complete, seven quest updates, six Trainer hints, persistent Big Boys tracker, responsive navigation, filters, deep links, photos, mobile and large text.')
 } finally {
   await browser.close()
   await fixtureServer?.close()

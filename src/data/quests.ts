@@ -284,8 +284,8 @@ export const quests: QuestEntry[] = [
       "Boc ha recuperato ago e filo della madre e si è offerto di seguirci come nostro sarto. Non conosciamo il prossimo passo.",
 
     lastSeen: {
-      location: "Rupe sul Lago, Liurnia Lacustre",
-      note: "Si trova presso il luogo di Grazia Lake-Facing Cliffs.",
+      location: "Leyndell, capitale reale",
+      note: "L’ultima posizione verificata di Boc è nella capitale.",
     },
     steps: [
       {
@@ -300,6 +300,7 @@ export const quests: QuestEntry[] = [
         title: "Il nostro sarto",
         text: "Ritroviamo Boc presso la Rupe sul Lago. Si offre di diventare il nostro sarto e di seguirci durante il viaggio.",
       },
+      { title: "Boc nella capitale", text: "Ritroviamo Boc nella capitale." },
     ],
     portrait: {
       imageUrl: "./concepts/boc.jpg",
@@ -312,15 +313,16 @@ export const quests: QuestEntry[] = [
     id: "alexander",
     title: "Amico Vaso",
     npc: "Alexander Iron Fist",
-    region: "Sepolcride, Caelid e Liurnia",
+    region: "Sepolcride, Caelid, Liurnia e Monte Gelmir",
     status: "in-corso",
+    updateKind: "aggiornata",
     summary:
-      "Un messaggio di Alexander vicino a Villa Vulcano guarda verso la lava più in basso: il vaso deve cercare ancora.",
+      "Ritroviamo Alexander nella lava del Monte Gelmir: vuole temprare il proprio corpo e pensa alle Vette dei Giganti.",
     lastSeen: {
-      location: "Sopra Vasburgo, Liurnia",
-      note: "Si congeda dopo essere stato liberato con l’olio.",
+      location: "Lago di lava presso Forte Laiedd, Monte Gelmir",
+      note: "Alexander si tempra nella lava, ma cerca un fuoco più intenso.",
     },
-    destination: { location: "Monte Gelmir, nella zona di lava sotto Villa Vulcano", note: "Il messaggio di Alexander guarda verso la lava; non lo abbiamo ancora incontrato qui." },
+    destination: { location: "Vette dei Giganti", note: "Alexander pensa di dirigersi a est, verso la fiamma ricordata da un antico detto." },
     steps: [
       {
         title: "Verso Castello Mantorosso",
@@ -343,9 +345,10 @@ export const quests: QuestEntry[] = [
         text: "Lo liberiamo con i vasi d’olio. Si era incastrato mentre si avvicinava al ciglio per guardare la sua casa, dove ha giurato di non tornare. Ringrazia Red e parte per rafforzare il vaso nel fuoco.",
       },
       { title: "Un messaggio presso Villa Vulcano", text: "Vicino a Villa Vulcano troviamo un messaggio di Alexander rivolto verso il basso, dove c’è altra lava: dice che deve cercare ancora. Non lo incontriamo di persona." },
+      { title: "Nella lava del Gelmir", text: "Ritroviamo Alexander nella lava. Vuole temprare il vaso perché non si incrini più, ma il calore gli sembra insufficiente. Pensa di dirigersi a est e ricorda un detto sulla fiamma presso la vetta gelida dei giganti." },
     ],
     nextStep: {
-      text: "Cercare Alexander nella zona di lava più in basso rispetto a Villa Vulcano.",
+      text: "Cercare Alexander sulle Vette dei Giganti.",
       hypothetical: false,
     },
     portrait: {
@@ -359,12 +362,14 @@ export const quests: QuestEntry[] = [
     id: "sellen",
     title: "Maestra di stelle",
     npc: "Sellen",
-    region: "Sepolcride",
-    status: "in-corso",
+    region: "Sepolcride, Caelid, Monte Gelmir e Liurnia",
+    status: "conclusa",
+    updateKind: "aggiornata",
     summary:
-      "Oltre alla Sellen imprigionata, nel nascondiglio segreto di Seluvis abbiamo trovato un fantoccio con il suo aspetto. Il rapporto fra questi corpi resta da chiarire.",
+      "Aiutiamo Sellen a ritrovare Lusat, tornare in un nuovo corpo e affrontare Jerren; all’Accademia la ritroviamo trasformata in un seme di stelle.",
     lastSeen: {
-      location: "Sepolcride centrale",
+      location: "Accademia di Raya Lucaria, Liurnia",
+      note: "Sellen è stata ritrovata nella forma di un seme di stelle.",
     },
     steps: [
       {
@@ -379,17 +384,21 @@ export const quests: QuestEntry[] = [
         title: "Il fantoccio di Seluvis",
         text: "Nel nascondiglio segreto di Seluvis troviamo un fantoccio con l’aspetto di Sellen. La scoperta lega lo stregone ai suoi molteplici corpi, senza ancora spiegarne il funzionamento.",
       },
+      { title: "Azur e la corrente originaria", text: "Incontriamo lo stregone originario Azur sul Monte Gelmir. Sellen lo riconosce come suo primo maestro e ci chiede aiuto per ristabilire la corrente originaria della stregoneria." },
+      { title: "La ricerca di Lusat", text: "Sellen ci affida una chiave per cercare Lusat. Nel Ritiro di Sellia oltrepassiamo il sigillo, troviamo lo stregone e riceviamo Stelle della rovina." },
+      { title: "La scintipietra primigenia", text: "Sellen spiega che la maestra alle Rovine del Crocevia è una proiezione: il suo corpo è imprigionato nella Penisola del Pianto. Ci affida la sua scintipietra primigenia, che trapiantiamo nel fantoccio del nascondiglio di Seluvis, restituendole un corpo." },
+      { title: "Il ritorno all’Accademia", text: "A Raya Lucaria scegliamo di aiutare Sellen contro Jerren. Ritroviamo la maestra all’Accademia; in seguito appare trasformata in un seme di stelle. Non sappiamo come sia avvenuto." },
     ],
     nextStep: {
-      text: "Capire quale rapporto unisca la maestra, la prigioniera e il fantoccio conservato da Seluvis.",
-      hypothetical: true,
+      text: "Rivisitare i luoghi dove si trovavano Azur e Lusat.",
+      hypothetical: false,
     },
     portrait: {
       imageUrl: "./concepts/sellen.png",
       imageAlt: "La strega Sellen con la sua maschera di pietra",
       imagePosition: "50% 20%",
     },
-    linkedConceptIds: ["sellen", "seluvis", "fantocci-seluvis"],
+    linkedConceptIds: ["sellen", "seluvis", "fantocci-seluvis", "azur", "lusat"],
   },
   {
     id: "blaidd",

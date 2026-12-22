@@ -48,6 +48,7 @@ const currentBoardCanvasHeight = 25000
 const previousLiveBoardCanvasHeight = 27000
 const boardHeight = 29000
 const latestLiveLayoutConceptIds = new Set([
+  'lusat',
   'castellombroso', 'altus-indizi-aurei', 'dominula', 'apostolo-sacriderma', 'monte-gelmir', 'tanith', 'rykard', 'bernahl',
   'albinauri',
   'festival-radahn',
@@ -532,6 +533,7 @@ const boardConceptOrder = [
   'maschere-scintipietra',
   'cristalliani',
   'azur',
+  'lusat',
   'thops',
   'rya',
   'incubi-di-red',

@@ -207,6 +207,7 @@ const conceptArchive: LoreConcept[] = [
     liveReadStatus: 'da-leggere',
     summary: 'Servì Radahn e organizza il festival per mantenere il proprio dovere: offrire al generale una morte da guerriero.',
     body: 'Durante lo Shattering Jerren servì Radahn nell’armata dei Mantorosso. Vincolato a custodire il castello finché il generale fosse rimasto in vita, radunò campioni da tutto l’Interregno e trasformò il duello finale in una festa della guerra.',
+    textSections: [{ title: 'Lo scontro a Raya Lucaria', text: 'All’Accademia Red sceglie di aiutare Sellen contro Jerren e lo affronta insieme a lei.', highlighted: true }],
     imageUrl: './concepts/jerren.png',
     imageAlt: 'Jerren seduto a Castello Mantorosso con cappuccio appuntito e abiti eccentrici',
     imagePosition: '50% 24%',
@@ -215,7 +216,7 @@ const conceptArchive: LoreConcept[] = [
       'Era vincolato alla custodia di Castello Mantorosso finché Radahn fosse vissuto.',
       'Indice il Festival di Radahn per concedergli una morte onorevole.',
     ],
-    questions: ['Che cosa farà Jerren ora che il suo dovere verso Radahn è concluso?'],
+    questions: ['Perché Jerren dava la caccia a Sellen?'],
     tags: ['Jerren', 'castellano', 'Mantorosso', 'Radahn', 'festival'],
     position: { x: 65, y: 97 },
   },
@@ -836,7 +837,7 @@ const conceptArchive: LoreConcept[] = [
     liveReadStatus: 'da-leggere',
     summary:
       'Creatura dall’aspetto scimmiesco trasformata in albero da una strega; Red gli ha restituito gli strumenti da cucito della madre.',
-    body: 'Boc è una creatura timida dall’aspetto scimmiesco, vittima della trasformazione di una strega. I suoi strumenti da cucito, appartenuti alla madre, erano rimasti in una grotta: Red li ha recuperati e restituiti a Boc.',
+    body: 'Boc è una creatura timida dall’aspetto scimmiesco, vittima della trasformazione di una strega. I suoi strumenti da cucito, appartenuti alla madre, erano rimasti in una grotta: Red li ha recuperati e restituiti a Boc. L’ultima volta lo abbiamo incontrato nella capitale.',
     imageUrl: './concepts/boc.jpg',
     imageAlt: 'Boc, un piccolo essere dalla pelle grigia con un cappello',
     evidence: [
@@ -1050,6 +1051,7 @@ const conceptArchive: LoreConcept[] = [
     summary:
       'Centro degli studi di scintipietra, isolato da sigilli dopo aver dichiarato la propria neutralità nello Shattering.',
     body: 'Raya Lucaria è il centro degli studi di scintipietra. Durante lo Shattering dichiarò la propria neutralità e sigillò gli accessi con barriere attraversabili soltanto mediante una Chiave dell’Accademia. È legata per contratto ai Cavalieri del Cuculo, ai quali ha concesso strumenti e “false stregonerie”. Per maschere e scuole vedi Maschere di scintipietra; per lo scontro con Caria vedi Guerra civile di Liurnia.',
+    textSections: [{ title: 'Il ritorno di Sellen', text: 'Dopo lo scontro con Jerren, Sellen torna all’Accademia. Dice di voler ristabilire la corrente originaria e afferma che i corpi dei maestri Azur e Lusat sono stati riaccolti. Quando Red la ritrova, Sellen ha assunto la forma di un seme di stelle.', highlighted: true }],
     imageUrl: './concepts/accademia-raya-lucaria.png',
     imageAlt: 'L’Accademia di Raya Lucaria sorge su una rupe sopra Liurnia',
     imagePosition: '50% 43%',
@@ -1144,6 +1146,7 @@ const conceptArchive: LoreConcept[] = [
       { imageUrl: './concepts/martelletto-haima.png', imageAlt: 'Il Martelletto di Haima evoca un grande martello magico', caption: 'Martelletto di Haima · giudizio in forma di forza' },
     ],
     textSections: [
+      { title: 'La maschera di Hierodas', text: 'Red trova la Maschera di scintipietra di Hierodas nel Villaggio secluso. Veniva concessa agli studiosi che conducevano ricerche nomadiche lontano dall’Accademia.', highlighted: true },
       {
         title: 'Epitome dei Bisavi',
         text: 'Gli studiosi dei Bisavi erano l’élite dell’Accademia e potevano approfondire stregonerie di ogni genere. Cometa di scintipietra e Scoppio cristalliano ne mostrano la versatilità.',
@@ -1185,7 +1188,7 @@ const conceptArchive: LoreConcept[] = [
     textSections: [{
       title: 'Talismano della scuola di pietra',
       text: 'Il Talismano della scuola di pietra raffigura una scuola di stregoni incisi, considerata un incubo dall’Accademia. Potenzia le stregonerie ed era nascosto dietro un muro illusorio.',
-    }],
+    }, { title: 'La ricerca di Sellen', text: 'Sellen racconta di essere stata esiliata per aver cercato di riportare in vita la corrente originaria. Desidera una stregoneria libera dai divieti e chiede a Red di aiutarla a ritrovare il maestro Lusat. Dopo il ritorno all’Accademia viene trovata nella forma di un seme di stelle; non sappiamo come sia avvenuta la trasformazione.', highlighted: true }, { title: 'Wilhelm lo stregone errante', text: 'La veste trovata nel Villaggio secluso apparteneva a Wilhelm, uno dei primi Senzaluce alla Tavola Rotonda. Aveva attinto alla corrente originaria e venne indotto a scontrarsi con l’amico Vargram; si dice che poi fu imprigionato nella Rocca. Il testo inglese attribuisce alla guida la causa che lo condusse allo scontro.', highlighted: true }],
     evidence: ['È una tradizione proibita della stregoneria di scintipietra.', 'L’Accademia considera queste scuole un incubo.', 'Gli stregoni vengono raccolti e fusi in semi di stelle.', 'Il relativo talismano aumenta la potenza delle stregonerie.'],
     questions: ['Che cosa sono davvero i semi di stelle?', 'Chi pratica ancora la Corrente Primeva?', 'Perché l’Accademia la teme?'],
     tags: ['Corrente Primeva', 'scintipietra', 'Talismano della scuola di pietra', 'semi di stelle', 'Accademia'],
@@ -1225,8 +1228,9 @@ const conceptArchive: LoreConcept[] = [
     state: 'osservato',
     liveReadStatus: 'da-leggere',
     summary:
-      'Incantatrice apostata di Raya Lucaria: oltre alla maestra e alla prigioniera, nel nascondiglio di Seluvis compare un fantoccio con il suo aspetto.',
-    body: 'Sellen definisce la scintipietra “ambra del cosmo”, capace di conservare vita residua e vitalità stellare. Una seconda Sellen, identica ma imprigionata fra cristalli nella Penisola del Pianto, non provoca alcuna reazione nella maestra. Nel nascondiglio di Seluvis troviamo inoltre un fantoccio di Sellen: il legame con i corpi già incontrati diventa più concreto, ma non è ancora spiegato.',
+      'Strega apostata di Raya Lucaria, allieva di Azur e ricercatrice della corrente originaria; dopo il ritorno all’Accademia assume la forma di un seme di stelle.',
+    body: 'Sellen definisce la scintipietra “ambra del cosmo”, capace di conservare vita residua e vitalità stellare. Rivela che la maestra incontrata a Sepolcride è una proiezione e che il suo corpo è imprigionato nella Penisola del Pianto. Affida a Red la propria scintipietra primigenia, descritta come l’anima di uno stregone: Red la trapianta nel fantoccio trovato nel nascondiglio di Seluvis, dando a Sellen un nuovo corpo.',
+    textSections: [{ title: 'Il ritorno all’Accademia', text: 'Sellen vuole ristabilire la corrente originaria. Red la aiuta nello scontro contro Jerren e la ritrova a Raya Lucaria, dove Sellen afferma che i corpi dei maestri Azur e Lusat sono stati riaccolti. In seguito Red la trova trasformata in un seme di stelle. La causa della trasformazione resta ignota.', highlighted: true }],
     imageUrl: './concepts/sellen.png',
     imageAlt: 'La Strega Sellen mascherata nelle Rovine del Crocevia',
     gallery: [
@@ -1246,8 +1250,8 @@ const conceptArchive: LoreConcept[] = [
       'Seluvis conservava nel proprio nascondiglio un fantoccio con il suo aspetto.',
     ],
     questions: [
-      'Quale dottrina dell’Accademia ha rinnegato Sellen?',
-      'Qual è il rapporto fra le due versioni di Sellen?',
+      'Come e perché Sellen si è trasformata in un seme di stelle?',
+      'Che cosa è accaduto ai maestri Azur e Lusat?',
       'Perché la prigioniera è bloccata da cristalli?',
     ],
     tags: ['Sellen', 'Raya Lucaria', 'scintipietra', 'stelle', 'apostata', 'fantoccio', 'Seluvis', 'Penisola del Pianto'],
@@ -1797,6 +1801,7 @@ const conceptArchive: LoreConcept[] = [
     liveReadStatus: 'da-leggere',
     summary: 'Vaso senziente detto Pugno di Ferro, deciso a perfezionarsi nell’arte della guerra.',
     body: 'Alexander è un Vaso Guerriero senziente che misura il proprio valore in battaglia. Quando il suo corpo si incrina e perde le interiora, può riempirsi con i resti di altri guerrieri per ricostruirsi più forte. Sul coperchio porta inciso l’Albero Madre. Ha giurato di non tornare a casa. Dice che i guerrieri dentro di lui lo rimproverano per la nostalgia: chi vuole diventare un campione deve lasciarsi alle spalle il passato.',
+    textSections: [{ title: 'Nella lava del Gelmir', text: 'Red ritrova Alexander nella lava, dove cerca di temprare il proprio corpo perché non si incrini più. Il calore gli sembra insufficiente: pensa di dirigersi a est e ricorda un detto sulla fiamma che arde oltre le nubi, presso la vetta gelida dei giganti.', highlighted: true }],
     imageUrl: './concepts/alexander.webp',
     imageAlt: 'Alexander, grande vaso guerriero senziente bloccato nel terreno',
     imagePosition: '50% 45%',
@@ -2430,6 +2435,7 @@ const conceptArchive: LoreConcept[] = [
     liveReadStatus: 'da-leggere',
     summary: 'Esseri inorganici ma viventi, vicini agli ideali della Corrente Primeva e venerati dagli stregoni.',
     body: 'Cristallo polverizzante chiarisce che i Cristalliani, pur essendo inorganici, sono vivi. Aderiscono agli ideali della Corrente Primeva e per questo vengono accolti dagli stregoni come ospiti venerati. La loro esistenza rende meno netta la separazione fra minerale, pensiero e vita già suggerita dalla scintipietra. La loro pelle di cristallo li protegge dai danni. Colpi consecutivi la spezzano, rendendoli fragilissimi. La Spada di cristallo, impossibile da forgiare per un umano, rivela che custodiscono i propri cristalli. Secondo una teoria attendono il ritorno del creatore che scolpirà nuovi simili.',
+    textSections: [{ title: 'Il Ritiro di Sellia', text: 'Nel Ritiro di Sellia Red sconfigge tre cristalliani marcescenti e trova le Ceneri di cristalliano. Il corpo dello spirito evocato fu scolpito nel cristallo ed è vulnerabile ai colpi contundenti. Il Torrente cristallino, ottenuto dopo lo scontro, racchiude la collera dei cristalliani in una stregoneria.', highlighted: true }],
     imageUrl: './concepts/cristalliano-lancia.jpeg',
     imageAlt: 'Cristalliano dalla pelle azzurra con una lancia',
     gallery: [{ imageUrl: './concepts/spada-cristallo.png', imageAlt: 'Spada di cristallo', caption: 'Spada di cristallo' }, { imageUrl: './concepts/cristallo-polverizzante.png', imageAlt: 'Cristalli azzurri che esplodono da una pergamena', caption: 'Cristallo polverizzante · testimonianza sui Cristalliani' }],
@@ -2447,12 +2453,21 @@ const conceptArchive: LoreConcept[] = [
     liveReadStatus: 'da-leggere',
     summary: 'Stregone della Corrente Primeva che intravide qualcosa oltre la sapienza della pietra.',
     body: 'Il Bastone di scintipietra di Azur identifica il maestro come uno stregone della Corrente Primeva. Soltanto chi ha intravisto ciò che si trova oltre la sapienza della pietra può impugnarlo. Il bastone accelera ogni stregoneria consumando più PA: un compromesso estremo che riflette la ricerca di Azur.',
+    textSections: [{ title: 'Il primo maestro di Sellen', text: 'Red incontra Azur oltre il Villaggio secluso. Sellen lo riconosce come uno dei fondatori della stregoneria di scintipietra e il suo primo maestro. La Cometa di Azur racconta che, scrutando la corrente originaria, vide tenebre: l’abisso lo sedusse e lo intimorì.', highlighted: true }],
     imageUrl: './concepts/bastone-azur.png',
     imageAlt: 'Bastone di Azur ricoperto da grandi cristalli verde-azzurri',
     evidence: ['Azur apparteneva alla Corrente Primeva.', 'Vide qualcosa oltre la sapienza della pietra.', 'Il suo bastone accelera le stregonerie aumentando il consumo di PA.'],
-    questions: ['Che cosa vide oltre la sapienza della pietra?', 'Perché la sua Epitome studia soprattutto le comete?'],
+    questions: ['Che cosa significa la visione dell’abisso?', 'Perché la sua Epitome studia soprattutto le comete?'],
     tags: ['Azur', 'Corrente Primeva', 'Bastone di Azur', 'scintipietra', 'Karolos', 'comete'],
     position: { x: 70, y: 96 },
+  },
+  {
+    id: 'lusat', name: 'Lusat', eyebrow: 'Stregone originario di Sellia', category: 'Personaggio', state: 'osservato', liveReadStatus: 'da-leggere',
+    summary: 'Stregone originario cercato per Sellen e ritrovato dietro un sigillo nel Ritiro di Sellia.',
+    body: 'Sellen racconta che Lusat, come Azur, fu bandito dall’Accademia e le serve per ristabilire la corrente originaria. Red lo trova nel Ritiro di Sellia e riceve la stregoneria Stelle della rovina. La sua descrizione dice che Lusat, scrutando la corrente, vide gli ultimi istanti di un grande ammasso stellare: la visione lo sconvolse.',
+    evidence: ['Sellen lo indica come fondatore della stregoneria di scintipietra.', 'Fu bandito dall’Accademia.', 'Red lo ha incontrato nel Ritiro di Sellia.', 'Stelle della rovina descrive la visione di un ammasso stellare al suo termine.'],
+    questions: ['Che cosa ha comportato per Lusat la sua visione?', 'Che cosa è accaduto al suo corpo dopo il ritorno di Sellen all’Accademia?'],
+    tags: ['Lusat', 'Sellia', 'corrente originaria', 'Sellen', 'stelle'], position: { x: 70, y: 87.5 },
   },
   {
     id: 'farum-azula-in-frantumi',
@@ -2679,7 +2694,7 @@ const conceptArchive: LoreConcept[] = [
     id: 'monte-gelmir', name: 'Monte Gelmir e Villa Vulcano', eyebrow: 'La guerra sul monte', category: 'Luogo', state: 'osservato', liveReadStatus: 'da-leggere',
     summary: 'Sul Monte Gelmir le truppe della capitale affrontano le macchine che difendono il monte e Villa Vulcano.',
     body: 'Sul Monte Gelmir osserviamo i soldati della capitale combattere contro soldati marionetta, vergini di ferro dei torturatori e altri meccanismi schierati a difesa del monte e di Villa Vulcano. Non abbiamo visto un vero esercito di soldati fra i difensori. Patches ci ha avvertito che a Villa Vulcano i Senzaluce vengono cacciati come animali.',
-    textSections: [{ title: 'La famiglia della villa', text: 'Lady Tanith guida una famiglia di ribelli che rifiuta la Grazia e combatte l’Albero Madre dando la caccia ad altri Senzaluce. Nella villa Red incontra Tanith, Rya, Diallos e Bernahl; un passaggio segreto sembra condurre oltre le stanze accessibili. Lo spirito nel corridoio racconta del serpente e di Rykard: vedi il fascicolo del pretore.' }, { title: 'La mappa e Forte Laiedd', text: 'La mappa del Monte Gelmir descrive rupi scoscese e cieli minacciosi, caratteristiche accentuate dopo la Disgregazione. A Forte Laiedd uno spirito spera di sopravvivere e tornare presto a Villa Vulcano.', highlighted: true }],
+    textSections: [{ title: 'La famiglia della villa', text: 'Lady Tanith guida una famiglia di ribelli che rifiuta la Grazia e combatte l’Albero Madre dando la caccia ad altri Senzaluce. Nella villa Red incontra Tanith, Rya, Diallos e Bernahl; un passaggio segreto sembra condurre oltre le stanze accessibili. Lo spirito nel corridoio racconta del serpente e di Rykard: vedi il fascicolo del pretore.' }, { title: 'La mappa e Forte Laiedd', text: 'La mappa del Monte Gelmir descrive rupi scoscese e cieli minacciosi, caratteristiche accentuate dopo la Disgregazione. A Forte Laiedd uno spirito spera di sopravvivere e tornare presto a Villa Vulcano.', highlighted: true }, { title: 'Il Villaggio secluso', text: 'Red visita il Villaggio secluso, raccoglie la Testa parlante «Sei incantevole» e sconfigge la regina semiumana Maggie. Oltre il villaggio incontra lo stregone originario Azur.', highlighted: true }],
     imageUrl: './concepts/monte-gelmir.webp', imageAlt: 'Monte Gelmir e Villa Vulcano nel paesaggio vulcanico',
     evidence: ['I soldati della capitale combattono sul Monte Gelmir.', 'Le difese comprendono marionette, vergini di ferro e altri meccanismi.', 'Patches avverte che a Villa Vulcano si dà la caccia ai Senzaluce.'],
     questions: ['Che cosa cerca la capitale sul monte?', 'Chi controlla le macchine di Villa Vulcano?'], tags: ['Monte Gelmir', 'Villa Vulcano', 'Leyndell', 'marionette', 'vergini di ferro', 'Patches'], position: { x: 30, y: 95 },
@@ -2719,8 +2734,8 @@ const conceptArchive: LoreConcept[] = [
   },
 ]
 
-const currentEpisodeConceptIds = new Set<string>(['progenie', 'crogiolo-primordiale', 'fia', 'altus-indizi-aurei', 'incubi-di-red', 'millicent', 'diallos', 'patches', 'tanith', 'bernahl', 'tavola-rotonda', 'rya', 'cacciatore-globi-cinerei', 'castellombroso', 'assassine-neri-coltelli', 'draghi-antichi', 'monte-gelmir', 'rykard', 'drago-di-magma', 'albero-madre', 'marcescenza', 'fiamma-della-rovina'])
-const currentEpisodeUpdatedConceptIds = new Set<string>(['progenie', 'crogiolo-primordiale', 'fia', 'altus-indizi-aurei', 'incubi-di-red', 'millicent', 'diallos', 'patches', 'tanith', 'bernahl', 'tavola-rotonda', 'rya', 'cacciatore-globi-cinerei', 'assassine-neri-coltelli', 'draghi-antichi', 'monte-gelmir', 'rykard', 'drago-di-magma', 'albero-madre', 'marcescenza', 'fiamma-della-rovina'])
+const currentEpisodeConceptIds = new Set<string>(['progenie', 'crogiolo-primordiale', 'fia', 'altus-indizi-aurei', 'incubi-di-red', 'millicent', 'diallos', 'patches', 'tanith', 'bernahl', 'tavola-rotonda', 'rya', 'cacciatore-globi-cinerei', 'castellombroso', 'assassine-neri-coltelli', 'draghi-antichi', 'monte-gelmir', 'rykard', 'drago-di-magma', 'albero-madre', 'marcescenza', 'fiamma-della-rovina', 'sellen', 'azur', 'corrente-primeva', 'accademia-raya-lucaria', 'jerren', 'alexander-vaso-guerriero', 'lusat', 'maschere-scintipietra', 'cristalliani'])
+const currentEpisodeUpdatedConceptIds = new Set<string>(['progenie', 'crogiolo-primordiale', 'fia', 'altus-indizi-aurei', 'incubi-di-red', 'millicent', 'diallos', 'patches', 'tanith', 'bernahl', 'tavola-rotonda', 'rya', 'cacciatore-globi-cinerei', 'assassine-neri-coltelli', 'draghi-antichi', 'monte-gelmir', 'rykard', 'drago-di-magma', 'albero-madre', 'marcescenza', 'fiamma-della-rovina', 'sellen', 'azur', 'corrente-primeva', 'accademia-raya-lucaria', 'jerren', 'alexander-vaso-guerriero', 'maschere-scintipietra', 'cristalliani'])
 
 export const concepts: LoreConcept[] = conceptArchive.map((concept) => ({
   ...concept,
