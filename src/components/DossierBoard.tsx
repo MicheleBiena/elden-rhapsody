@@ -68,9 +68,46 @@ function migrateDossierPositions() {
   }
 }
 
+// Old saved layouts can collide with defaults when a group gains or reorders notes.
+// Preserve saved positions first, then place the remaining notes in free slots.
+function repairDossierPositions(saved: Record<string, BoardPosition>) {
+  if (!saved || typeof saved !== 'object' || Array.isArray(saved)) return {}
+  const repaired = { ...saved }
+  for (const group of boardGroups) {
+    const layout = sceneLayout(group.conceptIds)
+    const occupied: BoardPosition[] = []
+    const valid = (point: BoardPosition | undefined) => point && Number.isFinite(point.x) && Number.isFinite(point.y)
+    const ids = [...group.conceptIds].sort((a, b) => Number(Boolean(valid(saved[b]))) - Number(Boolean(valid(saved[a]))))
+    const free = (point: BoardPosition) => occupied.every(other =>
+      Math.abs(point.x - other.x) >= cardWidth + 20 || Math.abs(point.y - other.y) >= cardHeight + 20,
+    )
+    const slots = group.conceptIds.map(id => layout.positions[id])
+    const spareSlots: BoardPosition[] = []
+    for (let y = 156; y <= layout.height - 156; y += 16) {
+      for (let x = 122; x <= sceneWidth - 122; x += 16) spareSlots.push({ x, y })
+    }
+    let failed = false
+    for (const id of ids) {
+      const previous = valid(saved[id]) ? saved[id] : undefined
+      const desired = previous
+        ? { x: clamp(previous.x, 122, sceneWidth - 122), y: clamp(previous.y, 156, layout.height - 156) }
+        : layout.positions[id]
+      const point = [desired, ...slots].find(free) || spareSlots.find(free)
+      if (!point) { failed = true; break }
+      occupied.push(point)
+      if (previous || point !== desired) repaired[id] = point
+      else delete repaired[id]
+    }
+    // A heavily customized layout may leave no default slot free. Reset only
+    // that group rather than losing positions in other groups.
+    if (failed) for (const id of group.conceptIds) delete repaired[id]
+  }
+  return repaired
+}
+
 export function DossierBoard({ activeConceptId, onOpenConcept, onCloseConcept, query, setQuery }: ConceptBoardProps) {
   const [groupId, setGroupId] = usePersistentState('elden-rhapsody:dossier-group', defaultBoardGroup.id)
-  const [positions, setPositions] = usePersistentState<Record<string, BoardPosition>>(positionStorageKey, migrateDossierPositions)
+  const [positions, setPositions] = usePersistentState<Record<string, BoardPosition>>(positionStorageKey, migrateDossierPositions, repairDossierPositions)
   const [onlyUnread, setOnlyUnread] = useState(false)
   const [focusedWires, setFocusedWires] = useState(true)
   const [liveMode, setLiveMode] = useState(false)

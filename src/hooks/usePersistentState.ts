@@ -1,10 +1,13 @@
 import { useEffect, useState } from 'react'
 
-export function usePersistentState<T>(key: string, initialValue: T | (() => T)) {
+export function usePersistentState<T>(key: string, initialValue: T | (() => T), normalize?: (value: T) => T) {
   const [value, setValue] = useState<T>(() => {
     try {
       const saved = window.localStorage.getItem(key)
-      if (saved !== null) return JSON.parse(saved) as T
+      if (saved !== null) {
+        const parsed = JSON.parse(saved) as T
+        return normalize ? normalize(parsed) : parsed
+      }
     } catch {
       // Fall back to the initial value if storage is unavailable or malformed.
     }

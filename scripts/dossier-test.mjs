@@ -291,10 +291,11 @@ try {
   assert.ok(Math.abs(moved.x - before.x - 42) < 2 && Math.abs(moved.y - before.y - 32) < 2, 'Card does not preserve grab offset')
   const savedPositions = await page.evaluate(() => localStorage.getItem('elden-rhapsody:dossier-positions-v2'))
   await page.reload({ waitUntil: 'domcontentloaded' })
-  assert.equal(await page.evaluate(() => localStorage.getItem('elden-rhapsody:dossier-positions-v2')), savedPositions)
+  const positionsAfterRepair = await page.evaluate(() => localStorage.getItem('elden-rhapsody:dossier-positions-v2'))
+  assert.deepEqual(JSON.parse(positionsAfterRepair).irina, JSON.parse(savedPositions).irina)
   await handle.focus()
   await page.keyboard.press('ArrowRight')
-  assert.notEqual(await page.evaluate(() => localStorage.getItem('elden-rhapsody:dossier-positions-v2')), savedPositions)
+  assert.notEqual(await page.evaluate(() => localStorage.getItem('elden-rhapsody:dossier-positions-v2')), positionsAfterRepair)
 
   const previousZoom = await page.locator('.dossier-zoom output').textContent()
   await page.getByRole('button', { name: 'Aumenta zoom', exact: true }).click()
@@ -458,6 +459,46 @@ try {
   }))
   for (let a = 0; a < repairedCards.length; a++) for (let b = a + 1; b < repairedCards.length; b++) {
     assert.equal(repairedCards[a].x < repairedCards[b].right && repairedCards[a].right > repairedCards[b].x && repairedCards[a].y < repairedCards[b].bottom && repairedCards[a].bottom > repairedCards[b].y, false, `Migrated cards overlap: ${repairedCards[a].id}, ${repairedCards[b].id}`)
+  }
+  // A v2 layout saved before two notes were inserted must not collide with
+  // their new default positions, and other groups' custom positions survive.
+  await page.evaluate(() => {
+    localStorage.setItem('elden-rhapsody:dossier-positions-v2', JSON.stringify({
+      'fiume-ainsel': { x: 880 / 6, y: 190 },
+      'soldato-draconico-nokstella': { x: 440, y: 190 },
+      'sellen': { x: 200, y: 300 },
+    }))
+  })
+  await page.goto(`${baseUrl}#/board/crogiolo-primordiale`, { waitUntil: 'domcontentloaded' })
+  await page.reload({ waitUntil: 'domcontentloaded' })
+  await page.waitForFunction(() => document.querySelector('#dossier-page-title')?.textContent === 'Fiumi e civiltà antiche')
+  const updatedCards = await page.locator('.dossier-note').evaluateAll(elements => elements.map(element => {
+    const rect = element.getBoundingClientRect()
+    return { id: element.dataset.conceptId, x: rect.x, y: rect.y, right: rect.right, bottom: rect.bottom }
+  }))
+  for (let a = 0; a < updatedCards.length; a++) for (let b = a + 1; b < updatedCards.length; b++) {
+    assert.equal(updatedCards[a].x < updatedCards[b].right && updatedCards[a].right > updatedCards[b].x && updatedCards[a].y < updatedCards[b].bottom && updatedCards[a].bottom > updatedCards[b].y, false, `Updated group cards overlap: ${updatedCards[a].id}, ${updatedCards[b].id}`)
+  }
+  await page.waitForFunction(() => Boolean(JSON.parse(localStorage.getItem('elden-rhapsody:dossier-positions-v2') || '{}')['abisso-tra-le-radici']))
+  const repairedV2 = await page.evaluate(() => JSON.parse(localStorage.getItem('elden-rhapsody:dossier-positions-v2')))
+  assert.deepEqual(repairedV2['soldato-draconico-nokstella'], { x: 440, y: 190 })
+  assert.deepEqual(repairedV2.sellen, { x: 200, y: 300 })
+  assert.notDeepEqual(repairedV2['abisso-tra-le-radici'], { x: 440, y: 190 })
+  await page.reload({ waitUntil: 'domcontentloaded' })
+  assert.deepEqual(await page.evaluate(() => JSON.parse(localStorage.getItem('elden-rhapsody:dossier-positions-v2'))), repairedV2)
+  await page.evaluate(() => {
+    localStorage.setItem('elden-rhapsody:dossier-positions-v2', JSON.stringify({
+      'fiume-ainsel': { x: 440, y: 190 },
+      'soldato-draconico-nokstella': { x: 440, y: 190 },
+    }))
+  })
+  await page.reload({ waitUntil: 'domcontentloaded' })
+  const collidingCards = await page.locator('.dossier-note').evaluateAll(elements => elements.map(element => {
+    const rect = element.getBoundingClientRect()
+    return { id: element.dataset.conceptId, x: rect.x, y: rect.y, right: rect.right, bottom: rect.bottom }
+  }))
+  for (let a = 0; a < collidingCards.length; a++) for (let b = a + 1; b < collidingCards.length; b++) {
+    assert.equal(collidingCards[a].x < collidingCards[b].right && collidingCards[a].right > collidingCards[b].x && collidingCards[a].y < collidingCards[b].bottom && collidingCards[a].bottom > collidingCards[b].y, false, `Saved cards overlap: ${collidingCards[a].id}, ${collidingCards[b].id}`)
   }
   await page.goto(`${baseUrl}#/board/non-esiste`, { waitUntil: 'domcontentloaded' })
   await page.getByRole('heading', { name: 'Scheda non trovata', exact: true }).waitFor()
