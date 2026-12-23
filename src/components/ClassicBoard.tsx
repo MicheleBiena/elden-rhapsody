@@ -48,6 +48,7 @@ const currentBoardCanvasHeight = 25000
 const previousLiveBoardCanvasHeight = 27000
 const boardHeight = 29000
 const latestLiveLayoutConceptIds = new Set([
+  'abisso-tra-le-radici', 'audaci-gargoyle', 'fortissax',
   'lusat',
   'castellombroso', 'altus-indizi-aurei', 'dominula', 'apostolo-sacriderma', 'monte-gelmir', 'tanith', 'rykard', 'bernahl',
   'albinauri',
@@ -619,6 +620,9 @@ const boardConceptOrder = [
   'rykard',
   'bernahl',
   'castellombroso',
+  'abisso-tra-le-radici',
+  'audaci-gargoyle',
+  'fortissax',
 ] as const
 
 const orderedConcepts = boardConceptOrder

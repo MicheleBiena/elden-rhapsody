@@ -2,6 +2,7 @@
 
 - La blind run non è un'enciclopedia; la politica delle evidenze e delle autorizzazioni è in [POLICY](POLICY.md).
 - Fascicoli e Questbook hanno funzioni distinte; le convenzioni di schema del diario restano nella [guida dedicata](../../GUIDA-QUESTBOOK.md).
+- Il percorso di lettura è deduplicato semanticamente: i fascicoli modificati non sono tutti necessariamente da leggere; criteri ed eccezioni sono in [POLICY](POLICY.md).
 - I collegamenti forniti da Trainer come informazioni da rivelare non diventano automaticamente teorie. Le ipotesi dichiarate restano riconoscibili come tali.
 - Descrizioni FMG ufficiali, fonti esterne, interpretazioni, ottenimento e documentazione restano separati. La rilevanza dipende dal testo di ogni oggetto, non dalla categoria; le varianti mantengono gli ID distinti. Dettagli operativi in [TOOLKIT](TOOLKIT.md).
 - Le annotazioni generate da Codex sono provvisorie; le approvate sono protette. Gli oggetti documentati possono non essere ancora ottenuti e viceversa. Le novità di progressione si prendono in carico esplicitamente.

@@ -315,7 +315,6 @@ export const quests: QuestEntry[] = [
     npc: "Alexander Iron Fist",
     region: "Sepolcride, Caelid, Liurnia e Monte Gelmir",
     status: "in-corso",
-    updateKind: "aggiornata",
     summary:
       "Ritroviamo Alexander nella lava del Monte Gelmir: vuole temprare il proprio corpo e pensa alle Vette dei Giganti.",
     lastSeen: {
@@ -364,7 +363,6 @@ export const quests: QuestEntry[] = [
     npc: "Sellen",
     region: "Sepolcride, Caelid, Monte Gelmir e Liurnia",
     status: "conclusa",
-    updateKind: "aggiornata",
     summary:
       "Aiutiamo Sellen a ritrovare Lusat, tornare in un nuovo corpo e affrontare Jerren; all’Accademia la ritroviamo trasformata in un seme di stelle.",
     lastSeen: {
@@ -647,13 +645,14 @@ export const quests: QuestEntry[] = [
     id: "fia",
     title: "Con la morte in seno",
     npc: "Fia, Compagna di Morte",
-    region: "Tavola Rotonda",
-    status: "in-corso",
+    region: "Abisso tra le Radici",
+    status: "conclusa",
+    updateKind: "aggiornata",
     summary:
-      "Fia conosce la ricerca di Rogier sui Neri Coltelli e ci affida un pugnale rovinato da restituire al proprietario. Dopo la morte di D rivendica il gesto e annuncia che il Signore della Morte risorgerà.",
+      "Fia genera la Runa riparatoria del Principe della morte nell’Abisso tra le Radici. Dopo la sconfitta di Fortissax, il gemello di D la uccide e Red uccide lui.",
     lastSeen: {
-      location: "Tavola Rotonda",
-      note: "Accanto al corpo di D, dopo aver rivendicato il gesto.",
+      location: "Abisso tra le Radici, Trono del Principe della Morte",
+      note: "Fia è stata uccisa dal gemello di D dopo il sogno e la nascita della runa.",
     },
     steps: [
       {
@@ -680,11 +679,11 @@ export const quests: QuestEntry[] = [
         title: "La morte di D",
         text: "Poco dopo troviamo D morto, trafitto dal morbo mortale. Fia è accanto al cadavere e si assume la responsabilità del gesto. Ci chiede di riferire alla Tavola Rotonda di non turbare la morte di Godwyn l’Elevato: Coloro che vivono nella morte attendono il proprio Signore, che risorgerà, signore dei molti e dei miti.",
       },
+      { title: "I campioni di Fia", text: "Nell’Abisso tra le Radici sconfiggiamo i campioni di Fia e la ritroviamo presso Godwyn, Principe della Morte." },
+      { title: "Il sacromarchio", text: "Consegniamo a Fia il Marchio della Morte trovato sul corpo di Ranni. Fia vuole generare una runa per Coloro che vivono nella morte." },
+      { title: "Il sogno e il necrodrago", text: "Entriamo nel sogno di Fia e sconfiggiamo il Necrodrago Fortissax. Raccogliamo la Runa riparatoria del Principe della morte." },
+      { title: "La fine di Fia", text: "Il gemello di D uccide Fia. Lo troviamo accanto al suo corpo e ascoltiamo la sua vendetta; Red lo uccide e raccoglie il suo equipaggiamento e le vesti di Fia." },
     ],
-    nextStep: {
-      text: "Riferire alla Tavola Rotonda il monito di Fia.",
-      hypothetical: false,
-    },
     portrait: {
       imageUrl: "./concepts/fia-tavola-rotonda.png",
       imageAlt: "Fia seduta nella propria stanza alla Tavola Rotonda",
@@ -697,7 +696,7 @@ export const quests: QuestEntry[] = [
         caption: "Pugnale Rovinato · da restituire al legittimo proprietario",
       },
     ],
-    linkedConceptIds: ["fia", "rogier", "assassine-neri-coltelli", "notte-neri-coltelli", "pugnale-rovinato", "lord-della-morte", "d-cacciatore"],
+    linkedConceptIds: ["fia", "rogier", "assassine-neri-coltelli", "notte-neri-coltelli", "pugnale-rovinato", "lord-della-morte", "d-cacciatore", "fortissax", "abisso-tra-le-radici"],
   },
   {
     id: "roderika",
@@ -736,13 +735,14 @@ export const quests: QuestEntry[] = [
     id: "d",
     title: "La doppia faccia",
     npc: "D, cacciatore di non morti",
-    region: "Tavola Rotonda",
-    status: "in-corso",
+    region: "Abisso tra le Radici",
+    status: "conclusa",
+    updateKind: "aggiornata",
     summary:
-      "Il gemello di D è stato trovato nell’acquedotto di Nokron. Gli abbiamo consegnato l’Armatura gemella e poco dopo ci ha aiutato contro i Gargoyle.",
+      "Il gemello di D aiuta Red contro i gargoyle, uccide Fia nell’Abisso e viene ucciso da Red.",
     lastSeen: {
-      location: "Acquedotto presso Nokron",
-      note: "Il gemello era rannicchiato e disperato; dopo aver ricevuto l’armatura è intervenuto nello scontro poco più avanti.",
+      location: "Abisso tra le Radici, Trono del Principe della Morte",
+      note: "Il gemello uccide Fia; Red lo uccide e recupera il suo equipaggiamento.",
     },
     steps: [
       {
@@ -777,6 +777,7 @@ export const quests: QuestEntry[] = [
         title: "Contro i Gargoyle",
         text: "Poco più avanti il gemello risponde alla chiamata e combatte al nostro fianco contro i Gargoyle.",
       },
+      { title: "La vendetta e la fine", text: "Il gemello di D raggiunge Fia nell’Abisso tra le Radici e la uccide. Red ascolta il suo discorso, lo uccide e recupera l’Armatura gemella e la Spada inscindibile." },
     ],
     portrait: {
       imageUrl: "./concepts/d.jpg",
@@ -1005,7 +1006,6 @@ export const quests: QuestEntry[] = [
     npc: "Diallos Hoslow",
     region: "Tavola Rotonda, Liurnia e Villa Vulcano",
     status: "in-corso",
-    updateKind: "aggiornata",
     summary:
       "Diallos si pente di aver rinunciato alla vendetta e disonorato gli Hoslow senza ottenere nulla.",
     lastSeen: {
@@ -1039,7 +1039,6 @@ export const quests: QuestEntry[] = [
     npc: "Patches",
     region: "Sepolcride e Monte Gelmir",
     status: "in-corso",
-    updateKind: "aggiornata",
     summary: "Patches è a Villa Vulcano: ci affida una caccia e sconfiggiamo Tragoth.",
     lastSeen: {
       location: "Villa Vulcano, Monte Gelmir",
@@ -1223,7 +1222,6 @@ export const quests: QuestEntry[] = [
     npc: "Zorayas (Rya)",
     region: "Liurnia Lacustre e Villa Vulcano",
     status: "in-corso",
-    updateKind: "aggiornata",
     summary:
       "Rya rivela la sua vera forma di donna serpente e il nome Zorayas. Tanith è sua madre adottiva.",
     lastSeen: {
@@ -1327,7 +1325,6 @@ export const quests: QuestEntry[] = [
     npc: "Gowry e Millicent",
     region: "Caelid e Altopiano di Altus",
     status: "in-corso",
-    updateKind: "aggiornata",
     summary: "A Dominula Millicent ci racconta di aver ripreso a usare la spada grazie alla protesi e si offre di aiutarci in battaglia.",
     lastSeen: { location: "Dominula, villaggio dei mulini", note: "Ritroviamo Millicent dove abbiamo sconfitto l’Apostolo Sacriderma." },
     destination: { location: "A nord, oltre l’Albero Madre", note: "Millicent pensa che Malenia si trovi nelle terre oltre l’albero." },
@@ -1447,7 +1444,7 @@ export const quests: QuestEntry[] = [
     linkedConceptIds: ["mangiasterco", "roderika", "spiriti", "tavola-rotonda"],
   },
   {
-    id: "recusants", title: "Recusants", npc: "Lady Tanith e i ribelli", region: "Villa Vulcano, Monte Gelmir", status: "in-corso", updateKind: "aggiornata",
+    id: "recusants", title: "Recusants", npc: "Lady Tanith e i ribelli", region: "Villa Vulcano, Monte Gelmir", status: "in-corso",
     summary: "Completiamo il secondo incarico per Villa Vulcano. Tanith parla di Rykard e Bernahl ci affida una nuova caccia.",
     lastSeen: { location: "Villa Vulcano, Monte Gelmir", note: "Tanith, Rya, Diallos e Bernahl sono alla villa." },
     destination: { location: "Camera del lord, Villa Vulcano", note: "Lo spirito dice di avervi lasciato una lancia ammazza-serpenti." },
