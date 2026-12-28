@@ -41,7 +41,7 @@ await page.getByRole('button', { name: 'Lavagna completa', exact: true }).click(
 assert.equal(await page.locator('.urgent-reminder').count(), 0)
 assert.equal(new URL(page.url()).hash, '#/board')
 assert.equal(await page.locator('h1').textContent(), 'Lavagna completa')
-assert.equal(await page.locator('.concept-card').count(), 142)
+assert.equal(await page.locator('.concept-card').count(), 143)
 assert.deepEqual(
   await page.locator('.concept-card h2').allTextContents(),
   [
@@ -187,6 +187,7 @@ assert.deepEqual(
     'Abisso tra le Radici',
     'Audaci gargoyle',
     'Necrodrago Fortissax',
+    'Nobile Sacriderma',
   ],
 )
 assert.match(await page.locator('.board-origin-note').textContent(), /Da qui inizia il gioco/)
@@ -237,10 +238,10 @@ assert.deepEqual(await page.locator('.board-zone__heading small').allTextContent
   '22',
 ])
 await assertBoardZonesSpanCanvas(page)
-assert.equal(await page.locator('.thread-layer g').count(), 269)
-assert.equal(await page.locator('.thread-layer line').count(), 538)
-assert.equal(await page.locator('.relation-list button').count(), 269)
-assert.equal(await page.locator('.concept-image:not(.concept-image--placeholder)').count(), 138)
+assert.equal(await page.locator('.thread-layer g').count(), 271)
+assert.equal(await page.locator('.thread-layer line').count(), 542)
+assert.equal(await page.locator('.relation-list button').count(), 271)
+assert.equal(await page.locator('.concept-image:not(.concept-image--placeholder)').count(), 139)
 assert.equal(await page.locator('.concept-image--placeholder').count(), 4)
 assert.deepEqual(
   await page.locator('.concept-card:has(.concept-image--placeholder) h2').allTextContents(),
@@ -272,10 +273,10 @@ assert.deepEqual(
 )
 assert.match(await page.locator('.board-legend').textContent(), /Evento\s*4/)
 assert.match(await page.locator('.board-legend').textContent(), /Tema\s*32/)
-assert.match(await page.locator('.board-legend').textContent(), /Personaggio\s*70/)
+assert.match(await page.locator('.board-legend').textContent(), /Personaggio\s*71/)
 assert.match(await page.locator('.board-legend').textContent(), /Luogo\s*22/)
-assert.equal(await page.locator('.concept-card.is-read').count(), 131)
-assert.equal(await page.locator('.concept-card.is-unread').count(), 11)
+assert.equal(await page.locator('.concept-card.is-read').count(), 137)
+assert.equal(await page.locator('.concept-card.is-unread').count(), 6)
 assert.equal(
   await page
     .locator('.concept-card.is-read')
@@ -306,7 +307,7 @@ assert.match(
 )
 assert.match(
   (await page
-    .locator('.concept-card.is-unread')
+    .locator('.concept-card.is-read')
     .filter({ has: page.getByRole('heading', { name: 'Fia', exact: true }) })
     .textContent()) || '',
   /Godwyn.*Runa riparatoria/i,
@@ -354,21 +355,21 @@ assert.match(
   (await page.locator('.concept-card.is-read').filter({ has: page.getByRole('heading', { name: 'Drago di Magma', exact: true }) }).textContent()) || '',
   /eroi.*comunione draconica/is,
 )
-assert.match(await page.locator('.board-live-note').textContent(), /142 appunti.*269 fili/is)
-assert.match(await page.locator('.board-legend').textContent(), /Da leggere\s*11/)
+assert.match(await page.locator('.board-live-note').textContent(), /143 appunti.*271 fili/is)
+assert.match(await page.locator('.board-legend').textContent(), /Da leggere\s*6/)
 
 await page.getByRole('button', { name: 'Apri la prima novità' }).click()
 await page.locator('.concept-dialog[open]').waitFor()
-assert.equal(await page.locator('#concept-dialog-title').textContent(), 'Elden Ring')
+assert.equal(await page.locator('#concept-dialog-title').textContent(), 'Vergini delle Dita')
 assert.equal(await page.locator('.concept-text-section.is-highlighted').count(), 1)
 await page.locator('.dialog-close').click()
 await page.locator('.concept-card').filter({ has: page.getByRole('heading', { name: 'Regina Marika l’Eterna', exact: true }) }).locator('.card-action').click()
 await page.locator('.concept-dialog[open]').waitFor()
 assert.equal(await page.locator('#concept-dialog-title').textContent(), 'Regina Marika l’Eterna')
-assert.match(await page.locator('.dialog-content').textContent(), /Da leggere in live/i)
+assert.match(await page.locator('.dialog-content').textContent(), /Già letto in live/i)
 assert.match(await page.locator('.dialog-content').textContent(), /Tornate nell’Interregno/i)
 assert.equal(await page.locator('.live-update-highlight').count(), 0)
-assert.equal(await page.locator('.concept-text-section.is-highlighted').count(), 1)
+assert.equal(await page.locator('.concept-text-section.is-highlighted').count(), 0)
 await page.locator('.dialog-close').click()
 await page.waitForURL(/#\/board$/)
 
@@ -639,7 +640,7 @@ assert.equal(
   await migratedBoard.evaluate(() =>
     Object.keys(JSON.parse(localStorage.getItem('elden-rhapsody:board-positions-v21') || '{}')).length,
   ),
-  142,
+  143,
 )
 await migratedBoard.close()
 

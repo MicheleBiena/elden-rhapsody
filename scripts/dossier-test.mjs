@@ -9,7 +9,7 @@ try {
   page.on('pageerror', error => errors.push(error.message))
   await page.goto(`${baseUrl}#/board`, { waitUntil: 'domcontentloaded' })
   await page.evaluate(() => document.fonts.ready)
-  assert.equal(await page.locator('#dossier-page-title').textContent(), 'Ordine spezzato')
+  assert.equal(await page.locator('#dossier-page-title').textContent(), 'Monte Gelmir e Villa Vulcano')
   await page.locator('.dossier-rail button').nth(2).click()
   assert.equal(await page.locator('#dossier-page-title').textContent(), 'Sepolcride')
   assert.equal(await page.locator('.dossier-note').count(), 9)
@@ -51,7 +51,7 @@ try {
       assert.equal(cards[a].x < cards[b].right && cards[a].right > cards[b].x && cards[a].y < cards[b].bottom && cards[a].bottom > cards[b].y, false, `Cards overlap: ${cards[a].id}, ${cards[b].id}`)
     }
   }
-  assert.equal(allIds.size, 142)
+  assert.equal(allIds.size, 143)
 
   await groupButtons.nth(13).click()
   assert.equal(await page.locator('#dossier-page-title').textContent(), 'Altopiano di Altus')
@@ -166,7 +166,7 @@ try {
 
   await groupButtons.nth(4).click()
   assert.equal(await page.locator('.dossier-note').count(), 12)
-  assert.equal(await page.locator('.dossier-note.is-unread').count(), 0)
+  assert.equal(await page.locator('.dossier-note.is-unread').count(), 2)
   await page.getByRole('button', { name: 'Apri Torre di Studio Cariana', exact: true }).click()
   assert.match(await page.locator('.dossier-detail').textContent(), /globo celeste.*capovolge.*Torre Divina.*fiamme nere/is)
   assert.equal(await page.locator('.live-update-highlight').count(), 0)
@@ -222,7 +222,7 @@ try {
 
   await groupButtons.nth(9).click()
   assert.equal(await page.locator('.dossier-note').count(), 11)
-  assert.equal(await page.locator('.dossier-note.is-unread').count(), 3)
+  assert.equal(await page.locator('.dossier-note.is-unread').count(), 0)
   await page.getByRole('button', { name: 'Apri Città Eterna', exact: true }).click()
   assert.match(await page.locator('.dossier-detail').textContent(), /Nokstella.*gemella.*Nokron.*cratere.*tesoro.*Tesoro di Nokron/is)
   await page.getByRole('button', { name: 'Apri Lacrime d’argento', exact: true }).click()
@@ -250,7 +250,7 @@ try {
 
   await groupButtons.nth(11).click()
   assert.equal(await page.locator('.dossier-note').count(), 16)
-  assert.equal(await page.locator('.dossier-note.is-unread').count(), 1)
+  assert.equal(await page.locator('.dossier-note.is-unread').count(), 0)
   await page.getByRole('button', { name: 'Apri Divinità esterne', exact: true }).click()
   assert.match(await page.locator('.dossier-detail').textContent(), /Dea della Marcescenza.*Dio Serpente.*Monte Gelmir.*sacrifici/is)
   assert.doesNotMatch(await page.locator('.dossier-detail-meta').textContent(), /Nuova/)
@@ -314,14 +314,14 @@ try {
   await page.waitForFunction(() => document.querySelector('#dossier-page-title').textContent === 'Castel Morne')
   assert.equal(await page.locator('#dossier-detail-title').textContent(), 'Progenie')
 
-  const liveNotes = ['elden-ring', 'regina-marika', 'albero-madre', 'semidei', 'fortissax', 'abisso-tra-le-radici', 'audaci-gargoyle', 'crogiolo-primordiale', 'd-cacciatore', 'fia', 'lord-della-morte']
-  await page.getByRole('button', { name: '11 da leggere', exact: true }).click()
+  const liveNotes = ['vergini-delle-dita', 'rya', 'albinauri', 'monte-gelmir', 'tanith', 'nobile-sacriderma']
+  await page.getByRole('button', { name: '6 da leggere', exact: true }).click()
   for (const [index, id] of liveNotes.entries()) {
     await page.waitForURL(new RegExp(`#/board/${id}$`))
-    const isNew = ['fortissax', 'abisso-tra-le-radici', 'audaci-gargoyle'].includes(id)
+    const isNew = id === 'nobile-sacriderma'
     assert.match(await page.locator('.dossier-detail-meta').textContent(), isNew ? /Nuova/ : /Aggiornata/)
     const highlights = await page.locator('.dossier-text-section.is-highlighted').count() + await page.locator('.live-update-highlight').count()
-    assert.equal(highlights, isNew ? 0 : 1, `${id}: le informazioni da leggere sono evidenziate`)
+    assert.equal(highlights, isNew ? 0 : id === 'monte-gelmir' ? 2 : 1, `${id}: le informazioni da leggere sono evidenziate`)
     if (index < liveNotes.length - 1) await page.getByRole('button', { name: 'Appunto successivo', exact: true }).click()
   }
   await page.getByRole('button', { name: 'Esci dalla lettura live', exact: true }).click()
@@ -329,7 +329,7 @@ try {
   await page.getByRole('button', { name: 'Apri Regina Marika l’Eterna', exact: true }).click()
   await page.waitForURL(/#\/board\/regina-marika$/)
   assert.equal(await page.locator('.live-update-highlight').count(), 0)
-  assert.equal(await page.locator('.dossier-text-section.is-highlighted').count(), 1)
+  assert.equal(await page.locator('.dossier-text-section.is-highlighted').count(), 0)
   assert.match(await page.locator('.dossier-text-section').allTextContents().then(items => items.join(' ')), /Privo ciascuno di voi della Grazia/)
   await page.getByRole('button', { name: 'Appunto successivo', exact: true }).click()
   await page.waitForFunction(() => document.querySelector('#dossier-detail-title').textContent === 'Notte dei Neri Coltelli')
@@ -414,9 +414,9 @@ try {
   await page.evaluate(() => localStorage.removeItem('elden-rhapsody:board-positions-v8'))
   await page.evaluate(() => localStorage.removeItem('elden-rhapsody:board-positions-v7'))
   await page.getByRole('button', { name: 'Lavagna completa', exact: true }).click()
-  assert.equal(await page.locator('.concept-card').count(), 142)
+  assert.equal(await page.locator('.concept-card').count(), 143)
   assert.equal(await page.evaluate(() => localStorage.getItem('elden-rhapsody:board-positions-v6')), oldPositions)
-  await page.waitForFunction(() => Object.keys(JSON.parse(localStorage.getItem('elden-rhapsody:board-positions-v21') || '{}')).length === 142)
+  await page.waitForFunction(() => Object.keys(JSON.parse(localStorage.getItem('elden-rhapsody:board-positions-v21') || '{}')).length === 143)
   const v10Positions = '{"elden-ring":{"x":22,"y":4.8},"godrick-innestato":{"x":40,"y":18}}'
   await page.evaluate(value => {
     localStorage.setItem('elden-rhapsody:board-positions-v10', value)
@@ -505,7 +505,7 @@ try {
   await page.getByRole('button', { name: 'Torna al fascicolo', exact: true }).click()
   await page.waitForURL(/#\/board$/)
   assert.deepEqual(errors, [])
-  console.log('Dossiers passed: 142 cards, 11 unread, overlap repair, dragging, keyboard, zoom, links, history, search, mobile and legacy migration.')
+  console.log('Dossiers passed: 143 cards, 6 unread, overlap repair, dragging, keyboard, zoom, links, history, search, mobile and legacy migration.')
 } finally {
   await browser.close()
 }

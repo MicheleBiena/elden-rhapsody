@@ -647,7 +647,6 @@ export const quests: QuestEntry[] = [
     npc: "Fia, Compagna di Morte",
     region: "Abisso tra le Radici",
     status: "conclusa",
-    updateKind: "aggiornata",
     summary:
       "Fia genera la Runa riparatoria del Principe della morte nell’Abisso tra le Radici. Dopo la sconfitta di Fortissax, il gemello di D la uccide e Red uccide lui.",
     lastSeen: {
@@ -737,7 +736,6 @@ export const quests: QuestEntry[] = [
     npc: "D, cacciatore di non morti",
     region: "Abisso tra le Radici",
     status: "conclusa",
-    updateKind: "aggiornata",
     summary:
       "Il gemello di D aiuta Red contro i gargoyle, uccide Fia nell’Abisso e viene ucciso da Red.",
     lastSeen: {
@@ -1222,15 +1220,12 @@ export const quests: QuestEntry[] = [
     npc: "Zorayas (Rya)",
     region: "Liurnia Lacustre e Villa Vulcano",
     status: "in-corso",
+    updateKind: "aggiornata",
     summary:
-      "Rya rivela la sua vera forma di donna serpente e il nome Zorayas. Tanith è sua madre adottiva.",
+      "Zorayas scopre la propria origine e chiede a Red di ucciderla. Red le dà il Tonico dell’oblio e riferisce la scelta a Tanith.",
     lastSeen: {
-      location: "Villa Vulcano, Monte Gelmir",
-      note: "Zorayas ci confida la propria identità; anche Tanith ci parla di lei.",
-    },
-    destination: {
-      location: "Villa Vulcano",
-      note: "Ritroviamo Rya nella villa dopo averla raggiunta senza il suo accompagnamento.",
+      location: "Villa Vulcano, oltre il Tempio di Eiglay",
+      note: "Zorayas si addormenta dopo aver bevuto il Tonico dell’oblio.",
     },
     steps: [
       {
@@ -1255,8 +1250,11 @@ export const quests: QuestEntry[] = [
       },
       { title: "Di nuovo insieme alla villa", text: "Ritroviamo Rya a Villa Vulcano. Dopo il primo incarico confida di sentire oltre le pareti un respiro o uno strisciare di scaglie, poi attribuisce i rumori alla stanchezza." },
       { title: "Il segreto di Zorayas", text: "Dopo il secondo incarico scopriamo la vera forma di Rya: è una donna serpente di nome Zorayas. Ci chiede di custodire il segreto. Tanith conferma di essere sua madre adottiva e ci chiede di essere gentili con lei." },
+      { title: "Il Tempio di Eiglay", text: "Esploriamo Villa Vulcano e sconfiggiamo il Nobile Sacriderma nel Tempio di Eiglay. Sull’altare raccogliamo l’Amnio di serpente." },
+      { title: "Le origini di Zorayas", text: "Mostriamo l’Amnio a Zorayas. Lei lo riconosce come parte della madre naturale e vuole scoprire come nacque e incontrò Tanith." },
+      { title: "Il Tonico dell’oblio", text: "Zorayas scompare e Tanith ci affida un tonico per risparmiarle il dolore. Ritrovata nella villa, Zorayas racconta di essere nata da un orrendo rituale e ci chiede di ucciderla. Red le dà il tonico e Zorayas si addormenta." },
+      { title: "Le parole di Tanith", text: "Parliamo con Tanith dopo la scelta. Ringrazia Red e si dice una madre dal cuore troppo fragile." },
     ],
-    nextStep: { text: "Raccontare a Zorayas di aver parlato con sua madre Tanith.", hypothetical: false },
     portrait: {
       imageUrl: "./concepts/zorayas.jpg",
       imageAlt: "Fan art di Zorayas nella sua forma serpentina con mantello verde",
@@ -1269,7 +1267,7 @@ export const quests: QuestEntry[] = [
         caption: "Il ladro del medaglione",
       },
     ],
-    linkedConceptIds: ["rya", "liurnia-lacustre", "mercante-gamberi", "medaglione-dectus"],
+    linkedConceptIds: ["rya", "liurnia-lacustre", "mercante-gamberi", "medaglione-dectus", "tanith", "monte-gelmir", "nobile-sacriderma"],
   },
   {
     id: "ehi-cuggi",
