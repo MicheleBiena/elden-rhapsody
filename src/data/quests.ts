@@ -200,18 +200,15 @@ export const quests: QuestEntry[] = [
     id: "varre",
     title: "La Maschera Bianca",
     npc: "Varré",
-    region: "Liurnia Lacustre",
-    status: "in-corso",
+    region: "Liurnia Lacustre e Palazzo di Mohgwyn",
+    status: "conclusa",
+    updateKind: "aggiornata",
     summary:
-      "Dopo tre invasioni e la prova del sangue di vergine, Varré ci consacra come Dito Sanguinante di Mohg e ci affida una medaglia per ottenere udienza.",
+      "Red usa la medaglia, raggiunge Mohgwyn e invade il mondo di Varré. Dopo la sconfitta Varré muore nel mausoleo.",
 
     lastSeen: {
-      location: "Chiesa della Rosa, Liurnia",
-      note: "Qui completa la nostra iniziazione al servizio della dinastia Mohgwyn.",
-    },
-    nextStep: {
-      text: "Usare la Medaglia del Cavaliere Purosangue quando vorremo ottenere udienza da Mohg.",
-      hypothetical: false,
+      location: "Palazzo di Mohgwyn, mausoleo",
+      note: "Dopo l’invasione Varré invoca Mohg e muore.",
     },
     steps: [
       {
@@ -254,6 +251,8 @@ export const quests: QuestEntry[] = [
         title: "Udienza da Mohg",
         text: "Varré ci dona la Medaglia del Cavaliere Purosangue, capace di condurci da Mohg. Ci chiede di attendere perché il Lord del Sangue dorme ancora accanto alla Divinità.",
       },
+      { title: "Il Palazzo di Mohgwyn", text: "Usiamo la Medaglia del Cavaliere Purosangue e raggiungiamo il mausoleo e la palude ai suoi piedi." },
+      { title: "Nel mausoleo", text: "Nel palazzo Red sconfigge Mohg e raccoglie la sua Runa maggiore, ancora priva di benedizione, e la Rimembranza. Red invade anche il mondo di Varré e lo sconfigge. Tornata al mausoleo, gli parla: Varré invoca Mohg e la forza promessa, poi muore. Red raccoglie il suo Bouquet." },
     ],
     portrait: {
       imageUrl: "./concepts/varre.webp",
@@ -272,7 +271,7 @@ export const quests: QuestEntry[] = [
         caption: "Medaglia del Cavaliere Purosangue",
       },
     ],
-    linkedConceptIds: ["varre", "godrick-innestato", "due-dita", "lord-del-sangue"],
+    linkedConceptIds: ["varre", "godrick-innestato", "due-dita", "lord-del-sangue", "palazzo-mohgwyn"],
   },
   {
     id: "boc",
@@ -1220,7 +1219,6 @@ export const quests: QuestEntry[] = [
     npc: "Zorayas (Rya)",
     region: "Liurnia Lacustre e Villa Vulcano",
     status: "in-corso",
-    updateKind: "aggiornata",
     summary:
       "Zorayas scopre la propria origine e chiede a Red di ucciderla. Red le dà il Tonico dell’oblio e riferisce la scelta a Tanith.",
     lastSeen: {

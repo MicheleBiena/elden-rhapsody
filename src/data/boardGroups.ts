@@ -10,12 +10,12 @@ export const boardGroups = [
   { id: 'penisola-capitale-chiese', label: 'Penisola, capitale e chiese', conceptIds: ['chanting-winged-dames', 'leyndell', 'draghi-antichi', 'fortissax', 'statue-chiese-marika'] },
   { id: 'caelid', label: 'Caelid e Dracotumulo', conceptIds: ['caelid', 'dracotumulo', 'palude-aeonia', 'marcescenza', 'sellia', 'drago-di-magma', 'comandante-oneil', 'cavalieri-marcescenti', 'millicent', 'festival-radahn', 'jerren', 'alexander-vaso-guerriero'] },
   { id: 'terre-lontane', label: 'Terre lontane', conceptIds: ['eochaid', 'okina'] },
-  { id: 'siofra-civilta-antiche', label: 'Fiumi e civiltà antiche', conceptIds: ['fiume-ainsel', 'abisso-tra-le-radici', 'audaci-gargoyle', 'soldato-draconico-nokstella', 'bestia-meteoritica', 'citta-eterna', 'seguaci-ancestrali', 'crogiolo-primordiale', 'lacrime-argento', 'compagnia-falco-caduto', 'tesoro-di-nokron'] },
+  { id: 'siofra-civilta-antiche', label: 'Fiumi e civiltà antiche', conceptIds: ['fiume-ainsel', 'abisso-tra-le-radici', 'audaci-gargoyle', 'soldato-draconico-nokstella', 'bestia-meteoritica', 'citta-eterna', 'seguaci-ancestrali', 'crogiolo-primordiale', 'lacrime-argento', 'compagnia-falco-caduto', 'tesoro-di-nokron', 'palazzo-mohgwyn'] },
   { id: 'tavola-rotonda', label: 'Tavola Rotonda', conceptIds: ['tavola-rotonda', 'diallos', 'corhyn', 'd-cacciatore', 'fia', 'gideon-ofnir', 'hewg', 'pugnale-rovinato'] },
   { id: 'fede-morte-sonno', label: 'Fede, morte e sonno', conceptIds: ['due-dita', 'volonta-superiore', 'divinita-esterne', 'ordine-aureo', 'spiriti', 'fiamma-della-rovina', 'profezia-leggidita', 'coloro-che-vivono-nella-morte', 'radici-mortali', 'morbo-mortale', 'marchio-centipede', 'santa-trina', 'farfalle', 'lord-del-sangue', 'gurranq', 'lord-della-morte'] },
   { id: 'grantempesta', label: 'Grantempesta', conceptIds: ['margit', 'rogier', 'antica-grantempesta', 'progenie-innestata', 'nepheli-loux', 'serosh'] },
-  { id: 'altus', label: 'Altopiano di Altus', conceptIds: ['altus-indizi-aurei', 'dominula', 'apostolo-sacriderma', 'castellombroso'] },
-  { id: 'farum-azula', label: 'Farum Azula', conceptIds: ['farum-azula-in-frantumi'] },
+  { id: 'altus', label: 'Altopiano di Altus', conceptIds: ['altus-indizi-aurei', 'dominula', 'apostolo-sacriderma', 'castellombroso', 'campione-di-onice'] },
+  { id: 'farum-azula', label: 'Farum Azula', conceptIds: ['farum-azula-in-frantumi', 'pietra-funerea-drago-antico'] },
   { id: 'monte-gelmir', label: 'Monte Gelmir e Villa Vulcano', conceptIds: ['monte-gelmir', 'tanith', 'rykard', 'bernahl', 'nobile-sacriderma'] },
 ]
 

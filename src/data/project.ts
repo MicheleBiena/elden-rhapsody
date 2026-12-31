@@ -232,6 +232,7 @@ const conceptArchive: LoreConcept[] = [
     body: 'Il Ramo Ammaliante presenta Miquella al maschile e suggerisce che sappia indurre negli altri l’affetto che lo circonda, senza chiarire se si tratti di carisma o potere. Una Leggidita lega inoltre il suo favore a un medaglione posseduto da un “grande vaso”, poi identificato con Albus; per la formulazione completa vedi Profezia della Leggidita.',
     imageUrl: './concepts/miquella.png',
     imageAlt: 'Il Ramo Ammaliante, oggetto associato al potere di Miquella',
+    textSections: [{ title: 'Il bozzolo e le parole di Gideon', text: 'Dopo la sconfitta di Mohg, Red parla con Gideon del bozzolo. Gideon apprende che Miquella si trovava con il Lord del Sangue e considera la notizia un indizio decisivo. Dice che finché Miquella dormirà nel bozzolo non dovrebbero esserci problemi, ma che forse sarebbe più sicuro distruggere il bozzolo. Ammette che Miquella resta per lui un mistero.', highlighted: true }],
     evidence: [
       'La descrizione lo definisce un Empireo e usa il maschile.',
       'Miquella è amato da molte persone.',
@@ -508,7 +509,7 @@ const conceptArchive: LoreConcept[] = [
     summary:
       'Luce dorata visibile ai Senzaluce: restituisce loro vita e indica il cammino verso l’Elden Ring.',
     body: 'La Grazia è una luce dorata che guida i Senzaluce e nell’introduzione si accende accanto a cinque di loro. Marika afferma di poterla sottrarre, spegnendo l’oro negli occhi e causando l’esilio dall’Interregno. Gli occhi dorati di Kenneth suggeriscono invece che conservi la Grazia e che non sia un Senzaluce.',
-    textSections: [{ title: 'Runa del lord', text: 'La Runa del lord è una grande traccia d’oro, Grazia custodita negli abitanti dell’Interregno, che concede 50.000 rune. Apparteneva a chi era destinato a diventare lord: dopo la frantumazione dell’Elden Ring, di quel destino rimase soltanto un dovere lontano.' }],
+    textSections: [{ title: 'Un’imitazione della guida', text: 'Nella Galleria sigillata Red raccoglie un’Imitazione di grazia. Il feticcio riproduce i raggi che indicano una via, ma senza un ordine preciso; la descrizione suggerisce che una guida incerta possa condurre a incontri più autentici.', highlighted: true }, { title: 'Runa del lord', text: 'La Runa del lord è una grande traccia d’oro, Grazia custodita negli abitanti dell’Interregno, che concede 50.000 rune. Apparteneva a chi era destinato a diventare lord: dopo la frantumazione dell’Elden Ring, di quel destino rimase soltanto un dovere lontano.' }],
     imageUrl: './concepts/grazia.jpg',
     imageAlt: 'Una scia luminosa della Grazia sopra un luogo di riposo nell’Interregno',
     evidence: [
@@ -534,7 +535,7 @@ const conceptArchive: LoreConcept[] = [
     body: 'Ogni Senzaluce dovrebbe essere accompagnato da una Vergine delle Dita, capace di trasformare le rune in forza. Quella destinata al protagonista giace morta nella stanza iniziale; Melina ne assume la funzione senza dichiararsi la vergine originaria.',
     imageUrl: './concepts/vergine-delle-dita.jpg',
     imageAlt: 'La Vergine delle Dita trovata senza vita nella cappella iniziale',
-    textSections: [{ title: 'Il missionario', text: 'Il Ricettario del missionario [6] racconta di un uomo che, non potendo diventare vergine delle Dita, si fece missionario per diffondere i sacri insegnamenti.', highlighted: true }],
+    textSections: [{ title: 'Il missionario', text: 'Il Ricettario del missionario [6] racconta di un uomo che, non potendo diventare vergine delle Dita, si fece missionario per diffondere i sacri insegnamenti.' }],
     evidence: [
       'Tramutano le rune in forza per i Senzaluce.',
       'La vergine destinata al protagonista viene trovata morta.',
@@ -655,7 +656,7 @@ const conceptArchive: LoreConcept[] = [
     liveReadStatus: 'da-leggere',
     summary: 'Autorità della Tavola Rotonda e padre adottivo di Nepheli. Ha ordinato il massacro degli Albinauri in cerca del medaglione.',
     body: 'Sir Gideon Ofnir, detto l’Onnisciente, è un’autorità della Tavola Rotonda. Considera ospiti i Senzaluce privi del riconoscimento delle Due Dita. Gideon ordinò il massacro degli Albinauri per ottenere il medaglione e ripudiò Nepheli quando lei si oppose ai suoi uomini. Vede nell’ambizione persino un possibile stimolo voluto dalla Regina per i Senzaluce. Per la profezia sul massacro vedi Profezia della Leggidita.',
-    textSections: [{ title: 'Chiedere di Morgott', text: 'Morgott, il Lord Benedetto dalla Grazia che notò il cavaliere Oleg dopo il suo esilio, è il sovrano di Leyndell. Red, chiedi a Gideon che cosa sa di lui: stiamo per raggiungerlo.' }],
+    textSections: [{ title: 'Mohgwyn e il bozzolo', text: 'Red riferisce a Gideon del palazzo prima di sconfiggere Mohg e del bozzolo dopo la vittoria. Gideon consegna il Ricettario di Fevor [3] e la Legge della causalità; per le sue parole su Miquella vedi il fascicolo dell’Empireo.' }, { title: 'Chiedere di Morgott', text: 'Morgott, il Lord Benedetto dalla Grazia che notò il cavaliere Oleg dopo il suo esilio, è il sovrano di Leyndell. Red, chiedi a Gideon che cosa sa di lui: stiamo per raggiungerlo.' }],
     imageUrl: './concepts/gideon-tavola-rotonda.png',
     imageAlt: 'Sir Gideon Ofnir in armatura alla Tavola Rotonda',
     evidence: [
@@ -683,16 +684,16 @@ const conceptArchive: LoreConcept[] = [
       { imageUrl: './concepts/dito-sanguinante.webp', imageAlt: 'Un dito pallido dal lungo artiglio intriso di sangue', caption: 'Dito Sanguinante · sigillo dell’iniziazione' },
       { imageUrl: './concepts/medaglia-sangue-puro.webp', imageAlt: 'Medaglia dorata dei Cavalieri Purosangue ornata di rosso', caption: 'Medaglia del Cavaliere Purosangue · udienza da Mohg' },
     ],
-    textSections: [
+    textSections: [{ title: 'L’ultimo incontro', text: 'Red usa la medaglia, raggiunge il Palazzo di Mohgwyn e invade il mondo di Varré. Sconfitto e ritrovato nel mausoleo, Varré invoca Mohg e la forza promessa, affermando di avergli dato tutto. Muore dopo aver benedetto la dinastia. Red raccoglie il suo Bouquet: la descrizione paragona lo splendore attraente dei suoi fiori affilati all’eloquio di Varré e alle sue conseguenze letali.', highlighted: true },
       { title: 'Dito Sanguinante', text: 'Permette invasioni senza consumarsi. Il sangue nell’unghia continua a pulsare di un dolore che Varré presenta come legame con Mohg.' },
-      { title: 'Medaglia del Cavaliere Purosangue', text: 'Prova dell’appartenenza alla nuova dinastia Mohgwyn. Può concedere udienza a Mohg, che per ora dorme accanto alla Divinità.' },
+      { title: 'Medaglia del Cavaliere Purosangue', text: 'Prova dell’appartenenza alla nuova dinastia Mohgwyn. Può concedere udienza a Mohg: Varré chiedeva di attendere l’inizio della dinastia.' },
     ],
     evidence: [
       'Considera le Due Dita scombussolate dalla Disgregazione.',
       'Recluta cavalieri per la futura dinastia Mohgwyn.',
       'Il rito delle Dita Sanguinanti usa sangue di vergine e sangue di Mohg.',
     ],
-    questions: ['Chi è la Divinità accanto a cui dorme Mohg?', 'Quando dovrebbe cominciare la dinastia Mohgwyn?'],
+    questions: [],
     tags: ['Varré', 'Dita Sanguinanti', 'Mohg', 'Mohgwyn', 'Medaglia del Cavaliere Purosangue'],
     position: { x: 38, y: 76 },
   },
@@ -1030,7 +1031,7 @@ const conceptArchive: LoreConcept[] = [
     summary:
       'Spiriti di eroi che, secondo le descrizioni raccolte, non ritornano all’Albero Madre.',
     body: 'Le ceneri descrivono gli spiriti evocabili come eroi che non ritornano all’Albero Madre. La maledizione del semenzaio rivela che le anime dei morti possono tornare all’Albero Madre e che la maledizione impedisce loro questo ritorno.',
-    textSections: [{ title: 'Oleg, cavaliere esiliato', text: 'Le ceneri trovate nella Tomba dell’eroe degli Acriti chiamano Oleg una delle due Ali della Tempesta. Dopo l’esilio attirò l’attenzione di Morgott, il Lord Benedetto dalla Grazia e sovrano di Leyndell. Red, chiedi a Gideon Ofnir che cosa sa di Morgott: stiamo per raggiungerlo.' }],
+    textSections: [{ title: 'La grande convallaria', text: 'Nel mausoleo di Mohgwyn Red raccoglie una Grande convallaria spettrale. Un tempo fiori così grandi confortavano gli spiriti eroici ed erano offerti in memoria delle morti più gloriose, nella speranza che le loro storie diventassero leggenda.' }, { title: 'Oleg, cavaliere esiliato', text: 'Le ceneri trovate nella Tomba dell’eroe degli Acriti chiamano Oleg una delle due Ali della Tempesta. Dopo l’esilio attirò l’attenzione di Morgott, il Lord Benedetto dalla Grazia e sovrano di Leyndell. Red, chiedi a Gideon Ofnir che cosa sa di Morgott: stiamo per raggiungerlo.' }],
     imageUrl: './concepts/spiriti.jpg',
     imageAlt: 'Tre figure spettrali rappresentano differenti evocazioni spirituali',
     evidence: ['Le descrizioni affermano che questi eroi non ritornano all’Albero Madre.'],
@@ -1211,6 +1212,7 @@ const conceptArchive: LoreConcept[] = [
         caption: 'Raffica di Cristallo · sapienza dei Cristalliani',
       },
     ],
+    textSections: [{ title: 'Il frammento di bassa qualità', text: 'Nella Galleria sigillata Red raccoglie un Grande frammento di scintipietra: fragile e intriso di magia instabile, è considerato di qualità tanto scarsa che uno stregone non lo degnerebbe di uno sguardo.' }],
     evidence: ['È un minerale associato alla stregoneria.', 'La sua energia è collegata direttamente alle stelle.', 'Sellen la paragona all’ambra perché conserva vita stellare.'],
     questions: [
       'Da dove proviene la scintipietra?',
@@ -1614,6 +1616,7 @@ const conceptArchive: LoreConcept[] = [
     imageUrl: './concepts/spada-santa-trina.png',
     imageAlt: 'Spada d’argento di Santa Trina, decorata con motivi viola legati al sonno',
     gallery: [{ imageUrl: './concepts/santa-trina.png', imageAlt: 'Un raro giglio viola associato alla fede in Santa Trina', caption: 'Giglio di Trina · fede e sonno' }],
+    textSections: [{ title: 'Il ricettario e il ramo', text: 'Gideon consegna a Red il Ricettario di Fevor [3], scritto da un uomo che cercava Santa Trina persino nel sonno. Il ricettario insegna a creare il Ramo ammaliatore: la descrizione del ramo, già noto a Red, parla invece di Miquella. Perché un ricettario legato a Trina permette di creare proprio questo oggetto?', highlighted: true }],
     evidence: ['La sua spada d’argento è portata dai chierici e provoca sonno.', 'Le testimonianze discordano sul suo genere.', 'La sua apparizione e scomparsa furono improvvise.'],
     questions: ['Chi è Santa Trina?', 'Perché le testimonianze sul suo aspetto divergono?', 'Perché scomparve?'],
     tags: ['Santa Trina', 'sonno', 'giglio', 'fede', 'Spada di Santa Trina', 'chierici'],
@@ -1623,20 +1626,21 @@ const conceptArchive: LoreConcept[] = [
     id: 'lord-del-sangue',
     name: 'Mohg, Lord del Sangue',
     eyebrow: 'Signore della dinastia Mohgwyn',
-    category: 'Tema',
-    state: 'da-verificare',
+    category: 'Personaggio',
+    state: 'osservato',
     liveReadStatus: 'da-leggere',
-    summary: 'Lord del Sangue venerato da Varré e futuro sovrano della nuova dinastia Mohgwyn.',
-    body: 'Varré chiama Mohg “luminare” e attribuisce alla futura dinastia Mohgwyn forza, visione e amore. Il Lord dormirebbe accanto a una Divinità non identificata. Rose di Sangue e Fendente Sanguinario sono gli indizi materiali del suo culto; per iniziazione e medaglia vedi Varré.',
+    summary: 'Lord del Sangue e aspirante sovrano della dinastia Mohgwyn, sconfitto da Red nel suo palazzo.',
+    body: 'Varré chiama Mohg “luminare” e attribuisce alla futura dinastia Mohgwyn forza, visione e amore. Varré affermava che il Lord dormisse accanto a una Divinità. Rose di Sangue e Fendente Sanguinario sono gli indizi materiali del suo culto; per iniziazione e medaglia vedi Varré.',
     imageUrl: './concepts/rosa-sangue.png',
     imageAlt: 'Una rosa rossa intrisa di sangue, offerta al Lord del Sangue',
+    textSections: [{ title: 'La dinastia e Miquella', text: 'Red sconfigge Mohg nel suo palazzo. La Rimembranza racconta che Mohg voleva elevare Miquella alla piena divinità e diventare il suo consorte e monarca, ma non ricevette mai risposta. La veste consultata da Enia chiama Mohg luminare della futura dinastia, oppure un folle delirante. Red raccoglie anche la sua Runa maggiore, ancora priva di benedizione: la descrizione indica la Torre divina di Altus est.', highlighted: true }],
     evidence: [
       'I suoi servitori prediligono le Rose di Sangue.',
       'Varré lo identifica come Mohg e prepara la dinastia Mohgwyn.',
-      'Dormirebbe accanto a una Divinità non ancora identificata.',
+      'Red ha sconfitto Mohg al Palazzo di Mohgwyn.',
       'Concede una tecnica del Giuramento di Sangue che usa il sangue del guerriero.',
     ],
-    questions: ['Chi è la Divinità?', 'Perché Mohg dorme?', 'Quando dovrebbe cominciare la dinastia Mohgwyn?'],
+    questions: ['Che cosa sarebbe stata la dinastia Mohgwyn?'],
     tags: ['Mohg', 'Lord del Sangue', 'Mohgwyn', 'Varré', 'sangue', 'Rose di Sangue', 'Giuramento di Sangue'],
     position: { x: 10, y: 79 },
   },
@@ -1652,7 +1656,7 @@ const conceptArchive: LoreConcept[] = [
     imageUrl: './concepts/crogiolo-primordiale.png',
     imageAlt: 'Un corno in germoglio, oggetto legato ai tratti della vita primordiale',
     gallery: [{ imageUrl: './concepts/nodulo-crogiolo.png', imageAlt: 'Nodulo del Crogiolo', caption: 'Nodulo del Crogiolo' }],
-    textSections: [{ title: 'Il Corno emergente', text: 'Red raccoglie un Corno emergente: la sua descrizione suggerisce che potrebbe essere un retaggio dell’antico Crogiolo.' }, { title: 'La Progenie', text: 'Le ceneri di una Progenie alata spiegano che queste creature sono considerate una punizione per il contatto con il Crogiolo e vengono trattate da schiave fin dalla nascita.' }, { title: "Siluria e il Crogiolo", text: "Red sconfigge Siluria e raccoglie la sua lancia e l’armatura arborea del Crogiolo. Siluria è fra i due cavalieri del Crogiolo più celebrati; la sua corazza ricorda che i cavalieri servirono Godfrey. La lancia associa la forma primordiale dell’Albero Madre alla vita stessa." }],
+    textSections: [{ title: 'La Vecchia zanna', text: 'Nella Galleria sigillata Red raccoglie una Vecchia zanna: più denti sovrapposti condividono un’unica radice. La descrizione suggerisce che possa trattarsi di un retaggio del Crogiolo primordiale.' }, { title: 'Il Corno emergente', text: 'Red raccoglie un Corno emergente: la sua descrizione suggerisce che potrebbe essere un retaggio dell’antico Crogiolo.' }, { title: 'La Progenie', text: 'Le ceneri di una Progenie alata spiegano che queste creature sono considerate una punizione per il contatto con il Crogiolo e vengono trattate da schiave fin dalla nascita.' }, { title: "Siluria e il Crogiolo", text: "Red sconfigge Siluria e raccoglie la sua lancia e l’armatura arborea del Crogiolo. Siluria è fra i due cavalieri del Crogiolo più celebrati; la sua corazza ricorda che i cavalieri servirono Godfrey. La lancia associa la forma primordiale dell’Albero Madre alla vita stessa." }],
     evidence: ['Gli incantamenti Coda e Corno sono chiamati Aspetti del Crogiolo.', 'Le descrizioni dicono che un tempo tutte le forme di vita erano mescolate.', 'Coda e corno manifestano energie vitali primordiali dell’Albero Madre.', 'Lo scudo reca un corno centrale e custodirebbe un’antica divinità.'],
     questions: ['Chi è l’antica divinità che alberga nello scudo?', 'Perché queste appendici animali sono legate all’Albero Madre?', 'Quali altre forme può assumere il Crogiolo?'],
     tags: ['Crogiolo', 'corna', 'coda', 'piume', 'vita primordiale', 'Albero Madre', 'antica divinità'],
@@ -1967,7 +1971,7 @@ const conceptArchive: LoreConcept[] = [
       { imageUrl: './concepts/medaglione-albero-sacro.png', imageAlt: 'Metà destra del medaglione con l’Albero Sacro', caption: 'Medaglione segreto dell’Albero Sacro · metà destra' },
     ],
     questions: ['Quale compito deve compiere Latenna?', 'Perché l’Albero Sacro è la terra promessa degli Albinauri?'],
-    textSections: [{ title: 'Origine e pregiudizio', text: 'Il Coagulo di albinauro descrive gli albinauri come forme di vita create dagli esseri umani. Per questo molti li ritengono impuri ed estranei alla Grazia dell’Albero Madre.', highlighted: true }],
+    textSections: [{ title: 'L’alabarda degli albinauri', text: 'A Mohgwyn Red raccoglie l’Alabarda dell’increspatura dai giovani albinauri. La lama sarebbe modellata su parte dell’increspatura prodotta da una goccia nell’acqua.' }, { title: 'Origine e pregiudizio', text: 'Il Coagulo di albinauro descrive gli albinauri come forme di vita create dagli esseri umani. Per questo molti li ritengono impuri ed estranei alla Grazia dell’Albero Madre.' }],
     evidence: ['La Falce d’avorio lega gli anziani albinauri all’Albero Sacro.', 'La descrizione del medaglione indica un passaggio nascosto dal montacarichi di Rold.'],
     tags: ['Albinauri', 'Albus', 'Latenna', 'Lobo', 'Albero Sacro', 'Miquella', 'Rold'],
     position: { x: 30, y: 87.7 },
@@ -2123,7 +2127,7 @@ const conceptArchive: LoreConcept[] = [
     category: 'Personaggio', state: 'osservato', liveReadStatus: 'da-leggere',
     summary: 'Esploratrice di Villa Vulcano che scopre le proprie origini e beve il Tonico dell’oblio portato da Red.',
     body: 'Rya serve Lady Tanith e cerca Senzaluce dal cuore saldo per la famiglia di Villa Vulcano. Porta un medaglione di grande importanza con il ritratto di una donna straniera; per l’oggetto e il suo ladro vedi Mercante di gamberi.',
-    textSections: [{ title: 'Zorayas', text: 'Rya rivela di essere una donna serpente e di chiamarsi Zorayas. Tanith è sua madre adottiva; le è stato detto che nacque per grazia di un re glorioso. È fiera del proprio aspetto, ma lo cela quando recluta Senzaluce per evitare la crudeltà altrui. Chiede a Red di custodire il suo segreto.' }, { title: 'Rumori oltre le pareti', text: 'Dopo il primo incarico a Villa Vulcano, Rya dice di sentire oltre i muri strani rumori simili a un respiro o allo strisciare di scaglie. Subito si corregge, attribuendoli alla stanchezza.' }, { title: 'L’Amnio e il tonico', text: 'Red mostra a Zorayas l’Amnio di serpente trovato nel Tempio di Eiglay. Lei ne riconosce l’odore: dice di essere nata al suo interno e che appartiene alla sua madre naturale. Vuole scoprire come nacque e conobbe Tanith. Quando Red la ritrova nella villa, Zorayas racconta di essere nata da un orrendo rituale e, sconvolta, le chiede di ucciderla. Red le dà il Tonico dell’oblio; Zorayas lo beve e si addormenta.', highlighted: true }],
+    textSections: [{ title: 'Zorayas', text: 'Rya rivela di essere una donna serpente e di chiamarsi Zorayas. Tanith è sua madre adottiva; le è stato detto che nacque per grazia di un re glorioso. È fiera del proprio aspetto, ma lo cela quando recluta Senzaluce per evitare la crudeltà altrui. Chiede a Red di custodire il suo segreto.' }, { title: 'Rumori oltre le pareti', text: 'Dopo il primo incarico a Villa Vulcano, Rya dice di sentire oltre i muri strani rumori simili a un respiro o allo strisciare di scaglie. Subito si corregge, attribuendoli alla stanchezza.' }, { title: 'L’Amnio e il tonico', text: 'Red mostra a Zorayas l’Amnio di serpente trovato nel Tempio di Eiglay. Lei ne riconosce l’odore: dice di essere nata al suo interno e che appartiene alla sua madre naturale. Vuole scoprire come nacque e conobbe Tanith. Quando Red la ritrova nella villa, Zorayas racconta di essere nata da un orrendo rituale e, sconvolta, le chiede di ucciderla. Red le dà il Tonico dell’oblio; Zorayas lo beve e si addormenta.' }],
     imageUrl: './concepts/zorayas.jpg', imageAlt: 'Fan art di Zorayas nella sua forma serpentina con mantello verde', imagePosition: '50% 38%',
     evidence: ['Serve Lady Tanith di Villa Vulcano.', 'Recluta Senzaluce per una famiglia di campioni.', 'Attribuisce grande importanza al medaglione rubato.'],
     questions: ['Che cosa produce i rumori oltre i muri della villa?', 'Chi rappresenta la donna sul medaglione?', 'Chi è il re glorioso nominato da Zorayas?'],
@@ -2703,7 +2707,7 @@ const conceptArchive: LoreConcept[] = [
     id: 'monte-gelmir', name: 'Monte Gelmir e Villa Vulcano', eyebrow: 'La guerra sul monte', category: 'Luogo', state: 'osservato', liveReadStatus: 'da-leggere',
     summary: 'Sul Monte Gelmir le truppe della capitale affrontano le macchine che difendono il monte e Villa Vulcano.',
     body: 'Sul Monte Gelmir osserviamo i soldati della capitale combattere contro soldati marionetta, vergini di ferro dei torturatori e altri meccanismi schierati a difesa del monte e di Villa Vulcano. Non abbiamo visto un vero esercito di soldati fra i difensori. Patches ci ha avvertito che a Villa Vulcano i Senzaluce vengono cacciati come animali.',
-    textSections: [{ title: 'Il serpente e gli uomini-serpente', text: 'Le Ceneri di uomo-serpente raccolte da Red riferiscono che, molto tempo fa, l’antico serpente del Gelmir divorò un semidio e che in seguito nacquero gli uomini-serpente. Il racconto richiama le parole dello spirito su Rykard, ma le ceneri non identificano il semidio.', highlighted: true }, { title: 'Gli abitanti e i cerusici', text: 'La Fascia da popolano afferma che tra gli abitanti comuni dell’Interregno nessuno ha conservato il senno. Il Talismano pugnale raffigura un cerusico e racconta che i chirurghi da campo in abiti bianchi pongono fine all’agonia dei feriti a morte: una misericordia che alimenta la sete di sangue.', highlighted: true }, { title: 'La famiglia della villa', text: 'Lady Tanith guida una famiglia di ribelli che rifiuta la Grazia e combatte l’Albero Madre dando la caccia ad altri Senzaluce. Nella villa Red incontra Tanith, Rya, Diallos e Bernahl; il passaggio segreto conduce alla città nascosta della villa, esplorata quasi interamente da Red. Nel Tempio di Eiglay Red sconfigge il Nobile Sacriderma. Lo spirito nel corridoio racconta del serpente e di Rykard: vedi il fascicolo del pretore.' }, { title: 'La mappa e Forte Laiedd', text: 'La mappa del Monte Gelmir descrive rupi scoscese e cieli minacciosi, caratteristiche accentuate dopo la Disgregazione. A Forte Laiedd uno spirito spera di sopravvivere e tornare presto a Villa Vulcano.' }, { title: 'Il Villaggio secluso', text: 'Red visita il Villaggio secluso, raccoglie la Testa parlante «Sei incantevole» e sconfigge la regina semiumana Maggie. Oltre il villaggio incontra lo stregone originario Azur.' }],
+    textSections: [{ title: 'Il serpente e gli uomini-serpente', text: 'Le Ceneri di uomo-serpente raccolte da Red riferiscono che, molto tempo fa, l’antico serpente del Gelmir divorò un semidio e che in seguito nacquero gli uomini-serpente. Il racconto richiama le parole dello spirito su Rykard, ma le ceneri non identificano il semidio.' }, { title: 'Gli abitanti e i cerusici', text: 'La Fascia da popolano afferma che tra gli abitanti comuni dell’Interregno nessuno ha conservato il senno. Il Talismano pugnale raffigura un cerusico e racconta che i chirurghi da campo in abiti bianchi pongono fine all’agonia dei feriti a morte: una misericordia che alimenta la sete di sangue.' }, { title: 'La famiglia della villa', text: 'Lady Tanith guida una famiglia di ribelli che rifiuta la Grazia e combatte l’Albero Madre dando la caccia ad altri Senzaluce. Nella villa Red incontra Tanith, Rya, Diallos e Bernahl; il passaggio segreto conduce alla città nascosta della villa, esplorata quasi interamente da Red. Nel Tempio di Eiglay Red sconfigge il Nobile Sacriderma. Lo spirito nel corridoio racconta del serpente e di Rykard: vedi il fascicolo del pretore.' }, { title: 'La mappa e Forte Laiedd', text: 'La mappa del Monte Gelmir descrive rupi scoscese e cieli minacciosi, caratteristiche accentuate dopo la Disgregazione. A Forte Laiedd uno spirito spera di sopravvivere e tornare presto a Villa Vulcano.' }, { title: 'Il Villaggio secluso', text: 'Red visita il Villaggio secluso, raccoglie la Testa parlante «Sei incantevole» e sconfigge la regina semiumana Maggie. Oltre il villaggio incontra lo stregone originario Azur.' }],
     imageUrl: './concepts/monte-gelmir.webp', imageAlt: 'Monte Gelmir e Villa Vulcano nel paesaggio vulcanico',
     evidence: ['I soldati della capitale combattono sul Monte Gelmir.', 'Le difese comprendono marionette, vergini di ferro e altri meccanismi.', 'Patches avverte che a Villa Vulcano si dà la caccia ai Senzaluce.'],
     questions: ['Che cosa cerca la capitale sul monte?', 'Chi controlla le macchine di Villa Vulcano?'], tags: ['Monte Gelmir', 'Villa Vulcano', 'Leyndell', 'marionette', 'vergini di ferro', 'Patches'], position: { x: 30, y: 95 },
@@ -2713,7 +2717,7 @@ const conceptArchive: LoreConcept[] = [
     summary: 'Padrona di Villa Vulcano, guida una famiglia di ribelli che si oppone all’Albero Madre e alle Due Dita.',
     body: 'Tanith invita i Senzaluce a rifiutare il peso della Grazia e i dogmi delle Dita per unirsi alla guerra contro l’Albero Madre. Consegna la chiave del salotto e affida ai nuovi membri lettere con incarichi di caccia. Chi rifiuta di uccidere i propri simili deve lasciare la villa: per lei il cammino del campione richiede mani sporche e una strada macchiata.',
     imageUrl: './concepts/tanith.webp', imageAlt: 'Lady Tanith seduta sul trono di Villa Vulcano',
-    textSections: [{ title: 'Rykard e Zorayas', text: 'Tanith riconosce Rykard come vero signore della villa: rifiuta la Grazia insufficiente concessa ai Senzaluce e la lotta per le briciole, e si ribella agli dèi. Tanith è la madre adottiva di Zorayas, alla quale vuole bene e che chiede a Red di proteggere.' }, { title: 'Il peso della scelta', text: 'Preoccupata per la scomparsa di Zorayas, Tanith chiede a Red di darle il Tonico dell’oblio per liberarla dal dolore. Ammette che la propria richiesta manca di rispetto alla figlia e assomiglia alle imposizioni dell’Albero Madre. Dopo che Red ha dato il tonico a Zorayas, Tanith ringrazia e si dice una madre dal cuore troppo fragile. La descrizione del tonico racconta che fu un dono di Rykard a Tanith: lei non voleva dimenticare il suo signore.', highlighted: true }],
+    textSections: [{ title: 'Rykard e Zorayas', text: 'Tanith riconosce Rykard come vero signore della villa: rifiuta la Grazia insufficiente concessa ai Senzaluce e la lotta per le briciole, e si ribella agli dèi. Tanith è la madre adottiva di Zorayas, alla quale vuole bene e che chiede a Red di proteggere.' }, { title: 'Il peso della scelta', text: 'Preoccupata per la scomparsa di Zorayas, Tanith chiede a Red di darle il Tonico dell’oblio per liberarla dal dolore. Ammette che la propria richiesta manca di rispetto alla figlia e assomiglia alle imposizioni dell’Albero Madre. Dopo che Red ha dato il tonico a Zorayas, Tanith ringrazia e si dice una madre dal cuore troppo fragile. La descrizione del tonico racconta che fu un dono di Rykard a Tanith: lei non voleva dimenticare il suo signore.' }],
     evidence: ['Guida Villa Vulcano.', 'Invita i Senzaluce a ribellarsi all’Albero Madre.', 'Assegna incarichi di caccia ai propri simili.'], questions: ['Qual è il legame di Tanith con Rykard?', 'Quale scopo persegue la ribellione?'], tags: ['Tanith', 'Villa Vulcano', 'ribelli', 'Albero Madre', 'Grazia'], position: { x: 70, y: 95.4 },
   },
   {
@@ -2771,10 +2775,38 @@ const conceptArchive: LoreConcept[] = [
     evidence: ['Red ha sconfitto il Nobile nel Tempio di Eiglay.', 'Il Tessitore è una spada dei nobili Sacriderma.', 'Nobile presenza è descritta come un trofeo della loro caccia agli dèi.'],
     questions: ['Che rapporto c’è fra il Nobile, gli Apostoli e il Tempio di Eiglay?'], tags: ['Sacriderma', 'Villa Vulcano', 'Eiglay', 'fiamma nera', 'caccia agli dèi'], position: { x: 30, y: 85.5 },
   },
+  {
+    id: 'palazzo-mohgwyn', name: 'Palazzo di Mohgwyn', eyebrow: 'La dinastia nel sangue',
+    category: 'Luogo', state: 'osservato', liveReadStatus: 'da-leggere',
+    summary: 'Red usa la medaglia di Varré e raggiunge il palazzo sotterraneo e la palude di sangue.',
+    body: 'Red raggiunge il Palazzo di Mohgwyn con la Medaglia del Cavaliere Purosangue, esplora il mausoleo e la zona alla sua base, incontra un mercante imprigionato e sconfigge Mohg. La mappa descrive la tomba di un’antica civiltà nelle profondità e il palazzo che il Lord del Sangue costruisce per la nuova dinastia Mohgwyn. Sciame di mosche racconta che la palude è di sangue purulento e che le mosche proliferano negli escrementi della zona.',
+    imageUrl: './concepts/rosa-sangue.png', imageAlt: 'Una rosa di sangue, simbolo del culto di Mohg',
+    evidence: ['Red ha raggiunto il palazzo usando la medaglia.', 'La mappa colloca qui la tomba di un’antica civiltà.', 'Il mausoleo e la palude sono stati esplorati.'],
+    questions: ['A quale antica civiltà apparteneva la tomba?'], tags: ['Mohgwyn', 'Mohg', 'palazzo', 'mausoleo', 'palude di sangue'], position: { x: 70, y: 84.5 },
+  },
+  {
+    id: 'pietra-funerea-drago-antico', name: 'Pietra funerea del drago antico', eyebrow: 'Una scaglia oltre il tempo',
+    category: 'Indizio', state: 'ipotesi', liveReadStatus: 'da-leggere', trainerInsight: true,
+    summary: 'Una scaglia del lord draconico altera impercettibilmente il tempo e permette di forgiare un’arma capace di uccidere un dio.',
+    body: 'Red trova la Pietra da forgiatura funerea del drago antico nel mausoleo di Mohgwyn. La descrizione la identifica come una scaglia dell’antico lord draconico e un tesoro di Farum Azula. Si dice che il suo trono si trovi oltre il tempo; la pietra altera impercettibilmente il tessuto temporale, consentendo di forgiare un’arma capace di uccidere un dio.',
+    textSections: [{ title: 'Approfondimento di Trainer', text: 'Questa proprietà potrebbe suggerire un’arma che non si consuma con il tempo, restando sempre affilata perché non soggetta alle normali leggi temporali. È un’interpretazione della descrizione, non una proprietà dichiarata.' }],
+    imageUrl: './concepts/farum-azula-in-frantumi.webp', imageAlt: 'Le rovine di Farum Azula sospese nel cielo',
+    evidence: ['La pietra è descritta come una scaglia dell’antico lord draconico.', 'Si dice che il suo trono si trovi oltre il tempo.', 'La descrizione attribuisce alla pietra una lieve alterazione del tempo.'],
+    questions: ['Che rapporto c’è fra il tempo e le armi forgiate con la pietra?'], tags: ['drago antico', 'lord draconico', 'Farum Azula', 'forgiatura', 'tempo', 'Trainer'], position: { x: 50, y: 87.75 },
+  },
+  {
+    id: 'campione-di-onice', name: 'Campione di onice', eyebrow: 'Una stirpe di pietra e gravità',
+    category: 'Personaggio', state: 'osservato', liveReadStatus: 'da-leggere',
+    summary: 'Red sconfigge il Campione di onice nella Galleria sigillata e ottiene il suo spadone meteoritico.',
+    body: 'Red sconfigge il Campione di onice nella Galleria sigillata, fuori dalla capitale, e raccoglie il suo spadone. La lama è forgiata in metallo meteoritico dorato e racchiude un potere che manipola la gravità. La descrizione parla di un’antica stirpe dalla pelle dura come pietra: il testo italiano dice che venne alla luce quando una meteora colpì la terra, mentre quello inglese presenta l’origine come una tradizione tramandata.',
+    imageUrl: 'https://raw.githubusercontent.com/oisis/EldenRing-SaveForge/ee1042d7a5bd933f91e6f8a0162e0e0237a1c4c5/frontend/public/items/melee_armaments/onyx_lords_greatsword.png', imageAlt: 'Lo Spadone del campione di onice, lama di metallo meteoritico',
+    evidence: ['Red ha sconfitto il Campione di onice e raccolto il suo spadone.', 'La lama è fatta di metallo meteoritico e manipola la gravità.', 'La descrizione inglese presenta come tradizione l’origine dopo l’impatto di una meteora.'],
+    questions: ['Che rapporto c’è fra questa stirpe, le meteore e la gravità?'], tags: ['Campione di onice', 'gravità', 'meteora', 'Galleria sigillata'], position: { x: 10, y: 9.5 },
+  },
 ]
 
-const currentEpisodeConceptIds = new Set<string>(["rya", "tanith", "nobile-sacriderma", "monte-gelmir", "albinauri", "vergini-delle-dita"])
-const currentEpisodeUpdatedConceptIds = new Set<string>(["rya", "tanith", "monte-gelmir", "albinauri", "vergini-delle-dita"])
+const currentEpisodeConceptIds = new Set<string>(["miquella", "varre", "santa-trina", "lord-del-sangue", "palazzo-mohgwyn", "pietra-funerea-drago-antico", "grazia", "campione-di-onice"])
+const currentEpisodeUpdatedConceptIds = new Set<string>(["miquella", "varre", "santa-trina", "lord-del-sangue", "grazia"])
 
 export const concepts: LoreConcept[] = conceptArchive.map((concept) => ({
   ...concept,
@@ -2785,6 +2817,13 @@ export const concepts: LoreConcept[] = conceptArchive.map((concept) => ({
 }))
 
 export const connections: LoreConnection[] = [
+  { id: 'onice-radahn', from: 'campione-di-onice', to: 'radahn', label: 'la gravità', note: 'Lo spadone del Campione manipola la gravità; Radahn studiò quella forza presso un Signore d’Alabastro.', kind: 'traccia' },
+  { id: 'mohgwyn-varre', from: 'palazzo-mohgwyn', to: 'varre', label: 'la medaglia e il mausoleo', note: 'La medaglia di Varré conduce Red al palazzo, dove lo affronta.', kind: 'traccia' },
+  { id: 'mohgwyn-mohg', from: 'palazzo-mohgwyn', to: 'lord-del-sangue', label: 'la dinastia', note: 'Mohg costruisce il proprio palazzo per la futura dinastia Mohgwyn.', kind: 'traccia' },
+  { id: 'mohg-miquella', from: 'lord-del-sangue', to: 'miquella', label: 'il bozzolo e la rimembranza', note: 'La Rimembranza riferisce le aspirazioni di Mohg verso Miquella.', kind: 'traccia' },
+  { id: 'pietra-farum', from: 'pietra-funerea-drago-antico', to: 'farum-azula-in-frantumi', label: 'tesoro di Farum Azula', note: 'La pietra è descritta come un tesoro nascosto di Farum Azula.', kind: 'traccia' },
+  { id: 'pietra-draghi', from: 'pietra-funerea-drago-antico', to: 'draghi-antichi', label: 'scaglia del lord draconico', note: 'La pietra è una scaglia dell’antico lord draconico.', kind: 'traccia' },
+  { id: 'trina-miquella-ramo', from: 'santa-trina', to: 'miquella', label: 'il ricettario e il ramo', note: 'Il ricettario legato a Santa Trina insegna a creare il Ramo ammaliatore, la cui descrizione parla di Miquella.', kind: 'traccia' },
   { id: 'nobile-villa', from: 'nobile-sacriderma', to: 'monte-gelmir', label: 'Tempio di Eiglay', note: 'Red sconfigge il Nobile Sacriderma nel tempio di Villa Vulcano.', kind: 'traccia' },
   { id: 'nobile-apostolo', from: 'nobile-sacriderma', to: 'apostolo-sacriderma', label: 'Sacriderma', note: 'Il Nobile e l’Apostolo affrontati da Red sono entrambi Sacriderma.', kind: 'traccia' },
   { id: 'fortissax-godwyn', from: 'fortissax', to: 'lord-della-morte', label: 'compagno di Godwyn', note: 'Fortissax combatté la Morte nel suo compagno Godwyn e fu corrotto.', kind: 'traccia' },

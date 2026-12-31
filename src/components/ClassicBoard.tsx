@@ -48,6 +48,7 @@ const currentBoardCanvasHeight = 25000
 const previousLiveBoardCanvasHeight = 27000
 const boardHeight = 29000
 const latestLiveLayoutConceptIds = new Set([
+  'palazzo-mohgwyn', 'pietra-funerea-drago-antico', 'campione-di-onice',
   'nobile-sacriderma',
   'abisso-tra-le-radici', 'audaci-gargoyle', 'fortissax',
   'lusat',
@@ -625,6 +626,9 @@ const boardConceptOrder = [
   'audaci-gargoyle',
   'fortissax',
   'nobile-sacriderma',
+  'palazzo-mohgwyn',
+  'pietra-funerea-drago-antico',
+  'campione-di-onice',
 ] as const
 
 const orderedConcepts = boardConceptOrder
