@@ -230,8 +230,9 @@ const conceptArchive: LoreConcept[] = [
     summary:
       'Empireo amato da molti, capace di suscitare — o forse imporre — un affetto profondo.',
     body: 'Il Ramo Ammaliante presenta Miquella al maschile e suggerisce che sappia indurre negli altri l’affetto che lo circonda, senza chiarire se si tratti di carisma o potere. Una Leggidita lega inoltre il suo favore a un medaglione posseduto da un “grande vaso”, poi identificato con Albus; per la formulazione completa vedi Profezia della Leggidita.',
-    imageUrl: './concepts/miquella.png',
-    imageAlt: 'Il Ramo Ammaliante, oggetto associato al potere di Miquella',
+    imageUrl: './concepts/miquella-bozzolo.jpeg',
+    imageAlt: 'Il bozzolo di Miquella nel mausoleo di Mohgwyn',
+    gallery: [{ imageUrl: './concepts/miquella.png', imageAlt: 'Il Ramo Ammaliante, oggetto associato al potere di Miquella', caption: 'Ramo Ammaliante · il potere di Miquella' }],
     textSections: [{ title: 'Il bozzolo e le parole di Gideon', text: 'Dopo la sconfitta di Mohg, Red parla con Gideon del bozzolo. Gideon apprende che Miquella si trovava con il Lord del Sangue e considera la notizia un indizio decisivo. Dice che finché Miquella dormirà nel bozzolo non dovrebbero esserci problemi, ma che forse sarebbe più sicuro distruggere il bozzolo. Ammette che Miquella resta per lui un mistero.', highlighted: true }],
     evidence: [
       'La descrizione lo definisce un Empireo e usa il maschile.',
@@ -1313,17 +1314,18 @@ const conceptArchive: LoreConcept[] = [
     category: 'Tema',
     state: 'da-verificare',
     liveReadStatus: 'da-leggere',
-    summary: 'Categoria ancora oscura di poteri divini: conosciamo la Dea della Marcescenza e un antico Dio Serpente venerato sul Monte Gelmir.',
+    summary: 'Categoria ancora oscura di poteri divini: fra gli indizi emergono la Dea della Marcescenza, la Madre senza forma e un antico Dio Serpente venerato sul Monte Gelmir.',
     body: 'L’ago d’oro puro è stato creato per respingere l’intromissione delle divinità esterne, ma non sappiamo ancora che cosa distingua queste entità dagli dèi e dai semidei. La Dea della Marcescenza è legata al morbo scarlatto senza che ne conosciamo l’identità. La Spada curva del Dio Serpente rivela invece un’antica divinità serpentina e una religione ormai dimenticata praticata sul Monte Gelmir: la lama serviva a offrire sacrifici e restituisce vitalità quando uccide.',
     imageUrl: './concepts/spada-dio-serpente.png',
     imageAlt: 'La Spada curva del Dio Serpente, foggiata come un antico serpente',
     textSections: [
       { title: 'Dea della Marcescenza', text: 'Entità collegata alla marcescenza scarlatta. Identità e forma d’intervento nei corpi e nella natura restano ignote.' },
       { title: 'Dio Serpente', text: 'Antica divinità venerata sul Monte Gelmir da una religione dimenticata. La sua spada rituale era usata per i sacrifici e assorbe vitalità dalle vittime.' },
+      { title: 'Madre senza forma', text: 'Le descrizioni lette da Red chiamano questa entità anche Madre della Verità: desidera ferite e conferisce potere al sangue corrotto. Il Tridente sacro di Mohgwyn la collega a una divinità esterna; per l’incontro con Mohg vedi il suo fascicolo.' },
     ],
     evidence: ['L’ago d’oro puro contrasta l’intromissione delle divinità esterne.', 'Una Dea della Marcescenza è associata al morbo scarlatto.', 'Sul Monte Gelmir si praticava una religione dedicata a un antico Dio Serpente.', 'La spada rituale del culto serviva a offrire sacrifici e ripristina vitalità dopo un’uccisione.'],
     questions: ['Che cosa distingue una divinità esterna da un dio o un semidio?', 'La Dea della Marcescenza causa direttamente il morbo?', 'Perché il culto del Dio Serpente scomparve?', 'Il Dio Serpente è ancora attivo sul Monte Gelmir?'],
-    tags: ['divinità esterne', 'Dea della Marcescenza', 'Dio Serpente', 'Monte Gelmir', 'sacrifici', 'religione dimenticata'],
+    tags: ['divinità esterne', 'Dea della Marcescenza', 'Dio Serpente', 'Madre senza forma', 'Madre della Verità', 'Monte Gelmir', 'sacrifici', 'religione dimenticata'],
     position: { x: 90, y: 86 },
   },
   {
@@ -1631,9 +1633,11 @@ const conceptArchive: LoreConcept[] = [
     liveReadStatus: 'da-leggere',
     summary: 'Lord del Sangue e aspirante sovrano della dinastia Mohgwyn, sconfitto da Red nel suo palazzo.',
     body: 'Varré chiama Mohg “luminare” e attribuisce alla futura dinastia Mohgwyn forza, visione e amore. Varré affermava che il Lord dormisse accanto a una Divinità. Rose di Sangue e Fendente Sanguinario sono gli indizi materiali del suo culto; per iniziazione e medaglia vedi Varré.',
-    imageUrl: './concepts/rosa-sangue.png',
-    imageAlt: 'Una rosa rossa intrisa di sangue, offerta al Lord del Sangue',
-    textSections: [{ title: 'La dinastia e Miquella', text: 'Red sconfigge Mohg nel suo palazzo. La Rimembranza racconta che Mohg voleva elevare Miquella alla piena divinità e diventare il suo consorte e monarca, ma non ricevette mai risposta. La veste consultata da Enia chiama Mohg luminare della futura dinastia, oppure un folle delirante. Red raccoglie anche la sua Runa maggiore, ancora priva di benedizione: la descrizione indica la Torre divina di Altus est.', highlighted: true }],
+    imageUrl: './concepts/mohg.png',
+    imageAlt: 'Mohg, Lord del Sangue, con il suo tridente nel mausoleo',
+    imagePosition: '50% 42%',
+    gallery: [{ imageUrl: './concepts/mohg-fanart.jpg', imageAlt: 'Fanart di Mohg alato con il tridente, di Alex Pecheniev', caption: 'Mohg, Lord del Sangue · fanart di Alex Pecheniev' }, { imageUrl: './concepts/rosa-sangue.png', imageAlt: 'Una rosa rossa intrisa di sangue, offerta al Lord del Sangue', caption: 'Rosa di Sangue · offerta al Lord' }],
+    textSections: [{ title: 'La dinastia e Miquella', text: 'Red sconfigge Mohg nel suo palazzo. La Rimembranza racconta che Mohg voleva elevare Miquella alla piena divinità e diventare il suo consorte e monarca, ma non ricevette mai risposta. La veste consultata da Enia chiama Mohg luminare della futura dinastia, oppure un folle delirante. Red raccoglie anche la sua Runa maggiore, ancora priva di benedizione: la descrizione indica la Torre divina di Altus est.', highlighted: true }, { title: 'La Madre senza forma', text: 'Red legge le descrizioni delle ricompense della Rimembranza. Manna del sangue nomina la Madre senza forma, chiamata anche Madre della Verità, che brama ferite: quando Mohg la incontrò nelle profondità, il suo sangue eruttò nel fuoco e lui restò affascinato dalla contaminazione. La descrizione del Tridente sacro di Mohgwyn lo presenta come uno strumento di comunione con una divinità esterna che dà potere al sangue corrotto. Per l’incantesimo, il testo italiano dice che Mohg affonda l’arma nel corpo della Madre; quello inglese parla invece del suo braccio.', highlighted: true }],
     evidence: [
       'I suoi servitori prediligono le Rose di Sangue.',
       'Varré lo identifica come Mohg e prepara la dinastia Mohgwyn.',
@@ -2780,7 +2784,7 @@ const conceptArchive: LoreConcept[] = [
     category: 'Luogo', state: 'osservato', liveReadStatus: 'da-leggere',
     summary: 'Red usa la medaglia di Varré e raggiunge il palazzo sotterraneo e la palude di sangue.',
     body: 'Red raggiunge il Palazzo di Mohgwyn con la Medaglia del Cavaliere Purosangue, esplora il mausoleo e la zona alla sua base, incontra un mercante imprigionato e sconfigge Mohg. La mappa descrive la tomba di un’antica civiltà nelle profondità e il palazzo che il Lord del Sangue costruisce per la nuova dinastia Mohgwyn. Sciame di mosche racconta che la palude è di sangue purulento e che le mosche proliferano negli escrementi della zona.',
-    imageUrl: './concepts/rosa-sangue.png', imageAlt: 'Una rosa di sangue, simbolo del culto di Mohg',
+    imageUrl: './concepts/palazzo-mohgwyn.png', imageAlt: 'Il mausoleo del Palazzo di Mohgwyn illuminato di rosso',
     evidence: ['Red ha raggiunto il palazzo usando la medaglia.', 'La mappa colloca qui la tomba di un’antica civiltà.', 'Il mausoleo e la palude sono stati esplorati.'],
     questions: ['A quale antica civiltà apparteneva la tomba?'], tags: ['Mohgwyn', 'Mohg', 'palazzo', 'mausoleo', 'palude di sangue'], position: { x: 70, y: 84.5 },
   },
@@ -2790,7 +2794,7 @@ const conceptArchive: LoreConcept[] = [
     summary: 'Una scaglia del lord draconico altera impercettibilmente il tempo e permette di forgiare un’arma capace di uccidere un dio.',
     body: 'Red trova la Pietra da forgiatura funerea del drago antico nel mausoleo di Mohgwyn. La descrizione la identifica come una scaglia dell’antico lord draconico e un tesoro di Farum Azula. Si dice che il suo trono si trovi oltre il tempo; la pietra altera impercettibilmente il tessuto temporale, consentendo di forgiare un’arma capace di uccidere un dio.',
     textSections: [{ title: 'Approfondimento di Trainer', text: 'Questa proprietà potrebbe suggerire un’arma che non si consuma con il tempo, restando sempre affilata perché non soggetta alle normali leggi temporali. È un’interpretazione della descrizione, non una proprietà dichiarata.' }],
-    imageUrl: './concepts/farum-azula-in-frantumi.webp', imageAlt: 'Le rovine di Farum Azula sospese nel cielo',
+    imageUrl: './concepts/pietra-funerea-drago-antico.png', imageAlt: 'Pietra da forgiatura funerea del drago antico', imageFit: 'contain',
     evidence: ['La pietra è descritta come una scaglia dell’antico lord draconico.', 'Si dice che il suo trono si trovi oltre il tempo.', 'La descrizione attribuisce alla pietra una lieve alterazione del tempo.'],
     questions: ['Che rapporto c’è fra il tempo e le armi forgiate con la pietra?'], tags: ['drago antico', 'lord draconico', 'Farum Azula', 'forgiatura', 'tempo', 'Trainer'], position: { x: 50, y: 87.75 },
   },
@@ -2817,6 +2821,7 @@ export const concepts: LoreConcept[] = conceptArchive.map((concept) => ({
 }))
 
 export const connections: LoreConnection[] = [
+  { id: 'mohg-madre-senza-forma', from: 'lord-del-sangue', to: 'divinita-esterne', label: 'la Madre senza forma', note: 'Le descrizioni lette da Red legano Mohg alla Madre della Verità, una divinità esterna associata al sangue corrotto.', kind: 'traccia' },
   { id: 'onice-radahn', from: 'campione-di-onice', to: 'radahn', label: 'la gravità', note: 'Lo spadone del Campione manipola la gravità; Radahn studiò quella forza presso un Signore d’Alabastro.', kind: 'traccia' },
   { id: 'mohgwyn-varre', from: 'palazzo-mohgwyn', to: 'varre', label: 'la medaglia e il mausoleo', note: 'La medaglia di Varré conduce Red al palazzo, dove lo affronta.', kind: 'traccia' },
   { id: 'mohgwyn-mohg', from: 'palazzo-mohgwyn', to: 'lord-del-sangue', label: 'la dinastia', note: 'Mohg costruisce il proprio palazzo per la futura dinastia Mohgwyn.', kind: 'traccia' },

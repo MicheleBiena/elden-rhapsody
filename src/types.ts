@@ -23,6 +23,7 @@ export interface LoreConcept {
   imageUrl?: string
   imageAlt?: string
   imagePosition?: string
+  imageFit?: 'cover' | 'contain'
   gallery?: Array<{
     imageUrl: string
     imageAlt: string

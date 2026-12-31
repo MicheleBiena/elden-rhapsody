@@ -321,9 +321,22 @@ try {
     const isNew = ['palazzo-mohgwyn', 'campione-di-onice', 'pietra-funerea-drago-antico'].includes(id)
     assert.match(await page.locator('.dossier-detail-meta').textContent(), isNew ? /Nuova/ : /Aggiornata/)
     const highlights = await page.locator('.dossier-text-section.is-highlighted').count() + await page.locator('.live-update-highlight').count()
-    assert.equal(highlights, isNew ? 0 : 1, `${id}: le informazioni da leggere sono evidenziate`)
+    assert.equal(highlights, isNew ? 0 : id === 'lord-del-sangue' ? 2 : 1, `${id}: le informazioni da leggere sono evidenziate`)
+    const coverById = {
+      'miquella': 'miquella-bozzolo.jpeg',
+      'lord-del-sangue': 'mohg.png',
+      'palazzo-mohgwyn': 'palazzo-mohgwyn.png',
+      'pietra-funerea-drago-antico': 'pietra-funerea-drago-antico.png',
+    }
+    if (coverById[id]) {
+      const cover = page.locator('.dossier-detail-scroll > .dossier-image-open img.concept-image')
+      assert.ok((await cover.getAttribute('src')).endsWith(coverById[id]), `${id}: copertina attesa`)
+      await cover.evaluate(image => image.decode())
+    }
+    if (id === 'lord-del-sangue') assert.match(await page.locator('.dossier-gallery').first().textContent(), /fanart di Alex Pecheniev/i)
     if (id === 'lord-del-sangue') {
       assert.match(await page.locator('.dossier-detail').textContent(), /Runa maggiore.*priva di benedizione.*Altus est/is)
+      assert.match(await page.locator('.dossier-detail').textContent(), /Madre senza forma.*Madre della Verità.*divinità esterna.*arma.*braccio/is)
       assert.doesNotMatch(await page.locator('.dossier-detail').textContent(), /Morgott|gemell/i)
     }
     if (id === 'campione-di-onice') assert.match(await page.locator('.dossier-detail').textContent(), /meteoritico.*gravità.*italiano.*inglese/is)
@@ -331,6 +344,7 @@ try {
     if (id === 'pietra-funerea-drago-antico') {
       assert.match(await page.locator('.dossier-detail-meta').textContent(), /Approfondimento di Trainer/)
       assert.match(await page.locator('.dossier-detail').textContent(), /oltre il tempo.*arma capace di uccidere un dio.*interpretazione/is)
+      assert.equal(await page.locator('.dossier-detail-scroll > .dossier-image-open img.concept-image').evaluate(image => getComputedStyle(image).objectFit), 'contain')
     }
     if (index < liveNotes.length - 1) await page.getByRole('button', { name: 'Appunto successivo', exact: true }).click()
   }

@@ -220,6 +220,7 @@ try {
   await equippedSpellInfo.click()
   const equippedSpellDialog = page.getByRole('dialog', { name: 'Ciottolo di scintipietra' })
   await equippedSpellDialog.waitFor()
+  await equippedSpellDialog.getByText(/Stregoneria scintipietra da apprendista/).waitFor()
   assert.match(await equippedSpellDialog.textContent(), /Stregoneria scintipietra da apprendista/)
   await page.keyboard.press('Escape')
   await equippedSpellDialog.waitFor({ state: 'hidden' })

@@ -241,9 +241,9 @@ assert.deepEqual(await page.locator('.board-zone__heading small').allTextContent
   '22',
 ])
 await assertBoardZonesSpanCanvas(page)
-assert.equal(await page.locator('.thread-layer g').count(), 278)
-assert.equal(await page.locator('.thread-layer line').count(), 556)
-assert.equal(await page.locator('.relation-list button').count(), 278)
+assert.equal(await page.locator('.thread-layer g').count(), 279)
+assert.equal(await page.locator('.thread-layer line').count(), 558)
+assert.equal(await page.locator('.relation-list button').count(), 279)
 assert.equal(await page.locator('.concept-image:not(.concept-image--placeholder)').count(), 142)
 assert.equal(await page.locator('.concept-image--placeholder').count(), 4)
 assert.deepEqual(
@@ -358,7 +358,7 @@ assert.match(
   (await page.locator('.concept-card.is-read').filter({ has: page.getByRole('heading', { name: 'Drago di Magma', exact: true }) }).textContent()) || '',
   /eroi.*comunione draconica/is,
 )
-assert.match(await page.locator('.board-live-note').textContent(), /146 appunti.*278 fili/is)
+assert.match(await page.locator('.board-live-note').textContent(), /146 appunti.*279 fili/is)
 assert.match(await page.locator('.board-legend').textContent(), /Da leggere\s*8/)
 
 await page.getByRole('button', { name: 'Apri la prima novità' }).click()
